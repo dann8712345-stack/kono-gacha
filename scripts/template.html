@@ -322,12 +322,12 @@ function playUrl(url,tok){pv.src=url;try{pv.currentTime=0}catch(e){}pvStopAt=PV_
 function prefetch(){if(pvBlocked)return;[cur,queue[queue.length-1]].forEach(x=>{if(x&&!(x.k in PVC))findPreview(x).catch(()=>{})})}
 function preview(){if(!cur||pvBlocked)return;const s=cur,tok=++pvTok;pvStop();
   const c=PVC[s.k];
-  if(typeof c==="string"){if(!c){pvUi("idle","미리듣기 음원이 없어요");return}playUrl(c,tok);prefetch();return}
+  if(typeof c==="string"){if(!c){pvUi("idle","음원 없음 · ▶ 누르면 유튜브");return}playUrl(c,tok);prefetch();return}
   pvUi("idle","찾는 중…");
   findPreview(s).then(async url=>{if(tok!==pvTok)return;
     if(url===null){pvUi("idle","잠깐 쉬었다 ▶ 다시 (요청이 많아요)");return}
     if(url===undefined){if(ON_CLAUDE){pvOff();return}pvUi("idle","연결 실패("+String(pvErr[pvErr.length-1]||"?").slice(0,24)+") ▶ 다시");return}
-    if(!url){pvUi("idle","미리듣기 음원이 없어요");return}
+    if(!url){pvUi("idle","음원 없음 · ▶ 누르면 유튜브");return}
     if(unlockP)await unlockP;if(tok!==pvTok)return;
     playUrl(url,tok);prefetch()}).catch(()=>{if(tok===pvTok)pvUi("idle","다시 눌러 주세요")})}
 /* claude.ai 안에서는 보안 정책 때문에 외부 음원 검색이 막혀 있어서, 막히면 미리듣기 줄을 숨긴다 (직접 호스팅하면 작동) */
@@ -336,7 +336,7 @@ function pvOff(){pvBlocked=true;document.querySelector(".auto").hidden=true;
   const l=document.createElement("a");l.className="pvlink";l.href=SITE;l.target="_blank";l.rel="noopener";l.textContent="미리듣기는 코노 갸차 사이트에서 돼요 →";row.appendChild(l)}
 if(ON_CLAUDE)pvOff();
 pv.addEventListener("error",()=>{if(pvStopAt){pvStop("재생하지 못했어요")}});
-$("pvbtn").addEventListener("click",()=>{unlock();if(pvStopAt){pvTok++;pvStop("다시 듣기")}else preview()});
+$("pvbtn").addEventListener("click",()=>{if(cur&&PVC[cur.k]===""&&!pvStopAt){window.open(yt(cur.t+" "+cur.a),"_blank","noopener");return}unlock();if(pvStopAt){pvTok++;pvStop("다시 듣기")}else preview()});
 $("auto").checked=store.auto!==false;
 $("auto").addEventListener("change",e=>{store.auto=e.target.checked;persist()});
 $("title").textContent="곡 목록을 불러오는 중…";
