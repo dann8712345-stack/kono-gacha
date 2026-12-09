@@ -288,14 +288,14 @@ const nrm=x=>String(x).toLowerCase().normalize("NFKC").replace(/\(.*?\)|\[.*?\]/
 function jsonp(url){return new Promise((res,rej)=>{const cb="__it"+Date.now()+Math.floor(Math.random()*1e6),sc=document.createElement("script");
   const done=()=>{delete window[cb];sc.remove();clearTimeout(t)};const t=setTimeout(()=>{done();rej(new Error("timeout"))},7000);
   window[cb]=d=>{done();res(d)};sc.onerror=()=>{done();rej(new Error("blocked"))};sc.src=url+"&callback="+cb;document.head.appendChild(sc)})}
-const pvErr=[];
+const pvErr=[];let itLimit=0;
 async function itunes(term,country){const u="https://itunes.apple.com/search?media=music&entity=song&limit=10&country="+country+"&term="+encodeURIComponent(term);
-  try{const r=await fetch(u);if(r.ok){const d=await r.json();return d.results||[]}pvErr.push("it"+r.status)}catch(e){pvErr.push("it:"+(e&&e.message||e))}
+  try{const r=await fetch(u);if(r.ok){const d=await r.json();return d.results||[]}pvErr.push("it"+r.status);if(r.status===403||r.status===429){itLimit=Date.now();return null}}catch(e){pvErr.push("it:"+(e&&e.message||e))}
   try{const d=await jsonp(u);return d.results||[]}catch(e){pvErr.push("itj:"+(e&&e.message||e));return null}}
 /* 예비 음원 검색: Deezer (JSONP) */
 async function deezer(term){try{const d=await jsonp("https://api.deezer.com/search?limit=10&output=jsonp&q="+encodeURIComponent(term));
   return (d.data||[]).map(x=>({trackName:x.title||"",artistName:(x.artist&&x.artist.name)||"",previewUrl:x.preview||""}))}catch(e){pvErr.push("dz:"+(e&&e.message||e));return null}}
-const VAR=/\b(inst|instrumental|mr|live|piano|acoustic|remix|karaoke|music ?box|cover|ver\.?|version|sped|slowed|lofi|orchestra)\b|반주|남자키|여자키|라이브/i;
+const VAR=/\b(inst|instrumental|mr|live|piano|acoustic|remix|mix|karaoke|music ?box|cover|ver\.?|version|sped|slowed|lofi|orchestra|demo)\b|반주|남자키|여자키|라이브/i;
 const COVERART=/piano|music ?box|ensemble|karaoke|lullaby|orchestra|flow music|tribute|cover/i;
 function bestMatch(s,list,strictArtist){const t=nrm(s.t);if(!t)return null;
   const toks=(s.a+" "+alias(s.a)).split(/&|,|feat\.?|ft\.|×|\bx\b|\(|\)|\s+with\s+|\s+/i).map(nrm).filter(x=>x.length>1);
@@ -308,17 +308,18 @@ function bestMatch(s,list,strictArtist){const t=nrm(s.t);if(!t)return null;
   if(strictArtist)return ok.find(aOk)||null;
   /* 한국 곡은 미국·일본 스토어에서 영어 제목·로마자 가수명으로 바뀌어 나오므로, 제목+가수로 검색한 첫 번째 원곡 결과를 쓴다 */
   if(/[가-힣]/.test(s.t+s.a))return ok.find(aOk)||ok[0]||null;
-  return ok.find(aOk)||null}
+  return null}
 function findPreview(s){if(s.k in PVC)return Promise.resolve(PVC[s.k]);if(PVP[s.k])return PVP[s.k];
   return PVP[s.k]=findPreview0(s).finally(()=>{delete PVP[s.k]})}
 async function findPreview0(s){
   const first=(s.a.split(/&|,|feat|ft\.|×|\(/i)[0]||s.a).trim(),term=(s.t.replace(/\(.*?\)|\[.*?\]/g," ").trim()+" "+first).trim();
   const order=s.c==="J-POP"?["JP","US"]:/[가-힣]/.test(s.t+s.a)?["US","JP"]:["US","JP"];
-  let net=false;
-  for(const c of order){const r=await itunes(term,c);if(r===null)continue;net=true;const m=bestMatch(s,r);if(m){PVC[s.k]=m.previewUrl;break}}
+  let net=false,itOk=false;
+  /* Apple 검색은 1분에 약 20번 제한이 있어서, 막히면 1분 동안은 Deezer로만 찾는다 */
+  if(Date.now()-itLimit>60000)for(const c of order){const r=await itunes(term,c);if(r===null)continue;net=itOk=true;const m=bestMatch(s,r);if(m){PVC[s.k]=m.previewUrl;break}}
   if(!(s.k in PVC)){const r=await deezer(term);if(r!==null){net=true;const m=bestMatch(s,r,true);if(m)PVC[s.k]=m.previewUrl}}
   if(!net){if(ON_CLAUDE)pvBlocked=true;return undefined}
-  if(!(s.k in PVC))PVC[s.k]="";
+  if(!(s.k in PVC)){if(!itOk)return null;PVC[s.k]=""}
   try{sessionStorage.setItem("pvc",JSON.stringify(PVC))}catch(e){}
   return PVC[s.k]}
 function playUrl(url,tok){pv.src=url;try{pv.currentTime=0}catch(e){}pvStopAt=PV_SEC;pvUi("play",PV_SEC+"초");
@@ -331,6 +332,7 @@ function preview(){if(!cur||pvBlocked)return;const s=cur,tok=++pvTok;pvStop();
   if(typeof c==="string"){if(!c){pvUi("idle","미리듣기 음원이 없어요");return}playUrl(c,tok);prefetch();return}
   pvUi("idle","찾는 중…");
   findPreview(s).then(async url=>{if(tok!==pvTok)return;
+    if(url===null){pvUi("idle","잠깐 쉬었다 ▶ 다시 (요청이 많아요)");return}
     if(url===undefined){if(ON_CLAUDE){pvOff();return}pvUi("idle","연결 실패("+String(pvErr[pvErr.length-1]||"?").slice(0,24)+") ▶ 다시");return}
     if(!url){pvUi("idle","미리듣기 음원이 없어요");return}
     if(unlockP)await unlockP;if(tok!==pvTok)return;
