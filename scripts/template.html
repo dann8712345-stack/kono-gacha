@@ -202,7 +202,7 @@ function pick(auto){
   const p=pool();if(!p.length)return;
   if(!queue.length)queue=shuffle(p.filter(s=>!cur||p.length===1||s.id!==cur.id));
   show(queue.pop());
-  if(auto&&store.auto!==false)preview();
+  if(auto&&store.auto!==false)preview();else prefetch();
 }
 function show(s){
   if(!cur||cur.k!==s.k)pvReset();
@@ -215,6 +215,7 @@ function show(s){
   $("mr").href=yt(s.t+" "+s.a+" 노래방 MR");
   const f=store.favs.includes(s.k);
   $("fav").setAttribute("aria-pressed",f);$("favtxt").textContent=f?"담은 곡":"애창곡";
+  if(typeof prefetch==="function")prefetch();
 }
 function row(s,withDel){return `<li class="item"><button type="button" class="open" data-k="${esc(s.k)}"><span class="t">${esc(s.t)}${s.mine?'<span class="mine">내 곡</span>':""}</span><span class="a">${esc(s.ko?s.ko+" · "+s.a:s.a)}</span></button>${withDel?`<button type="button" class="del" data-del="${esc(s.k)}">빼기</button>`:""}</li>`}
 function renderFavs(){
@@ -261,13 +262,14 @@ $("favs").addEventListener("click",e=>{const o=e.target.closest(".open"),d=e.tar
   if(d){store.favs=store.favs.filter(k=>k!==d.dataset.del);persist();renderFavs();if(cur)show(cur)}});
 /* 하이라이트 10초 미리듣기: iTunes 검색 API의 30초 미리듣기 음원에서 앞 10초를 재생 */
 const PV_SEC=10,pv=new Audio();pv.preload="auto";
-let pvTok=0,pvRaf=0,pvStopAt=0,unlocked=false,pvBlocked=false;
+let pvTok=0,pvRaf=0,pvStopAt=0,unlocked=false,unlockP=null,pvBlocked=false;const PVP={};
 const PVC={};try{Object.assign(PVC,JSON.parse(sessionStorage.getItem("pvc")||"{}"))}catch(e){}
 const PLAY='<path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/>',STOP='<rect x="6.5" y="6.5" width="11" height="11" rx="2"/>';
 function silentWav(){const n=400,b=new Uint8Array(44+n),v=new DataView(b.buffer),w=(o,t)=>{for(let i=0;i<t.length;i++)b[o+i]=t.charCodeAt(i)};
   w(0,"RIFF");v.setUint32(4,36+n,true);w(8,"WAVEfmt ");v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,8000,true);v.setUint32(28,8000,true);v.setUint16(32,1,true);v.setUint16(34,8,true);w(36,"data");v.setUint32(40,n,true);b.fill(128,44);
   let s="";b.forEach(x=>s+=String.fromCharCode(x));return "data:audio/wav;base64,"+btoa(s)}
-function unlock(){if(unlocked)return;unlocked=true;try{pv.src=silentWav();const p=pv.play();if(p)p.catch(()=>{})}catch(e){}}
+/* 아이폰은 사용자가 누른 순간에 play()를 한 번 성공해야 이후 재생을 허락한다 → 첫 터치 때 무음을 끝까지 재생해 둔다 */
+function unlock(){if(unlocked)return;unlocked=true;try{pv.src=silentWav();const p=pv.play();unlockP=p?p.catch(()=>{}):null}catch(e){}}
 function pvUi(state,txt){$("pvic").innerHTML=state==="play"?STOP:PLAY;$("pvbtn").setAttribute("aria-label",state==="play"?"미리듣기 멈추기":"하이라이트 10초 듣기");$("pvtxt").textContent=txt}
 function pvStop(txt){cancelAnimationFrame(pvRaf);try{pv.pause()}catch(e){}pvStopAt=0;$("pvfill").style.width="0";pvUi("idle",txt||"10초 미리듣기")}
 function pvReset(){pvTok++;pvStop()}
@@ -293,7 +295,9 @@ function bestMatch(s,list){const t=nrm(s.t);if(!t)return null;
   /* 한국 곡은 미국·일본 스토어에서 영어 제목·로마자 가수명으로 바뀌어 나오므로, 제목+가수로 검색한 첫 번째 원곡 결과를 쓴다 */
   if(/[가-힣]/.test(s.t+s.a))return ok.find(aOk)||ok[0]||null;
   return ok.find(aOk)||null}
-async function findPreview(s){if(s.k in PVC)return PVC[s.k];
+function findPreview(s){if(s.k in PVC)return Promise.resolve(PVC[s.k]);if(PVP[s.k])return PVP[s.k];
+  return PVP[s.k]=findPreview0(s).finally(()=>{delete PVP[s.k]})}
+async function findPreview0(s){
   const first=(s.a.split(/&|,|feat|ft\.|×|\(/i)[0]||s.a).trim(),term=(s.t.replace(/\(.*?\)|\[.*?\]/g," ").trim()+" "+first).trim();
   const order=s.c==="J-POP"?["JP","US"]:/[가-힣]/.test(s.t+s.a)?["US","JP"]:["US","JP"];
   let net=false;
@@ -302,15 +306,20 @@ async function findPreview(s){if(s.k in PVC)return PVC[s.k];
   if(!(s.k in PVC))PVC[s.k]="";
   try{sessionStorage.setItem("pvc",JSON.stringify(PVC))}catch(e){}
   return PVC[s.k]}
-async function preview(){if(!cur)return;const s=cur,tok=++pvTok;pvStop();pvUi("idle","찾는 중…");
-  let url;try{url=await findPreview(s)}catch(e){url=undefined}
-  if(tok!==pvTok)return;
-  if(url===undefined){pvOff();return}
-  if(!url){pvUi("idle","미리듣기 음원이 없어요");return}
-  pv.src=url;try{pv.currentTime=0}catch(e){}
-  try{await pv.play()}catch(e){if(tok===pvTok)pvUi("idle","▶ 눌러서 듣기");return}
-  if(tok!==pvTok){pv.pause();return}
-  pvStopAt=PV_SEC;pvUi("play",PV_SEC+"초");pvTick()}
+function playUrl(url,tok){pv.src=url;try{pv.currentTime=0}catch(e){}pvStopAt=PV_SEC;pvUi("play",PV_SEC+"초");
+  let p;try{p=pv.play()}catch(e){p=Promise.reject(e)}
+  Promise.resolve(p).then(()=>{if(tok!==pvTok){pv.pause();return}cancelAnimationFrame(pvRaf);pvTick()}).catch(()=>{if(tok===pvTok){pvStopAt=0;pvUi("idle","▶를 한 번 더 눌러 주세요")}})}
+/* 곡이 바뀌면 지금 곡과 다음에 나올 곡의 미리듣기를 미리 찾아 둔다 → 버튼을 누르는 순간 바로 재생(아이폰 대응) */
+function prefetch(){if(pvBlocked)return;[cur,queue[queue.length-1]].forEach(x=>{if(x&&!(x.k in PVC))findPreview(x).catch(()=>{})})}
+function preview(){if(!cur||pvBlocked)return;const s=cur,tok=++pvTok;pvStop();
+  const c=PVC[s.k];
+  if(typeof c==="string"){if(!c){pvUi("idle","미리듣기 음원이 없어요");return}playUrl(c,tok);prefetch();return}
+  pvUi("idle","찾는 중…");
+  findPreview(s).then(async url=>{if(tok!==pvTok)return;
+    if(url===undefined){pvOff();return}
+    if(!url){pvUi("idle","미리듣기 음원이 없어요");return}
+    if(unlockP)await unlockP;if(tok!==pvTok)return;
+    playUrl(url,tok);prefetch()}).catch(()=>{if(tok===pvTok)pvUi("idle","다시 눌러 주세요")})}
 /* claude.ai 안에서는 보안 정책 때문에 외부 음원 검색이 막혀 있어서, 막히면 미리듣기 줄을 숨긴다 (직접 호스팅하면 작동) */
 function pvOff(){pvBlocked=true;document.querySelector(".pv").hidden=true;document.querySelector(".auto").hidden=true}
 pv.addEventListener("error",()=>{if(pvStopAt){pvStop("재생하지 못했어요")}});
