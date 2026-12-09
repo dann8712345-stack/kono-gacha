@@ -1,0 +1,835 @@
+# 분위기 직접 지정: U=신나는, C=잔잔·감성, -=모름(기분 추천에서 제외)
+# 형식: 분위기|제목|가수(일부)
+C|고백 (Go Back)|다이나믹 듀오
+C|죽일 놈|다이나믹 듀오
+C|어머니의 된장국|다이나믹 듀오
+-|거기서 거기|다이나믹 듀오
+C|우산|에픽하이
+C|연애소설|에픽하이
+C|Paris|에픽하이
+C|빈차|에픽하이
+C|헤픈엔딩|에픽하이
+C|춥다|에픽하이
+C|I Remember|에픽하이
+C|If I Die Tomorrow|빈지노
+-|Time Travel|빈지노
+C|검은 행복|윤미래
+C|봄날|방탄소년단
+C|Life Goes On|방탄소년단
+C|Heartbeat|방탄소년단
+C|Make It Right|방탄소년단
+C|Yet To Come|방탄소년단
+C|Take Two|방탄소년단
+-|I NEED U|방탄소년단
+-|EPILOGUE : Young Forever|방탄소년단
+-|Black Swan|방탄소년단
+-|The Planet|방탄소년단
+-|SWIM|방탄소년단
+-|하루만|방탄소년단
+C|하루하루|빅뱅
+C|봄여름가을겨울 (Still Life)|빅뱅
+C|LOSER|빅뱅
+C|IF YOU|빅뱅
+C|우리 사랑하지 말아요|빅뱅
+C|BLUE|빅뱅
+C|꽃 길|빅뱅
+C|LAST DANCE|빅뱅
+C|We Belong Together|빅뱅
+C|With U|빅뱅
+C|MONSTER|빅뱅
+C|Cafe|빅뱅
+-|맨정신 (SOBER)|빅뱅
+-|Love Song|빅뱅
+-|Still Alive|빅뱅
+C|그XX|G-DRAGON
+C|BLACK|G-DRAGON
+C|소년이여|G-DRAGON
+C|결국|G-DRAGON
+C|A Boy|G-DRAGON
+C|This Love|G-DRAGON
+C|Without You|G-DRAGON
+C|무제 (Untitled, 2014)|G-DRAGON
+-|DRAMA|G-DRAGON
+-|IBELONGIIU|G-DRAGON
+-|TAKE ME|G-DRAGON
+-|집에 가지마|GD&TOP
+C|Wedding Dress|태양
+C|새벽한시|태양
+C|Darling|태양
+C|기도|태양
+C|나의 마음에 (Seed)|태양
+C|울고 싶지 않아|세븐틴
+C|고맙다|세븐틴
+C|HOME|세븐틴
+-|독 : Fear|세븐틴
+C|첫 눈|엑소
+C|12월의 기적|엑소
+C|Sing For You|엑소
+C|불공평해|엑소
+C|For Life|엑소
+C|Universe|엑소
+C|나비소녀 (Don't Go)|엑소
+C|시선 둘, 시선 하나|엑소
+C|유성우|엑소
+C|발자국|엑소
+C|기억을 걷는 밤|엑소
+C|가끔 (With You)|엑소
+C|Hear Me Out|엑소
+-|너의 세상으로 (Angel)|엑소
+C|네가 남겨둔 말|샤이니
+C|셀 수 없는|샤이니
+C|너와 나의 거리|샤이니
+C|투명 우산|샤이니
+C|늘 그 자리에|샤이니
+C|백일몽|슈퍼주니어
+C|비처럼 가지 마요|슈퍼주니어
+C|Marry U|슈퍼주니어
+-|Hug|RIIZE
+-|Insomnia|RIIZE
+C|Ditto|NewJeans
+C|STAY|BLACKPINK
+C|아니길 (Hope Not)|BLACKPINK
+-|올해 제일 잘한 일|TWICE
+C|영원히 너와 꿈꾸고 싶다|소녀시대
+-|한(寒)|아이들
+C|장마|마마무
+C|우린 결국 다시 만날 운명이었지|마마무
+-|4 Flowers|마마무
+C|예뻤어|DAY6
+C|Zombie|DAY6
+C|놓아 놓아 놓아|DAY6
+C|어떻게 말해 (How Can I Say)|DAY6
+C|그렇더라고요|DAY6
+C|좋아합니다|DAY6
+C|I Loved You|DAY6
+C|오늘은 내게|DAY6
+C|그럴 텐데|DAY6
+C|겨울이 간다|DAY6
+C|해와 달처럼|DAY6
+C|Congratulations|데이식스
+U|Love me or Leave me|데이식스
+U|COUNTER|데이식스
+U|꿈의 버스|데이식스
+U|도와줘요 Rock&Roll|DAY6
+-|Welcome to the Show|DAY6
+-|행복|DAY6
+-|널 제외한 나의 뇌|DAY6
+-|나만 슬픈 엔딩|DAY6
+-|사랑하게 해주라|DAY6
+-|그게 너의 사랑인지 몰랐어|DAY6
+-|괴물|DAY6
+-|우리의 계절|DAY6
+-|별들 앞에서|DAY6
+-|I'm Fine|DAY6
+-|INSIDE OUT|데이식스
+-|메이플라떼(디어엠OST)|데이식스
+-|Maybe Tomorrow|데이식스
+C|입춘|한로로
+-|시간을 달리네|한로로
+C|주저하는 연인들을 위해|잔나비
+C|꿈과 책과 힘과 벽|잔나비
+C|she|잔나비
+C|가시|버즈
+C|겁쟁이|버즈
+C|남자를 몰라|버즈
+C|Monologue|버즈
+C|은인|버즈
+-|척|버즈
+C|Never Ending Story|부활
+C|사랑할수록|부활
+C|희야|부활
+C|좋은 밤 좋은 꿈|너드커넥션
+-|Flashback|N.Flying
+C|기억을 걷는 시간|넬
+C|Stay|넬
+C|스물다섯, 스물하나|자우림
+C|사랑 Two|YB
+C|가을 우체국 앞에서|YB
+C|비가 오는 날엔|비스트
+C|Sad Movie(Korean Ver.)|비스트
+C|History|비스트
+C|내가 아니야|비스트
+C|숨|비스트
+-|Special|비스트
+C|공허해|WINNER
+C|사랑하지마|위너
+C|AIR|위너
+-|Different|위너
+-|컬러링|위너
+C|사랑을 했다 (LOVE SCENARIO)|iKON
+C|취향저격|iKON
+C|지못미|iKON
+C|이별길 (GOODBYE ROAD)|iKON
+C|그날이 오면(언젠가는슬기로울전공의생활OST)|투모로우바이투게더
+-|Beautiful Strangers|투모로우바이투게더
+-|하루에 하루만 더 (Stick With You)|투모로우바이투게더
+C|기다릴게|PLAVE
+C|달랐을까(나의해리에게OST)|PLAVE
+-|Star Trace|PLAVE
+-|BBUU!|PLAVE
+-|흥흥흥 (HMPH!)|PLAVE
+-|숨바꼭질 (Hide and Seek)|PLAVE
+C|7월 7일 (One Of These Nights)|Red Velvet
+C|장미꽃 향기는 바람에 날리고|Red Velvet
+-|환생 (Rebirth)|Red Velvet
+C|그리워해요|2NE1
+C|Lonely|2NE1
+C|아파(Slow)|2NE1
+C|안녕 (Goodbye)|2NE1
+-|착한 여자|2NE1
+-|살아 봤으면 해|2NE1
+-|팔레트|아이유
+C|strawberry moon|아이유
+-|Dear my crazy soulmate|아이유
+-|이 별로부터 (Unknown Planet)|아이유
+-|싫은 날|아이유
+-|을의 연애|아이유
+-|입술 사이 (50cm)|아이유
+-|새 신발|아이유
+-|이 지금 (dlwlrma)|아이유
+-|드라마(Drama)|IU
+-|앨리샤(ALICIA)|IU
+C|아버지|싸이
+C|어땠을까|싸이
+C|기댈곳|싸이
+-|EVERLOVE|박진영
+-|Less than a lover|제니
+-|FALLEN ANGEL|제니
+C|twin|제니
+C|number one girl|로제
+C|비와 당신|노브레인
+C|달이 참 예쁘다고|이승윤
+C|언덕나무(그해우리는OST)|이승윤
+-|무얼 훔치지|이승윤
+C|TOMBOY|혁오
+C|LOVE YA!|혁오
+C|EVERYTHING|검정치마
+C|기다린 만큼, 더|검정치마
+C|그리워하다|BTOB
+C|아름답고도 아프구나|BTOB
+C|두 번째 고백|BTOB
+C|봄바람|Wanna One
+C|Beautiful|워너원
+-|하얀 그리움|프로미스나인
+-|ETERNAL|프로미스나인
+-|여름이었다|H1-KEY
+-|SOS|FIFTY FIFTY
+C|내게 들려주고 싶은 말|태연
+-|인사|태연
+-|만찬가|태연
+-|Make Me Love You|태연
+-|쉿|태연
+-|ADDICTED|지수
+-|CLICK|지수
+-|너를 사랑해|S.E.S.
+C|여수 밤바다|버스커 버스커
+C|처음엔 사랑이란게|버스커 버스커
+C|정류장|버스커버스커
+C|사랑앓이|FT아일랜드
+C|그리운건 그대일까 그때일까 (A Sleepless Night)|씨엔블루
+C|날아라 병아리|넥스트
+C|형(兄)|노라조
+C|졸업|브로콜리너마저
+C|금지된 사랑|김경호
+C|나를 슬프게 하는 사람들|김경호
+C|천년의 사랑|박완규
+C|이미 슬픈 사랑|야다
+C|Endless|플라워
+-|애정표현|플라워
+-|태양처럼|하현우
+C|명동콜링|카더가든
+-|Scenario|ONEWE
+-|낙화|루시
+-|사랑은 어쩌고|루시
+-|하마|루시
+-|네가 내 마음에 자리 잡았다(Into You)|엔플라잉
+-|IF I|TREASURE
+C|Love Me Again|뷔
+-|With|RESCENE
+-|Pretty Girl|RESCENE
+-|Bloom|RESCENE
+-|REDRED|CORTIS
+-|GO!|CORTIS
+-|연애의 조건|BESTie
+-|갑자기|I.O.I
+-|Lovesick|채령
+-|Popcorn|도경수
+-|Guitarist|도경수
+-|Tonight|김재중
+-|Shut The Door|Young K
+-|Kids Return|idntt
+-|너를 위한 약속|SUPER JUNIOR-83z
+-|Biggest Fan|아이린
+-|Daydream|웬디
+-|body|다영
+-|Runaway|려욱
+-|So Good|기현
+-|DUET|지코 & 릴라스
+-|화이트|이세계아이돌
+-|Smile For You|이세계아이돌
+-|Be My Light|이세계아이돌
+-|Misty Rainbow|이세계아이돌
+-|RE : WIND|이세계아이돌
+-|Christmas Alone|tripleS
+-|Talk to You|연준
+-|What It Sounds Like (케이팝 데몬 헌터스)|HUNTR/X
+-|Let It Go (겨울왕국)|Idina Menzel
+-|Into the Unknown (겨울왕국 2)|Idina Menzel
+U|Do You Want to Build a Snowman? (겨울왕국)|Kristen Bell
+U|Love Is an Open Door (겨울왕국)|Kristen Bell
+C|A Whole New World (알라딘)|Peabo Bryson
+-|Speechless (알라딘)|Naomi Scott
+C|Beauty and the Beast (미녀와 야수)|Celine Dion
+-|How Far I'll Go (모아나)|Auli'i Cravalho
+C|Part of Your World (인어공주)|Jodi Benson
+C|Colors of the Wind (포카혼타스)|Vanessa Williams
+C|Can You Feel the Love Tonight (라이온 킹)|Elton John
+C|You'll Be in My Heart (타잔)|Phil Collins
+C|Reflection (뮬란)|Christina Aguilera
+U|We Don't Talk About Bruno (엔칸토)|Encanto Cast
+U|Surface Pressure (엔칸토)|Jessica Darrow
+U|This Is Me (위대한 쇼맨)|Keala Settle
+C|Rewrite the Stars (위대한 쇼맨)|Zac Efron
+C|Never Enough (위대한 쇼맨)|Loren Allred
+C|City of Stars (라라랜드)|Ryan Gosling
+C|When You Believe (이집트 왕자)|Whitney Houston
+C|(Everything I Do) I Do It for You (로빈 후드)|Bryan Adams
+C|Unchained Melody (사랑과 영혼)|Righteous Brothers
+C|Take My Breath Away (탑건)|Berlin
+U|Danger Zone (탑건)|Kenny Loggins
+U|Footloose (풋루즈)|Kenny Loggins
+-|Hold My Hand (탑건: 매버릭)|Lady Gaga
+U|Golden (케이팝 데몬 헌터스)|HUNTR/X
+U|How It's Done (케이팝 데몬 헌터스)|HUNTR/X
+U|Soda Pop (케이팝 데몬 헌터스)|Saja Boys
+U|Your Idol (케이팝 데몬 헌터스)|Saja Boys
+C|My Heart Will Go On|Celine Dion
+C|Lost Stars (비긴 어게인)|Adam Levine
+C|No Time To Die (007 노 타임 투 다이)|Billie Eilish
+C|Lift Me Up (블랙 팬서: 와칸다 포에버)|Rihanna
+C|Writing's on the Wall (007 스펙터)|Sam Smith
+U|Dance The Night (바비)|Dua Lipa
+-|Love Me Like You Do (그레이의 50가지 그림자)|Ellie Goulding
+U|Under the Sea (인어공주)|Samuel E. Wright
+U|You've Got a Friend in Me (토이 스토리)|Randy Newman
+C|I See the Light (라푼젤)|Mandy Moore
+-|Defying Gravity (위키드)|Cynthia Erivo
+U|Popular (위키드)|Ariana Grande
+C|Over the Rainbow (오즈의 마법사)|Judy Garland
+U|Lady Marmalade (물랑 루즈)|Christina Aguilera
+U|Flashdance... What a Feeling (플래시댄스)|Irene Cara
+U|Fame (페임)|Irene Cara
+U|(I've Had) The Time of My Life (더티 댄싱)|Bill Medley
+C|Kiss from a Rose (배트맨 포에버)|Seal
+U|Ghostbusters (고스트버스터즈)|Ray Parker
+C|A Million Dreams (위대한 쇼맨)|Ziv Zaifman
+U|The Greatest Show (위대한 쇼맨)|Hugh Jackman
+-|Show Yourself(Frozen2(겨울왕국2) OST)|Idina Menzel
+C|Snowman|Sia
+C|White Christmas|Bing Crosby
+C|Happy Xmas (War Is Over)|John Lennon
+U|200%|AKMU
+U|Give Love|AKMU
+U|Dinosaur|AKMU
+U|다리꼬지마|AKMU
+U|HAPPENING|AKMU
+U|리얼리티|AKMU
+U|사람들이 움직이는 게|AKMU
+U|My Darling|AKMU
+U|RE-BYE|AKMU
+U|Love Lee|AKMU
+U|롱디|AKMU
+U|케익의 평화|AKMU
+U|생방송|AKMU
+U|가르마|AKMU
+U|뱃노래|AKMU
+U|Hero|AKMU
+-|기쁨, 슬픔, 아름다운 마음|AKMU
+-|소문의 낙원|AKMU
+U|오빠야|신현희와김루트
+U|고래사냥|송창식
+U|아름다운 강산|이선희
+U|밤차|이은하
+U|브라보 마이 라이프|봄여름가을겨울
+U|사랑을 할거야|녹색지대
+U|왼손잡이|패닉
+-|어머님께|god
+-|거짓말|god
+U|아메리카노|10CM
+U|봄이 좋냐??|10CM
+U|그라데이션|10CM
+U|봄봄봄|로이킴
+U|노래방에서|장범준
+U|흔들리는 꽃들 속에서 네 샴푸향이 느껴진거야|장범준
+U|좋은 날|아이유
+U|우주를 줄게|볼빨간사춘기
+U|썸 탈꺼야|볼빨간사춘기
+U|여행|볼빨간사춘기
+U|나만, 봄|볼빨간사춘기
+U|#첫사랑|볼빨간사춘기
+U|워커홀릭|볼빨간사춘기
+U|여름아 부탁해|볼빨간사춘기
+-|밤양갱|비비
+U|Tears|소찬휘
+-|로즈|이하이
+-|꿈꾸던 어른이 되었나요?|머무루
+U|GANADARA|박재범
+U|Me Like Yuh|박재범
+U|Rush Hour|크러쉬
+U|Oasis|크러쉬
+U|썸|소유 & 정기고
+U|사랑은 맛있다|휘성
+U|Single Ladies (Put a Ring on It)|Beyoncé
+U|Survivor|Destiny's Child
+U|Say My Name|Destiny's Child
+U|Rock with You|Michael Jackson
+U|Superstition|Stevie Wonder
+U|Part-Time Lover|Stevie Wonder
+U|All Night Long (All Night)|Lionel Richie
+U|Rehab|Amy Winehouse
+U|Pony|Ginuwine
+U|No Scrubs|TLC
+U|Waterfalls|TLC
+U|Family Affair|Mary J. Blige
+U|Try Again|Aaliyah
+U|Boo'd Up|Ella Mai
+U|7 Days|Craig David
+U|Miss Independent|Ne-Yo
+U|Forever|Chris Brown
+U|Love On Top|Beyoncé
+U|Irreplaceable|Beyoncé
+U|Versace on the Floor|Bruno Mars
+U|Bad Habit|Steve Lacy
+U|telepatía|Kali Uchis
+U|MUTT|Leon Thomas
+U|Confessions Part II|Usher
+-|Love Me Not|Ravyn Lenae
+U|메테오|창모
+U|붕붕|김하온
+U|OHAYO MY NIGHT|디핵
+U|Counting Stars|비오
+U|리무진|비오
+U|우리 지금 만나|리쌍
+U|씨스루|프라이머리
+U|Fan|에픽하이
+U|Don't Hate Me|에픽하이
+U|Rosario|에픽하이
+U|주지마|로꼬
+U|한여름밤의 꿀|산이
+U|시작이 좋아|버벌진트
+U|자니|프라이머리
+U|Good Day|pH-1
+U|자격지심|BE'O
+U|NOT SORRY|이영지
+U|Homebody|pH-1
+-|부르즈 할리파|에픽하이
+-|LOVE me|BE'O
+-|FLYING HIGH WITH U|VINXEN
+-|힙합보단 사랑, 사랑보단 돈|noahjooda
+-|단거|MC몽
+U|천재 (Behind the Scene)|지코
+-|천재 (Behind the Scene)|지코
+U|Nerdy Love|pH-1
+-|TV를 껐네|리쌍
+U|Monet|빈지노
+-|Monet|빈지노
+-|RUN AWAY|송민호
+-|해피엔딩|박재범
+U|어디 갈래|크러쉬
+U|Hug Me|크러쉬
+U|우아해|크러쉬
+U|Cereal|크러쉬
+U|NAPPA|크러쉬
+U|Ohio|크러쉬
+U|흠칫|크러쉬
+-|미워 (Ego)|크러쉬
+U|Shut Up & Groove|헤이즈
+U|Jenga|헤이즈
+U|She's Fine|헤이즈
+U|빙글빙글|헤이즈
+-|Fallin'|헤이즈
+-|입술|헤이즈
+-|넌 어디에|헤이즈
+U|미스 김|자이언티
+U|Babay|자이언티
+U|Click Me|자이언티
+U|I'm Not Sorry|DEAN
+U|Pour Up|DEAN
+U|I Love It|DEAN
+U|It's Over|이하이
+U|누구 없소|이하이
+-|빨간립스틱|이하이
+U|You You You|플라이 투 더 스카이
+C|Changes|2Pac
+C|Dear Mama|2Pac
+C|Love Yourz|J. Cole
+C|Self Care|Mac Miller
+C|See You Again|Tyler, The Creator
+C|Let You Down|NF
+C|Day 'n' Nite|Kid Cudi
+C|Pursuit of Happiness|Kid Cudi
+C|Take Care|Drake
+U|Run It!|Chris Brown
+U|Whatcha Say|Jason Derulo
+U|Girl on Fire|Alicia Keys
+U|Drunk in Love|Beyoncé
+U|CUFF IT|Beyoncé
+U|Deja Vu|Beyoncé
+U|Nasty|Tinashe
+U|On My Mama|Victoria Monét
+U|Never Too Much|Luther Vandross
+U|Signed, Sealed, Delivered I'm Yours|Stevie Wonder
+U|Young Dumb & Broke|Khalid
+U|The Boy Is Mine|Brandy & Monica
+U|Don't Let Go (Love)|En Vogue
+C|8:45 Heaven|드렁큰 타이거
+U|오예|10CM
+U|쓰담쓰담|10CM
+U|니가 참 좋아|10CM
+U|길어야 5분|10CM
+U|방에 모기가 있어|10CM
+U|딱 10CM만|10CM
+U|춤|10CM
+U|사랑은 은하수 다방에서|10CM
+U|노노노|에일리
+U|너나 잘해|에일리
+U|손대지마|에일리
+U|U & I|에일리
+U|보여줄게|에일리
+U|놈들이 온다|에일리
+U|8282|다비치
+U|거북이|다비치
+U|사랑과 전쟁|다비치
+U|Love 119|케이윌
+U|러브블러썸|케이윌
+U|촌스럽게 왜 이래|케이윌
+U|오늘부터 1일|케이윌
+C|잠수이별|다이나믹 듀오
+C|맨정신|다이나믹 듀오
+U|천하무적|MC몽
+U|180도|MC몽
+U|피타파|다이나믹 듀오
+U|Well Done|지코
+U|말해 Yes or No|지코
+U|She's a Baby|지코
+U|Daredevil|지코
+U|Seoul Drift|지코
+U|Moneyflow|송민호
+U|Awesome|로꼬
+U|Summer Go Loco|로꼬
+U|Upside Down|박재범
+U|Somebody!|로꼬
+U|믿어줄래|박재범
+U|Bestie|박재범
+U|해피엔딩|박재범
+U|클럽이라도 좀 가|헤이즈
+U|Hello! UFO|헤이즈
+U|일이 너무 잘 돼|헤이즈
+U|Red Dress|크러쉬
+U|9 to 5|크러쉬
+U|Highfive|크러쉬
+U|Summer Love|크러쉬
+U|Outside|크러쉬
+U|Don't Be Shy|크러쉬
+U|Click Like|크러쉬
+U|Tiki-Taka|크러쉬
+U|몸만와|최자
+U|Party (Shut Down)|식케이
+U|Blue|다이나믹 듀오
+U|Tough Cookie|지코
+U|사람|지코
+U|Okey Dokey|송민호
+C|생각을 멈추다 보면|최유리
+C|외사랑|박진영
+C|약속 (I'll Be Here)|규현
+C|Dear my crazy soulmate|아이유
+-|만찬가|태연
+C|My whole world|카더가든
+C|소나기|이클립스
+-|Lovesick|채령
+U|내 여자라니까|이승기
+U|나 군대 간다|이승기
+U|뻔한남자|이승기
+U|사랑은 아름답습니다|백지영
+U|볼때기 사랑|엠씨더맥스
+U|진짜 사랑 노래|휘성
+C|12월의 기적|엑소
+C|December, 2014 (The Winter's Tale)|엑소
+C|Sing For You|엑소
+C|불공평해|엑소
+C|For Life|엑소
+C|Universe|엑소
+C|울고 싶지 않아|세븐틴
+C|고맙다|세븐틴
+C|HOME|세븐틴
+C|그 여름 (0805)|소녀시대
+U|다시 시작해보자|김동률
+U|출발|김동률
+U|봄봄봄|로이킴
+U|Love Love Love|로이킴
+U|달달해|벤
+U|Looby Loo|벤
+U|1, 2, 3, 4|이하이
+U|It's Over|이하이
+U|매력있어|AKMU
+U|라면인건가|AKMU
+U|외국인의 고백|AKMU
+U|콩떡빙수|AKMU
+U|낙하|AKMU
+U|Hero|AKMU
+U|리얼리티|AKMU
+U|째깍 째깍 째깍|AKMU
+C|오랜 날 오랜 밤|AKMU
+C|작별 인사|AKMU
+C|더 사랑해줄걸|AKMU
+C|고래|AKMU
+C|시간을 갖자|AKMU
+C|얼음들|AKMU
+C|Re-Bye|AKMU
+C|사람들이 움직이는 게|AKMU
+C|금요일에 만나요|아이유
+C|에잇|아이유
+C|하루만|방탄소년단
+C|I Need U|방탄소년단
+C|Epilogue: Young Forever|방탄소년단
+C|봄날|방탄소년단
+C|Life Goes On|방탄소년단
+C|Yet to Come|방탄소년단
+C|Take Two|방탄소년단
+C|Come Back Home|방탄소년단
+C|행복|Red Velvet
+C|안녕|Red Velvet
+C|너에게 원한건|Red Velvet
+C|떠날 거야|Red Velvet
+C|어떤 별보다|Red Velvet
+C|Beautiful Christmas|Red Velvet
+C|하루|샤이니
+C|Green Rain|샤이니
+C|네가 남겨둔 말|샤이니
+C|It's You|슈퍼주니어
+C|비처럼 가지 마요|슈퍼주니어
+C|This Is Love|슈퍼주니어
+C|아파|2NE1
+C|Lonely|2NE1
+C|Ugly|2NE1
+C|그리워해요|2NE1
+C|너 아님 안돼|2NE1
+C|안녕|2NE1
+C|행복하지마|마마무
+C|I Miss You|마마무
+C|별이 빛나는 밤|마마무
+C|장마|마마무
+C|Wind Flower|마마무
+C|Where Are We Now|마마무
+C|어머님께|god
+C|사랑해 그리고 기억해|god
+C|애수|god
+U|거짓말|god
+C|촛불하나|god
+C|니가 필요해|god
+C|길|god
+U|니가 있어야 할 곳|god
+C|보통날|god
+C|하늘속으로|god
+C|우리가 사는 이야기|god
+C|미운오리새끼|god
+C|하늘색 약속|god
+C|눈이 내린다|god
+C|그 남자를 떠나|god
+U|깊은 밤을 날아서|이문세
+U|붉은 노을|이문세
+U|그대와 영원히|이문세
+U|방랑자|이적
+U|거짓말 거짓말 거짓말|이적
+U|라디오를 켜봐요|신승훈
+U|뜨거운 안녕|토이
+U|그땐 그랬지|카니발
+C|이 노래를 듣고 돌아와|2PM
+C|우리집|2PM
+C|Promise (I'll Be)|2PM
+C|비가 오는 날엔|비스트
+C|괜찮겠니|비스트
+C|그림자|비스트
+C|12시 30분|비스트
+C|얼굴 찌푸리지 말아요|하이라이트
+C|어쩔 수 없지|하이라이트
+C|잘 지내줘|하이라이트
+C|불어온다|하이라이트
+C|비밀|BTOB
+C|두 번째 고백|BTOB
+C|울어도 돼|BTOB
+C|괜찮아요|BTOB
+C|집으로 가는 길|BTOB
+C|봄날의 기억|BTOB
+C|기도|BTOB
+C|그리워하다|BTOB
+C|아름답고도 아프구나|BTOB
+C|노래|BTOB
+C|불씨|BTOB
+C|Love|씨엔블루
+C|Hey You|씨엔블루
+C|Between Us|씨엔블루
+C|그리운건 그대일까 그때일까|씨엔블루
+C|여름비|여자친구
+C|교차로|여자친구
+C|우리의 다정한 계절 속에|여자친구
+C|Windy Day|오마이걸
+C|비밀정원|오마이걸
+C|다섯 번째 계절|오마이걸
+C|한(一)|(여자)아이들
+U|Click Me|자이언티
+U|Babay|자이언티
+U|미스 김|자이언티
+U|쿵|자이언티
+U|스폰서|자이언티
+U|V|자이언티
+U|요지경|프라이머리
+U|자니|프라이머리
+U|입장정리|프라이머리
+U|Right?|프라이머리
+U|화|매드클라운
+U|Tasty San|산이
+U|Big Boy|산이
+U|Coach Me|산이
+U|모두가 내 발 아래|산이
+U|Me You|산이
+U|마치 비행기|산이
+U|I Am Me|산이
+U|기름 같은걸 끼얹나|버벌진트
+U|약속해 약속해|버벌진트
+U|Classic|버벌진트
+U|반도의흔한랩퍼|버벌진트
+U|희귀종|버벌진트
+U|갑분사|버벌진트
+U|연습생girl|버벌진트
+U|신경쓰여|비비
+U|사장님 도박은 재미로 하셔야 합니다|비비
+U|쉬가릿|비비
+U|Pado|비비
+U|가면무도회|비비
+U|철학보다 무서운건 비비의 총알|비비
+U|나쁜X|비비
+U|조또|비비
+U|Sugar Rush|비비
+U|데레|비비
+U|우아|비비
+C|두근두근|청하
+C|너였나 봐|청하
+C|그 끝에 그대|청하
+C|나의 그대|청하
+C|새벽에 핀 별 하나|청하
+C|Snow in This Year|청하
+C|솔직히 지친다|청하
+C|보름달|선미
+U|우주를 줄게|볼빨간사춘기
+U|나만 안되는 연애|볼빨간사춘기
+U|좋다고 말해|볼빨간사춘기
+U|썸 탈꺼야|볼빨간사춘기
+U|#첫사랑|볼빨간사춘기
+U|여행|볼빨간사춘기
+U|나만, 봄|볼빨간사춘기
+U|별 보러 갈래?|볼빨간사춘기
+U|Mermaid|볼빨간사춘기
+U|워커홀릭|볼빨간사춘기
+U|Dancing Cartoon|볼빨간사춘기
+U|나비효과|볼빨간사춘기
+U|여름날|볼빨간사춘기
+C|너에게 주는 선물|버스커 버스커
+C|정말로 사랑한다면|버스커 버스커
+C|처음엔 사랑이란게|버스커 버스커
+C|첫사랑|버스커 버스커
+C|여수 밤바다|버스커 버스커
+C|골목길 어귀에서|버스커 버스커
+C|가을밤|버스커 버스커
+C|잘할 걸|버스커 버스커
+C|그댈 마주하는건 힘들어 (그마힘)|버스커 버스커
+C|그대 입술이|버스커 버스커
+C|아름다운 나이|버스커 버스커
+C|Congratulations|DAY6
+C|놓아 놓아 놓아|DAY6
+C|예뻤어|DAY6
+C|어떻게 말해|DAY6
+C|I Loved You|DAY6
+C|그렇더라고요|DAY6
+C|혼자야|DAY6
+C|행복했던 날들이었다|DAY6
+C|꿈의 버스|DAY6
+C|Before U Go|동방신기
+C|Hug|동방신기
+C|아버지|싸이
+C|끝|싸이
+C|아름다운 이별 2|싸이
+C|Love|MONSTA X
+C|Forever with U|빅뱅
+C|Love Song|빅뱅
+C|Baby Don't Cry|빅뱅
+C|Always|빅뱅
+C|Missing You|G-DRAGON
+C|Today|G-DRAGON
+C|Runaway|G-DRAGON
+-|보나마나|G-DRAGON
+-|Gyro-Drop|G-DRAGON
+C|Just a Feeling|태양
+C|You're My|태양
+C|Take It Slow|태양
+C|이게 아닌데|태양
+C|아름다워|태양
+C|버리고|태양
+C|Love You to Death|태양
+C|텅빈도로|태양
+C|백야|태양
+C|Ride|태양
+C|Naked|태양
+C|오늘밤|태양
+-|Stay with Me|태양
+C|웃어본다|대성
+C|날개|대성
+C|없는 번호|빅뱅
+C|아무렇지 않은 척|빅뱅
+C|바보|빅뱅
+C|But I Love U|빅뱅
+C|I Don't Understand|빅뱅
+C|멍청한 사랑|빅뱅
+C|Remember|빅뱅
+C|착한 사람|빅뱅
+C|Lady|빅뱅
+C|다음날|빅뱅
+C|눈물뿐인 바보|빅뱅
+C|My Girl|빅뱅
+C|Butterfly|G-DRAGON
+C|She's Gone|G-DRAGON
+C|1년 정거장|G-DRAGON
+C|You Do|G-DRAGON
+C|Window|G-DRAGON
+C|Divina Commedia|G-DRAGON
+C|집에 가지마|GD&TOP
+C|Baby Good Night|GD&TOP
+C|악몽|GD&TOP
+C|오늘따라|GD&TOP
+C|죄인|태양
+C|Baby I'm Sorry|태양
+C|Make Love|태양
+C|니가 잠든 후에|태양
+C|나는|태양
+-|Inspiration|태양
+-|Nightfall|태양
+-|Bad|태양
+-|Would You|태양
+-|Movie|태양
+-|Open Up|태양
+-|Love Like This|태양
+-|Yes|태양
+-|Now|태양
+-|G.O.A.T|태양
+-|4U|태양
+-|Desperado|T.O.P
+U|Number 1|Big Bang
+C|My Heaven|Big Bang
+U|ガラガラGO!!|Big Bang
+U|Emotion|Big Bang
+C|Bringing You Love|Big Bang
+C|Tell Me Goodbye|Big Bang
+U|Beautiful Hangover|Big Bang
+C|声をきかせて|BIGBANG
+C|Fall in Love|SOL From Big Bang
+U|Rain is Fallin'|G-DRAGON
