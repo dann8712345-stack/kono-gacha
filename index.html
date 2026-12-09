@@ -102,6 +102,8 @@ h1{font-size:28px;font-weight:800;letter-spacing:-.03em;line-height:1.1;margin:0
 .amsg:empty{display:none}
 .mine{font-size:12px;font-weight:600;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:2px}
 .pv[hidden],.auto[hidden]{display:none}
+.pv.off>*:not(.pvlink){display:none}
+.pvlink{flex:1;text-align:center;font-size:14px;font-weight:600;color:var(--ink);padding:10px;border:1px solid var(--line);border-radius:12px;text-decoration:none}
 .pv{display:flex;align-items:center;gap:12px;margin-top:4px}
 .pvbtn{width:42px;height:42px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);display:grid;place-items:center;cursor:pointer;flex:none}
 .pvbtn svg{width:18px;height:18px}
@@ -270,7 +272,7 @@ $("favs").addEventListener("click",e=>{const o=e.target.closest(".open"),d=e.tar
 /* 하이라이트 10초 미리듣기: iTunes 검색 API의 30초 미리듣기 음원에서 앞 10초를 재생 */
 const PV_SEC=10,pv=new Audio();pv.preload="auto";
 let pvTok=0,pvRaf=0,pvStopAt=0,unlocked=false,unlockP=null,pvBlocked=false;const PVP={};
-const PVC={};const ON_CLAUDE=/claude\.ai|claudeusercontent|claude\.site/.test(location.hostname);try{Object.assign(PVC,JSON.parse(sessionStorage.getItem("pvc")||"{}"))}catch(e){}
+const PVC={};const SITE="https://dann8712345-stack.github.io/kono-gacha/";const ON_CLAUDE=!(/github\.io$/.test(location.hostname)||/^(localhost|127\.0\.0\.1)$/.test(location.hostname));try{Object.assign(PVC,JSON.parse(sessionStorage.getItem("pvc")||"{}"))}catch(e){}
 const PLAY='<path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/>',STOP='<rect x="6.5" y="6.5" width="11" height="11" rx="2"/>';
 function silentWav(){const n=400,b=new Uint8Array(44+n),v=new DataView(b.buffer),w=(o,t)=>{for(let i=0;i<t.length;i++)b[o+i]=t.charCodeAt(i)};
   w(0,"RIFF");v.setUint32(4,36+n,true);w(8,"WAVEfmt ");v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,8000,true);v.setUint32(28,8000,true);v.setUint16(32,1,true);v.setUint16(34,8,true);w(36,"data");v.setUint32(40,n,true);b.fill(128,44);
@@ -334,7 +336,10 @@ function preview(){if(!cur||pvBlocked)return;const s=cur,tok=++pvTok;pvStop();
     if(unlockP)await unlockP;if(tok!==pvTok)return;
     playUrl(url,tok);prefetch()}).catch(()=>{if(tok===pvTok)pvUi("idle","다시 눌러 주세요")})}
 /* claude.ai 안에서는 보안 정책 때문에 외부 음원 검색이 막혀 있어서, 막히면 미리듣기 줄을 숨긴다 (직접 호스팅하면 작동) */
-function pvOff(){pvBlocked=true;document.querySelector(".pv").hidden=true;document.querySelector(".auto").hidden=true}
+function pvOff(){pvBlocked=true;document.querySelector(".auto").hidden=true;
+  const row=document.querySelector(".pv");if(row.classList.contains("off"))return;row.classList.add("off");
+  const l=document.createElement("a");l.className="pvlink";l.href=SITE;l.target="_blank";l.rel="noopener";l.textContent="미리듣기는 코노 갸차 사이트에서 돼요 →";row.appendChild(l)}
+if(ON_CLAUDE)pvOff();
 pv.addEventListener("error",()=>{if(pvStopAt){pvStop("재생하지 못했어요")}});
 $("pvbtn").addEventListener("click",()=>{unlock();if(pvStopAt){pvTok++;pvStop("다시 듣기")}else preview()});
 $("auto").checked=store.auto!==false;
