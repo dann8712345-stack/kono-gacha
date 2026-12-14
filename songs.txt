@@ -9797,3 +9797,16 @@ K-POP|솔로|G.O.A.T|태양|N
 K-POP|솔로|4U|태양|N
 K-POP|솔로|Desperado|T.O.P|N
 K-POP|보이그룹|V.I.P|빅뱅|||||U
+K-POP|보이그룹|Angel Bite|투모로우바이투게더|N||||U
+K-POP|보이그룹|기립 (GiiiRIP)|빅뱅|N||||U
+K-POP|보이그룹|King's Way|AMPERS&ONE|N||||U
+K-POP|솔로|BABY ANGEL|나연(TWICE)|N||||U
+K-POP|솔로|Darling|도경수|N||||U
+K-POP|보이그룹|I Want You|ENHYPEN|N||||U
+K-POP|솔로|Polaroid|이브|N||||U
+K-POP|솔로|Unspecial|태연|N||||U
+K-POP|솔로|"What's your dream?", "Don't have one"|마크(NCT)|N||||U
+K-POP|솔로|Before Sunrise|웬디|N||||U
+K-POP|걸그룹|IWALY (사랑으로 남길)|izna|N||||U
+R&B|국내 R&B|삐그덕 (feat. 아이유)|크러쉬|N||||C
+발라드|여자 발라드|널|이소라|N||||C
