@@ -140,9 +140,6 @@ R&B|국내 R&B|Square|백예린||62758|||C
 힙합|해외 힙합|God's Plan|Drake|||||C
 힙합|해외 힙합|Sunflower|Post Malone & Swae Lee|||||U
 힙합|해외 힙합|SICKO MODE|Travis Scott|||||U
-힙합|해외 힙합|N.Y. State of Mind|Nas|||||U
-힙합|해외 힙합|Juicy|The Notorious B.I.G.|||||U
-힙합|해외 힙합|California Love|2Pac|||||U
 힙합|해외 힙합|See You Again|Wiz Khalifa ft. Charlie Puth|||||U
 J-POP|애니 OST|アイドル (최애의 아이)|YOASOBI|N|68781
 J-POP|애니 OST|SPECIALZ (주술회전)|King Gnu|N|68876
@@ -404,7 +401,6 @@ R&B|국내 R&B|이 밤의 끝을 잡고|솔리드|||||C
 팝송|신나는 팝|Bad Romance|Lady Gaga|||||U
 팝송|신나는 팝|Billie Jean|Michael Jackson|||||U
 팝송|신나는 팝|Beat It|Michael Jackson|||||U
-팝송|신나는 팝|...Baby One More Time|Britney Spears|||||U
 팝송|신나는 팝|Wannabe|Spice Girls|||||U
 팝송|신나는 팝|Wake Me Up|Avicii|||||U
 팝송|신나는 팝|Counting Stars|OneRepublic|||||U
@@ -422,7 +418,6 @@ R&B|국내 R&B|이 밤의 끝을 잡고|솔리드|||||C
 힙합|해외 힙합|Say So|Doja Cat|||||U
 힙합|해외 힙합|Old Town Road|Lil Nas X|||||U
 힙합|해외 힙합|Low|Flo Rida|||||U
-힙합|해외 힙합|Gangsta's Paradise|Coolio|||||U
 힙합|해외 힙합|Drop It Like It's Hot|Snoop Dogg|||||U
 힙합|해외 힙합|In Da Club|50 Cent|||||U
 힙합|해외 힙합|Lucid Dreams|Juice WRLD|||||U
@@ -959,7 +954,6 @@ R&B|해외 R&B|Best Part|Daniel Caesar|||||C
 팝송|감성 팝|Let It Be|The Beatles|||||C
 팝송|감성 팝|Yesterday|The Beatles|||||C
 팝송|감성 팝|Hey Jude|The Beatles|||||C
-팝송|감성 팝|Yesterday Once More|Carpenters|||||C
 팝송|감성 팝|Top of the World|Carpenters|||||C
 팝송|감성 팝|Hotel California|Eagles|||||C
 팝송|감성 팝|Don't Look Back in Anger|Oasis|||||C
@@ -1012,7 +1006,6 @@ R&B|해외 R&B|Best Part|Daniel Caesar|||||C
 팝송|신나는 팝|Roar|Katy Perry|||||U
 팝송|신나는 팝|Poker Face|Lady Gaga|||||U
 팝송|신나는 팝|Havana|Camila Cabello|||||U
-팝송|신나는 팝|Señorita|Shawn Mendes & Camila Cabello|||||U
 팝송|신나는 팝|New Rules|Dua Lipa|||||U
 팝송|신나는 팝|Don't Start Now|Dua Lipa|||||U
 팝송|신나는 팝|Save Your Tears|The Weeknd|||||U
@@ -1044,7 +1037,6 @@ R&B|해외 R&B|Best Part|Daniel Caesar|||||C
 힙합|해외 힙합|I Gotta Feeling|Black Eyed Peas|||||U
 힙합|해외 힙합|Where Is the Love?|Black Eyed Peas|||||U
 힙합|해외 힙합|Hey Ya!|Outkast|||||U
-힙합|해외 힙합|Lonely|Akon|||||C
 힙합|해외 힙합|Black and Yellow|Wiz Khalifa|||||U
 J-POP|애니 OST|地球儀 (그대들은 어떻게 살 것인가)|米津玄師|N
 J-POP|애니 OST|オトノケ (단다단)|Creepy Nuts|N
@@ -1412,20 +1404,17 @@ R&B|국내 R&B|Nothing Better|정엽|||||C
 팝송|감성 팝|everything i wanted|Billie Eilish|||||C
 팝송|감성 팝|golden hour|JVKE|||||C
 팝송|감성 팝|Until I Found You|Stephen Sanchez|||||C
-팝송|감성 팝|Apocalypse|Cigarettes After Sex|||||C
 팝송|감성 팝|We Belong Together|Mariah Carey|||||C
 팝송|감성 팝|If I Ain't Got You|Alicia Keys||62094|||C
 팝송|신나는 팝|Crazy in Love|Beyoncé|||||U
 팝송|신나는 팝|Everybody (Backstreet's Back)|Backstreet Boys|||||U
 팝송|신나는 팝|Bye Bye Bye|NSYNC|||||U
-팝송|감성 팝|I Have a Dream|Westlife|||||C
 팝송|감성 팝|How Deep Is Your Love|Bee Gees|||||C
 팝송|감성 팝|Love of My Life|Queen|||||C
 팝송|감성 팝|Imagine|John Lennon|||||C
 팝송|감성 팝|What a Wonderful World|Louis Armstrong|||||C
 팝송|감성 팝|Stand by Me|Ben E. King|||||C
 팝송|감성 팝|Un-Break My Heart|Toni Braxton|||||C
-팝송|감성 팝|I Don't Want to Miss a Thing|Aerosmith|||||C
 팝송|감성 팝|Always|Bon Jovi|||||C
 팝송|감성 팝|To Be with You|Mr. Big|||||C
 팝송|감성 팝|More Than Words|Extreme|||||C
@@ -1486,13 +1475,10 @@ R&B|국내 R&B|Missing You|플라이 투 더 스카이|||||C
 R&B|국내 R&B|boat|죠지|||||C
 R&B|해외 R&B|U Got It Bad|Usher|||||C
 R&B|해외 R&B|Burn|Usher|||||C
-R&B|해외 R&B|Confessions Part II|Usher|||||U
 R&B|해외 R&B|End of the Road|Boyz II Men|||||C
 R&B|해외 R&B|I'll Make Love to You|Boyz II Men|||||C
 R&B|해외 R&B|On Bended Knee|Boyz II Men|||||C
-R&B|해외 R&B|Back at One|Brian McKnight|||||C
 R&B|해외 R&B|7 Days|Craig David|||||U
-R&B|해외 R&B|Walking Away|Craig David|||||C
 R&B|해외 R&B|So Sick|Ne-Yo|||||C
 R&B|해외 R&B|Miss Independent|Ne-Yo|||||U
 R&B|해외 R&B|Because of You|Ne-Yo|||||C
@@ -1513,7 +1499,6 @@ R&B|해외 R&B|Earned It|The Weeknd|||||C
 R&B|해외 R&B|Call Out My Name|The Weeknd|||||C
 R&B|해외 R&B|Thinkin Bout You|Frank Ocean|||||C
 R&B|해외 R&B|Pink + White|Frank Ocean|||||C
-R&B|해외 R&B|Lost|Frank Ocean|||||C
 R&B|해외 R&B|Get You|Daniel Caesar|||||C
 R&B|해외 R&B|Location|Khalid|||||C
 R&B|해외 R&B|Talk|Khalid|||||C
@@ -1527,7 +1512,6 @@ R&B|해외 R&B|No Scrubs|TLC|||||U
 R&B|해외 R&B|Waterfalls|TLC|||||U
 R&B|해외 R&B|Family Affair|Mary J. Blige|||||U
 R&B|해외 R&B|Try Again|Aaliyah|||||U
-R&B|해외 R&B|Pony|Ginuwine|||||U
 R&B|해외 R&B|I Wanna Know|Joe|||||C
 R&B|해외 R&B|Boo'd Up|Ella Mai|||||U
 R&B|해외 R&B|Trip|Ella Mai|||||U
@@ -1541,16 +1525,12 @@ R&B|해외 R&B|Endless Love|Lionel Richie & Diana Ross|||||C
 R&B|해외 R&B|Ain't No Sunshine|Bill Withers|||||C
 R&B|해외 R&B|Lean on Me|Bill Withers|||||C
 R&B|해외 R&B|Let's Stay Together|Al Green|||||C
-R&B|해외 R&B|At Last|Etta James|||||C
 R&B|해외 R&B|Rehab|Amy Winehouse|||||U
-R&B|해외 R&B|Back to Black|Amy Winehouse|||||C
 R&B|해외 R&B|Smooth Operator|Sade|||||C
 R&B|해외 R&B|Cry Me a River|Justin Timberlake|||||C
 R&B|해외 R&B|SLOW DANCING IN THE DARK|Joji|||||C
 R&B|해외 R&B|Bad Habit|Steve Lacy|||||U
-R&B|해외 R&B|telepatía|Kali Uchis|||||U
 R&B|해외 R&B|Redbone|Childish Gambino|||||C
-R&B|해외 R&B|Every Summertime|NIKI|||||C
 록·밴드|밴드|명동콜링|카더가든|||||C
 팝송|감성 팝|I Have Nothing|Whitney Houston|||||C
 팝송|감성 팝|One Moment in Time|Whitney Houston|||||C
@@ -1589,13 +1569,10 @@ R&B|해외 R&B|Every Summertime|NIKI|||||C
 팝송|감성 팝|I'm with You|Avril Lavigne|||||C
 팝송|감성 팝|Because of You|Kelly Clarkson|||||C
 팝송|감성 팝|Breakeven|The Script|||||U
-팝송|감성 팝|The Man Who Can't Be Moved|The Script|||||C
 팝송|감성 팝|Chasing Cars|Snow Patrol|||||C
 팝송|감성 팝|The Scientist|Coldplay|||||C
 팝송|신나는 팝|Something Just Like This|The Chainsmokers & Coldplay|||||U
-팝송|감성 팝|You and Me|Lifehouse|||||C
 팝송|감성 팝|Iris|Goo Goo Dolls|||||U
-팝송|감성 팝|Hey There Delilah|Plain White T's|||||C
 팝송|감성 팝|Gravity|John Mayer|||||C
 팝송|감성 팝|Daughters|John Mayer|||||C
 팝송|감성 팝|Supermarket Flowers|Ed Sheeran|||||C
@@ -1613,18 +1590,14 @@ R&B|해외 R&B|Every Summertime|NIKI|||||C
 팝송|감성 팝|Lover|Taylor Swift|||||C
 팝송|감성 팝|From The Start|Laufey|N||||C
 팝송|감성 팝|That's So True|Gracie Abrams|N||||C
-팝송|감성 팝|Another Love|Tom Odell|||||C
 팝송|감성 팝|Home|Michael Bublé|||||C
 팝송|감성 팝|Everything|Michael Bublé|||||C
 팝송|감성 팝|It Will Rain|Bruno Mars|||||U
-팝송|감성 팝|Just Give Me a Reason|P!nk|||||C
 팝송|감성 팝|Diamonds|Rihanna|||||C
 팝송|감성 팝|The One That Got Away|Katy Perry|||||U
 팝송|감성 팝|Skyscraper|Demi Lovato|||||C
 팝송|감성 팝|The Climb|Miley Cyrus|||||C
-팝송|신나는 팝|Thriller|Michael Jackson|||||U
 팝송|신나는 팝|Smooth Criminal|Michael Jackson|||||U
-팝송|신나는 팝|Black or White|Michael Jackson|||||U
 팝송|신나는 팝|Material Girl|Madonna|||||U
 팝송|신나는 팝|Wake Me Up Before You Go-Go|Wham!|||||U
 팝송|신나는 팝|September|Earth, Wind & Fire|||||U
@@ -1636,12 +1609,9 @@ R&B|해외 R&B|Every Summertime|NIKI|||||C
 팝송|신나는 팝|Don't Stop Believin'|Journey|||||U
 팝송|신나는 팝|Africa|Toto|||||C
 팝송|신나는 팝|Never Gonna Give You Up|Rick Astley|||||U
-팝송|신나는 팝|Oops!...I Did It Again|Britney Spears|||||U
-팝송|신나는 팝|Genie in a Bottle|Christina Aguilera|||||U
 팝송|신나는 팝|Livin' la Vida Loca|Ricky Martin|||||U
 팝송|신나는 팝|Barbie Girl|Aqua|||||U
 팝송|신나는 팝|Hips Don't Lie|Shakira|||||U
-팝송|신나는 팝|Say It Right|Nelly Furtado|||||U
 팝송|신나는 팝|Hollaback Girl|Gwen Stefani|||||U
 팝송|신나는 팝|Boom Boom Pow|Black Eyed Peas|||||U
 팝송|신나는 팝|Hot n Cold|Katy Perry|||||U
@@ -1679,7 +1649,6 @@ R&B|해외 R&B|Every Summertime|NIKI|||||C
 팝송|신나는 팝|Feel It Still|Portugal. The Man|||||U
 팝송|신나는 팝|Pumped Up Kicks|Foster the People|||||U
 팝송|신나는 팝|Pompeii|Bastille|||||U
-팝송|신나는 팝|Little Talks|Of Monsters and Men|||||U
 팝송|신나는 팝|Mr. Brightside|The Killers|||||C
 팝송|신나는 팝|Use Somebody|Kings of Leon|||||C
 팝송|신나는 팝|Welcome to My Life|Simple Plan|||||U
@@ -1693,11 +1662,9 @@ R&B|해외 R&B|Every Summertime|NIKI|||||C
 힙합|해외 힙합|Stan|Eminem|||||U
 힙합|해외 힙합|In My Feelings|Drake|||||U
 힙합|해외 힙합|Better Now|Post Malone|||||U
-힙합|해외 힙합|Money Trees|Kendrick Lamar|||||U
 힙합|해외 힙합|This Is America|Childish Gambino|||||C
 힙합|해외 힙합|INDUSTRY BABY|Lil Nas X|||||U
 힙합|해외 힙합|Jump Around|House of Pain|||||U
-힙합|해외 힙합|It Wasn't Me|Shaggy|||||U
 힙합|해외 힙합|Right Round|Flo Rida|||||U
 힙합|해외 힙합|Whistle|Flo Rida|||||U
 힙합|해외 힙합|Airplanes|B.o.B|||||U
@@ -1708,13 +1675,11 @@ R&B|해외 R&B|Every Summertime|NIKI|||||C
 팝송|영화·OST|A Whole New World (알라딘)|Peabo Bryson & Regina Belle|||||C
 팝송|영화·OST|Speechless (알라딘)|Naomi Scott||23363
 팝송|영화·OST|Beauty and the Beast (미녀와 야수)|Celine Dion & Peabo Bryson|||||C
-팝송|영화·OST|How Far I'll Go (모아나)|Auli'i Cravalho
 팝송|영화·OST|Part of Your World (인어공주)|Jodi Benson|||||C
 팝송|영화·OST|Colors of the Wind (포카혼타스)|Vanessa Williams|||||C
 팝송|영화·OST|Can You Feel the Love Tonight (라이온 킹)|Elton John|||||C
 팝송|영화·OST|You'll Be in My Heart (타잔)|Phil Collins|||||C
 팝송|영화·OST|Reflection (뮬란)|Christina Aguilera|||||C
-팝송|영화·OST|We Don't Talk About Bruno (엔칸토)|Encanto Cast|||||U
 팝송|영화·OST|Surface Pressure (엔칸토)|Jessica Darrow|||||U
 팝송|영화·OST|This Is Me (위대한 쇼맨)|Keala Settle|||||U
 팝송|영화·OST|Rewrite the Stars (위대한 쇼맨)|Zac Efron & Zendaya|||||C
@@ -1803,7 +1768,6 @@ R&B|국내 R&B|seesaw|크러쉬 & 아이유|N||||C
 팝송|신나는 팝|Manchild|Sabrina Carpenter|N||||U
 팝송|신나는 팝|Just Keep Watching|Tate McRae|N||||U
 팝송|신나는 팝|Sports car|Tate McRae|N||||U
-팝송|신나는 팝|Housewife|Tate McRae|N||||U
 팝송|감성 팝|Man I Need|Olivia Dean|N||||C
 팝송|감성 팝|back to friends|sombr|N||||C
 팝송|신나는 팝|undressed|sombr|N||||U
@@ -1960,16 +1924,12 @@ J-POP|애니 OST|Plazma (기동전사 건담 GQuuuuuuX)|米津玄師|N|52905
 팝송|신나는 팝|Timeless|The Weeknd & Playboi Carti|N||||U
 팝송|감성 팝|WILDFLOWER|Billie Eilish|N||||C
 팝송|신나는 팝|Messy|Lola Young|N||||U
-팝송|감성 팝|Stargazing|Myles Smith|N||||C
-팝송|신나는 팝|No One Noticed|The Marías|N||||U
 팝송|신나는 팝|Too Sweet|Hozier|N||||U
 팝송|감성 팝|Sailor Song|Gigi Perez|N||||C
 팝송|감성 팝|Sorry I'm Here for Someone Else|Benson Boone|N||||C
 팝송|신나는 팝|Bed Chem|Sabrina Carpenter|N||||U
 팝송|신나는 팝|DtMF|Bad Bunny|N||||U
-팝송|감성 팝|Blue Strips|Jessie Murph|N||||C
 팝송|감성 팝|What I Want|Morgan Wallen ft. Tate McRae|N||||C
-힙합|해외 힙합|TV Off|Kendrick Lamar|N||||U
 힙합|해외 힙합|squabble up|Kendrick Lamar|N||||U
 힙합|해외 힙합|NOKIA|Drake|N||||U
 R&B|해외 R&B|Love Me Not|Ravyn Lenae|N
@@ -4506,18 +4466,14 @@ J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|
 팝송|신나는 팝|ME!|Taylor Swift|||||U
 팝송|감성 팝|cardigan|Taylor Swift|||||C
 팝송|감성 팝|willow|Taylor Swift|||||C
-팝송|감성 팝|exile|Taylor Swift|||||C
-팝송|감성 팝|august|Taylor Swift|||||C
 팝송|신나는 팝|Look What You Made Me Do|Taylor Swift|||||U
 팝송|신나는 팝|I Knew You Were Trouble|Taylor Swift|||||U
-팝송|감성 팝|Teardrops on My Guitar|Taylor Swift|||||C
 팝송|감성 팝|Back to December|Taylor Swift|||||C
 팝송|감성 팝|Enchanted|Taylor Swift|||||C
 팝송|감성 팝|All Too Well|Taylor Swift|||||C
 팝송|신나는 팝|Karma|Taylor Swift|||||U
 팝송|신나는 팝|Lavender Haze|Taylor Swift|||||U
 팝송|감성 팝|Fortnight|Taylor Swift|N||||C
-팝송|신나는 팝|Out of the Woods|Taylor Swift|||||U
 팝송|감성 팝|Count on Me|Bruno Mars|||||C
 팝송|신나는 팝|Finesse|Bruno Mars|||||U
 팝송|신나는 팝|Young Girls|Bruno Mars|||||U
@@ -4531,11 +4487,8 @@ J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|
 팝송|감성 팝|Afterglow|Ed Sheeran|||||C
 팝송|감성 팝|Happier|Ed Sheeran|||||C
 팝송|감성 팝|Give Me Love|Ed Sheeran|||||C
-팝송|감성 팝|Hometown Glory|Adele|||||C
 팝송|감성 팝|Chasing Pavements|Adele|||||C
 팝송|신나는 팝|Rumour Has It|Adele|||||U
-팝송|신나는 팝|Send My Love (To Your New Lover)|Adele|||||C
-팝송|신나는 팝|Water Under the Bridge|Adele|||||U
 팝송|감성 팝|Love In The Dark|Adele|||||C
 팝송|신나는 팝|Animals|Maroon 5|||||C
 팝송|신나는 팝|Maps|Maroon 5|||||U
@@ -4546,10 +4499,8 @@ J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|
 팝송|영화·OST|Lost Stars (비긴 어게인)|Adam Levine|||||C
 팝송|감성 팝|Fool Again|Westlife|||||C
 팝송|감성 팝|World of Our Own|Westlife|||||C
-팝송|감성 팝|What Makes a Man|Westlife|||||C
 팝송|감성 팝|You Raise Me Up|Westlife|||||C
 팝송|감성 팝|Queen of My Heart|Westlife|||||C
-팝송|감성 팝|Soledad|Westlife|||||C
 팝송|감성 팝|ocean eyes|Billie Eilish|||||C
 팝송|감성 팝|idontwannabeyouanymore|Billie Eilish|||||C
 팝송|영화·OST|No Time To Die (007 노 타임 투 다이)|Billie Eilish|||||C
@@ -4559,9 +4510,7 @@ J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|
 팝송|신나는 팝|Therefore I Am|Billie Eilish|||||C
 팝송|신나는 팝|bury a friend|Billie Eilish|||||U
 팝송|신나는 팝|deja vu|Olivia Rodrigo|||||U
-팝송|감성 팝|happier|Olivia Rodrigo|||||C
 팝송|감성 팝|enough for you|Olivia Rodrigo|||||C
-팝송|감성 팝|favorite crime|Olivia Rodrigo|||||C
 팝송|신나는 팝|get him back!|Olivia Rodrigo|||||U
 팝송|감성 팝|Man in the Mirror|Michael Jackson|||||C
 팝송|감성 팝|You Are Not Alone|Michael Jackson|||||C
@@ -4604,7 +4553,6 @@ J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|
 팝송|감성 팝|10,000 Hours|Dan + Shay & Justin Bieber|||||C
 팝송|신나는 팝|Let Me Love You|DJ Snake ft. Justin Bieber|||||U
 팝송|신나는 팝|It's Time|Imagine Dragons|||||U
-팝송|신나는 팝|On Top of the World|Imagine Dragons|||||U
 팝송|신나는 팝|Whatever It Takes|Imagine Dragons|||||U
 팝송|신나는 팝|Bones|Imagine Dragons|||||U
 팝송|신나는 팝|Bad Liar|Imagine Dragons|||||C
@@ -4615,7 +4563,6 @@ J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|
 팝송|신나는 팝|The Hills|The Weeknd|||||C
 팝송|신나는 팝|I Feel It Coming|The Weeknd|||||U
 팝송|감성 팝|Out of Time|The Weeknd|||||C
-팝송|감성 팝|Less Than Zero|The Weeknd|||||C
 팝송|신나는 팝|Nonsense|Sabrina Carpenter|||||U
 팝송|신나는 팝|Feather|Sabrina Carpenter|N||||U
 팝송|신나는 팝|Tears|Sabrina Carpenter|N||||U
@@ -4667,7 +4614,6 @@ J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|
 팝송|감성 팝|you broke me first|Tate McRae|||||C
 팝송|신나는 팝|Unholy|Sam Smith & Kim Petras|||||U
 팝송|신나는 팝|Dancing with a Stranger|Sam Smith & Normani|||||U
-팝송|신나는 팝|Latch|Disclosure ft. Sam Smith|||||U
 팝송|감성 팝|Fire on Fire|Sam Smith|||||C
 팝송|영화·OST|Writing's on the Wall (007 스펙터)|Sam Smith|||||C
 힙합|해외 힙합|Psycho|Post Malone|||||U
@@ -4677,7 +4623,6 @@ J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|
 팝송|감성 팝|Chemical|Post Malone|||||C
 팝송|감성 팝|Falling|Harry Styles|||||C
 팝송|신나는 팝|Late Night Talking|Harry Styles|||||U
-팝송|감성 팝|Matilda|Harry Styles|||||C
 팝송|신나는 팝|One Kiss|Calvin Harris & Dua Lipa|||||U
 팝송|신나는 팝|Houdini|Dua Lipa|N||||U
 팝송|영화·OST|Dance The Night (바비)|Dua Lipa|N||||U
@@ -4739,7 +4684,6 @@ J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|
 힙합|해외 힙합|Godzilla|Eminem ft. Juice WRLD|||||U
 힙합|해외 힙합|Houdini|Eminem|N||||U
 힙합|해외 힙합|The Monster|Eminem ft. Rihanna|||||U
-힙합|해외 힙합|Monster|Kanye West|||||U
 팝송|신나는 팝|What I've Done|Linkin Park|||||U
 팝송|신나는 팝|Somewhere I Belong|Linkin Park|||||U
 팝송|신나는 팝|Breaking the Habit|Linkin Park|||||U
@@ -4767,7 +4711,6 @@ J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|
 팝송|감성 팝|Rainy Days and Mondays|Carpenters|||||C
 팝송|감성 팝|Superstar|Carpenters|||||C
 팝송|신나는 팝|Please Mr. Postman|Carpenters|||||U
-팝송|감성 팝|Rocket Man|Elton John|||||C
 팝송|감성 팝|Tiny Dancer|Elton John|||||C
 팝송|신나는 팝|I'm Still Standing|Elton John|||||U
 팝송|감성 팝|Candle in the Wind|Elton John|||||C
@@ -4776,7 +4719,6 @@ J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|
 팝송|감성 팝|Lost in Love|Air Supply|||||C
 팝송|감성 팝|All Out of Love|Air Supply|||||C
 팝송|감성 팝|Against All Odds|Phil Collins|||||C
-팝송|감성 팝|Careless Whisper|George Michael|||||C
 팝송|신나는 팝|Faith|George Michael|||||C
 팝송|감성 팝|Time After Time|Cyndi Lauper|||||C
 팝송|신나는 팝|Like a Virgin|Madonna|||||U
@@ -4818,7 +4760,6 @@ J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|
 팝송|신나는 팝|Hysteria|Muse|||||U
 팝송|신나는 팝|Starlight|Muse|||||U
 팝송|신나는 팝|Zombie|The Cranberries|||||U
-팝송|감성 팝|Linger|The Cranberries|||||C
 팝송|감성 팝|Dreams|The Cranberries|||||U
 팝송|감성 팝|Don't Speak|No Doubt|||||C
 팝송|신나는 팝|Ironic|Alanis Morissette|||||C
@@ -4833,8 +4774,6 @@ J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|
 팝송|신나는 팝|Candyman|Christina Aguilera|||||U
 팝송|신나는 팝|Domino|Jessie J|||||C
 팝송|감성 팝|Flashlight|Jessie J|||||C
-팝송|감성 팝|Try|P!nk|||||U
-팝송|신나는 팝|So What|P!nk|||||U
 팝송|신나는 팝|Stronger (What Doesn't Kill You)|Kelly Clarkson|||||U
 팝송|신나는 팝|Breakaway|Kelly Clarkson|||||C
 팝송|신나는 팝|Cheap Thrills|Sia|||||U
@@ -4849,30 +4788,16 @@ J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|
 팝송|감성 팝|Without Me|Halsey|||||C
 팝송|감성 팝|I Won't Give Up|Jason Mraz|||||C
 팝송|감성 팝|Conversations in the Dark|John Legend|||||C
-팝송|감성 팝|Impossible|James Arthur|||||C
 팝송|감성 팝|Hold Me While You Wait|Lewis Capaldi|||||C
-팝송|감성 팝|Forget Me|Lewis Capaldi|||||C
-팝송|감성 팝|Dancing On My Own|Calum Scott|||||C
-팝송|감성 팝|Waves|Dean Lewis|||||C
-팝송|신나는 팝|Work Song|Hozier|||||U
 팝송|신나는 팝|Riptide|Vance Joy|||||U
-팝송|신나는 팝|Shotgun|George Ezra|||||U
-팝송|신나는 팝|Budapest|George Ezra|||||U
 팝송|감성 팝|7 Years|Lukas Graham|||||C
-팝송|신나는 팝|I Took a Pill in Ibiza|Mike Posner|||||U
 팝송|신나는 팝|I Lived|OneRepublic|||||C
 팝송|신나는 팝|Secrets|OneRepublic|||||C
 팝송|신나는 팝|My Songs Know What You Did in the Dark|Fall Out Boy|||||U
 팝송|신나는 팝|Still Into You|Paramore|||||U
 팝송|신나는 팝|Somebody Told Me|The Killers|||||U
-팝송|신나는 팝|505|Arctic Monkeys|||||U
 팝송|감성 팝|I Wanna Be Yours|Arctic Monkeys|||||C
-팝송|신나는 팝|R U Mine?|Arctic Monkeys|||||U
 팝송|감성 팝|Somebody Else|The 1975|||||C
-팝송|감성 팝|About You|The 1975|||||C
-팝송|감성 팝|Sweet|Cigarettes After Sex|||||C
-팝송|감성 팝|K.|Cigarettes After Sex|||||C
-팝송|감성 팝|Video Games|Lana Del Rey|||||C
 팝송|신나는 팝|Kiss Me More|Doja Cat ft. SZA|||||U
 팝송|신나는 팝|Woman|Doja Cat|||||U
 힙합|해외 힙합|Paint The Town Red|Doja Cat|N||||U
@@ -4882,7 +4807,6 @@ J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|
 힙합|해외 힙합|I Like It|Cardi B, Bad Bunny & J Balvin|||||U
 팝송|신나는 팝|Starships|Nicki Minaj|||||U
 팝송|신나는 팝|Give Me Everything|Pitbull ft. Ne-Yo|||||U
-팝송|신나는 팝|Fireball|Pitbull|||||U
 팝송|신나는 팝|Club Can't Handle Me|Flo Rida ft. David Guetta|||||U
 팝송|신나는 팝|Sexy and I Know It|LMFAO|||||U
 팝송|신나는 팝|Let's Get It Started|Black Eyed Peas|||||U
@@ -4894,17 +4818,13 @@ J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|
 힙합|해외 힙합|Billionaire|Travie McCoy ft. Bruno Mars|||||U
 힙합|해외 힙합|Young, Wild & Free|Snoop Dogg & Wiz Khalifa ft. Bruno Mars|||||U
 힙합|해외 힙합|All the Stars|Kendrick Lamar & SZA|||||U
-힙합|해외 힙합|All Girls Are the Same|Juice WRLD|||||U
 팝송|신나는 팝|Despacito|Luis Fonsi ft. Daddy Yankee|||||U
 팝송|신나는 팝|Whenever, Wherever|Shakira|||||U
 팝송|감성 팝|Hero|Enrique Iglesias|||||C
-팝송|신나는 팝|Bailando|Enrique Iglesias|||||U
 팝송|신나는 팝|Everybody Wants to Rule the World|Tears for Fears|||||U
 팝송|신나는 팝|Don't You (Forget About Me)|Simple Minds|||||U
-팝송|영화·OST|Under the Sea (인어공주)|Samuel E. Wright|||||U
 팝송|영화·OST|You've Got a Friend in Me (토이 스토리)|Randy Newman|||||U
 팝송|영화·OST|I See the Light (라푼젤)|Mandy Moore & Zachary Levi|||||C
-팝송|영화·OST|Defying Gravity (위키드)|Cynthia Erivo & Ariana Grande|N
 팝송|영화·OST|Popular (위키드)|Ariana Grande|N||||U
 팝송|영화·OST|Over the Rainbow (오즈의 마법사)|Judy Garland|||||C
 팝송|영화·OST|Lady Marmalade (물랑 루즈)|Christina Aguilera, Lil' Kim, Mýa & P!nk|||||U
@@ -4918,13 +4838,10 @@ J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|
 팝송|캐롤|Santa Tell Me|Ariana Grande|||||U
 팝송|캐롤|Mistletoe|Justin Bieber|||||C
 팝송|캐롤|Jingle Bell Rock|Bobby Helms|||||U
-팝송|캐롤|Feliz Navidad|José Feliciano|||||U
 팝송|캐롤|It's Beginning to Look a Lot Like Christmas|Michael Bublé|||||U
 팝송|캐롤|Snowman|Sia|||||C
 팝송|캐롤|Underneath the Tree|Kelly Clarkson|||||U
-팝송|캐롤|White Christmas|Bing Crosby|||||C
 팝송|캐롤|Let It Snow! Let It Snow! Let It Snow!|Dean Martin|||||U
-팝송|캐롤|Happy Xmas (War Is Over)|John Lennon|||||C
 R&B|해외 R&B|All Night Long (All Night)|Lionel Richie|||||U
 R&B|해외 R&B|Say You, Say Me|Lionel Richie|||||C
 R&B|해외 R&B|Part-Time Lover|Stevie Wonder|||||U
@@ -5387,7 +5304,6 @@ R&B|국내 R&B|아무래도 난|주시크|||||C
 힙합|해외 힙합|All of the Lights|Kanye West|||||U
 힙합|해외 힙합|Flashing Lights|Kanye West|||||U
 힙합|해외 힙합|Touch the Sky|Kanye West|||||U
-힙합|해외 힙합|99 Problems|Jay-Z|||||U
 힙합|해외 힙합|Run This Town|Jay-Z ft. Rihanna & Kanye West|||||U
 힙합|해외 힙합|Smack That|Akon ft. Eminem|||||U
 힙합|해외 힙합|Right Now (Na Na Na)|Akon|||||U
@@ -5396,58 +5312,39 @@ R&B|국내 R&B|아무래도 난|주시크|||||C
 힙합|해외 힙합|Ride wit Me|Nelly|||||U
 힙합|해외 힙합|Candy Shop|50 Cent|||||U
 힙합|해외 힙합|21 Questions|50 Cent|||||U
-힙합|해외 힙합|Gin and Juice|Snoop Dogg|||||U
 힙합|해외 힙합|Still D.R.E.|Dr. Dre ft. Snoop Dogg|||||U
 힙합|해외 힙합|The Next Episode|Dr. Dre ft. Snoop Dogg|||||U
 힙합|해외 힙합|Changes|2Pac|||||C
-힙합|해외 힙합|Dear Mama|2Pac|||||C
 힙합|해외 힙합|Hypnotize|The Notorious B.I.G.|||||U
-힙합|해외 힙합|Big Poppa|The Notorious B.I.G.|||||U
 힙합|해외 힙합|Ms. Jackson|Outkast|||||U
-힙합|해외 힙합|Roses|Outkast|||||U
 힙합|해외 힙합|Lollipop|Lil Wayne|||||U
-힙합|해외 힙합|A Milli|Lil Wayne|||||U
 힙합|해외 힙합|Whatever You Like|T.I.|||||U
 힙합|해외 힙합|Live Your Life|T.I. ft. Rihanna|||||U
 힙합|해외 힙합|Alright|Kendrick Lamar|||||U
-힙합|해외 힙합|LOYALTY.|Kendrick Lamar ft. Rihanna|||||U
 힙합|해외 힙합|MIDDLE CHILD|J. Cole|||||U
 힙합|해외 힙합|Wet Dreamz|J. Cole|||||U
-힙합|해외 힙합|Love Yourz|J. Cole|||||C
-힙합|해외 힙합|Started From the Bottom|Drake|||||U
 힙합|해외 힙합|Take Care|Drake ft. Rihanna|||||C
 힙합|해외 힙합|Headlines|Drake|||||U
 힙합|해외 힙합|Best I Ever Had|Drake|||||U
 힙합|해외 힙합|FE!N|Travis Scott|||||U
-힙합|해외 힙합|BUTTERFLY EFFECT|Travis Scott|||||U
 힙합|해외 힙합|Self Care|Mac Miller|||||C
 힙합|해외 힙합|Good News|Mac Miller|||||C
 힙합|해외 힙합|EARFQUAKE|Tyler, The Creator|||||U
 힙합|해외 힙합|See You Again|Tyler, The Creator|||||C
-힙합|해외 힙합|3005|Childish Gambino|||||U
 힙합|해외 힙합|First Class|Jack Harlow|||||U
 힙합|해외 힙합|WHATS POPPIN|Jack Harlow|||||U
 힙합|해외 힙합|Savage|Megan Thee Stallion|||||U
-힙합|해외 힙합|a lot|21 Savage|||||U
 힙합|해외 힙합|Mask Off|Future|||||C
 힙합|해외 힙합|Bad and Boujee|Migos|||||U
-힙합|해외 힙합|XO Tour Llif3|Lil Uzi Vert|||||U
 힙합|해외 힙합|Robbery|Juice WRLD|||||U
 힙합|해외 힙합|The Box|Roddy Ricch|||||U
 힙합|해외 힙합|ROCKSTAR|DaBaby ft. Roddy Ricch|||||U
 힙합|해외 힙합|Sprinter|Dave & Central Cee|||||U
 힙합|해외 힙합|Let You Down|NF|||||C
-힙합|해외 힙합|Ice Ice Baby|Vanilla Ice|||||U
-힙합|해외 힙합|(You Gotta) Fight for Your Right (To Party!)|Beastie Boys|||||U
-힙합|해외 힙합|It's Tricky|Run-DMC|||||U
 힙합|해외 힙합|Jump|Kris Kross|||||U
 힙합|해외 힙합|Temperature|Sean Paul|||||C
-힙합|해외 힙합|Day 'n' Nite|Kid Cudi|||||C
-힙합|해외 힙합|Pursuit of Happiness|Kid Cudi|||||C
 힙합|해외 힙합|Get Ur Freak On|Missy Elliott|||||U
-힙합|해외 힙합|Work It|Missy Elliott|||||U
 힙합|해외 힙합|Look at Me Now|Chris Brown ft. Lil Wayne & Busta Rhymes|||||U
-R&B|해외 R&B|Killing Me Softly with His Song|Fugees|||||C
 R&B|해외 R&B|My Boo|Usher & Alicia Keys|||||C
 R&B|해외 R&B|U Remind Me|Usher|||||U
 R&B|해외 R&B|Climax|Usher|||||C
@@ -5456,34 +5353,19 @@ R&B|해외 R&B|No Guidance|Chris Brown ft. Drake|||||C
 R&B|해외 R&B|Whatcha Say|Jason Derulo|||||U
 R&B|해외 R&B|Girl on Fire|Alicia Keys|||||U
 R&B|해외 R&B|Drunk in Love|Beyoncé ft. Jay-Z|||||U
-R&B|해외 R&B|CUFF IT|Beyoncé|||||U
 R&B|해외 R&B|Deja Vu|Beyoncé ft. Jay-Z|||||U
 R&B|해외 R&B|Saturn|SZA|||||C
 R&B|해외 R&B|Love Galore|SZA ft. Travis Scott|||||C
-R&B|해외 R&B|Focus|H.E.R.|||||C
-R&B|해외 R&B|Japanese Denim|Daniel Caesar|||||C
-R&B|해외 R&B|Dead Man Walking|Brent Faiyaz|||||C
 R&B|해외 R&B|Super Rich Kids|Frank Ocean|||||C
-R&B|해외 R&B|Novacane|Frank Ocean|||||C
 R&B|해외 R&B|Young Dumb & Broke|Khalid|||||U
-R&B|해외 R&B|Nights Like This|Kehlani ft. Ty Dolla $ign|||||C
 R&B|해외 R&B|Nasty|Tinashe|||||U
-R&B|해외 R&B|On My Mama|Victoria Monét|||||U
-R&B|해외 R&B|Hrs and Hrs|Muni Long|||||C
-R&B|해외 R&B|ICU|Coco Jones|||||C
 R&B|해외 R&B|beside you|keshi|||||C
-R&B|해외 R&B|When Can I See You|Babyface|||||C
-R&B|해외 R&B|Don't Let Go (Love)|En Vogue|||||U
 R&B|해외 R&B|The Boy Is Mine|Brandy & Monica|||||U
 R&B|해외 R&B|Love|Musiq Soulchild|||||C
 R&B|해외 R&B|Never Too Much|Luther Vandross|||||U
-R&B|해외 R&B|Let's Get It On|Marvin Gaye|||||C
-R&B|해외 R&B|Sexual Healing|Marvin Gaye|||||C
 R&B|해외 R&B|(Sittin' On) The Dock of the Bay|Otis Redding|||||C
-R&B|해외 R&B|A Change Is Gonna Come|Sam Cooke|||||C
 R&B|해외 R&B|Georgia on My Mind|Ray Charles|||||C
 R&B|해외 R&B|Just the Two of Us|Grover Washington Jr. ft. Bill Withers|||||C
-R&B|해외 R&B|Signed, Sealed, Delivered I'm Yours|Stevie Wonder|||||U
 R&B|해외 R&B|That's the Way Love Goes|Janet Jackson|||||C
 팝송|감성 팝|Here With Me|d4vd|||||C
 힙합|신나는 힙합|가드올리고 Bounce|바비|||||U
@@ -5614,7 +5496,6 @@ K-POP|솔로|오늘부터 1일|케이윌|||||U
 팝송|감성 팝|Cry for Me|The Weeknd|N||||C
 팝송|신나는 팝|Revolving Door|Tate McRae|N||||U
 팝송|영화·OST|Free|Rumi & Jinu|N
-팝송|영화·OST|Takedown|HUNTR/X|N
 팝송|감성 팝|Folded|Kehlani|N||||C
 팝송|신나는 팝|Lovin on Me|Jack Harlow|||||U
 팝송|감성 팝|Million Dollar Baby|Tommy Richman|||||C
@@ -5624,35 +5505,21 @@ K-POP|솔로|오늘부터 1일|케이윌|||||U
 팝송|감성 팝|End of Beginning|Djo|||||C
 팝송|신나는 팝|Hot to Go!|Chappell Roan|||||U
 팝송|신나는 팝|I Like the Way You Kiss Me|Artemas|||||U
-팝송|신나는 팝|Exes|Tate McRae|||||U
 힙합|해외 힙합|Creepin'|Metro Boomin, The Weeknd & 21 Savage|||||U
-팝송|감성 팝|Fast Car|Tracy Chapman|||||C
-팝송|신나는 팝|I'm Good (Blue)|David Guetta & Bebe Rexha|||||U
 팝송|신나는 팝|Boy's a Liar Pt. 2|PinkPantheress & Ice Spice|||||U
-팝송|감성 팝|Favorite Song|Toosii|||||C
 힙합|해외 힙합|Players|Coi Leray|||||U
-팝송|신나는 팝|Barbie World|Nicki Minaj & Ice Spice|||||U
-팝송|감성 팝|Escapism|RAYE|||||C
-팝송|감성 팝|Shirt|SZA|||||C
 팝송|신나는 팝|Made You Look|Meghan Trainor|||||U
 팝송|감성 팝|Daylight|David Kushner|||||C
 힙합|해외 힙합|Super Freaky Girl|Nicki Minaj|||||U
-팝송|감성 팝|Nobody Gets Me|SZA|||||C
 팝송|신나는 팝|I Like You (A Happier Song)|Post Malone & Doja Cat|||||U
-힙합|해외 힙합|Rich Flex|Drake & 21 Savage|||||U
 팝송|신나는 팝|Lemon Tree|Fool's Garden|||||U
 팝송|신나는 팝|Baby|Justin Bieber|||||U
-팝송|감성 팝|Older|Sasha Alex Sloan|||||C
-팝송|신나는 팝|Before He Cheats|Carrie Underwood|||||C
 팝송|감성 팝|Bleeding Love|Leona Lewis|||||U
 팝송|감성 팝|If I Were a Boy|Beyoncé|||||C
 팝송|감성 팝|Officially Missing You|Tamia|||||C
-팝송|감성 팝|Beautiful in White|Shane Filan|||||C
 팝송|감성 팝|Listen|Beyoncé|||||C
-팝송|감성 팝|Nothing's Gonna Change My Love for You|George Benson|||||C
 팝송|감성 팝|Wonderful Tonight|Eric Clapton|||||C
 팝송|감성 팝|I Lay My Love on You|Westlife|||||C
-팝송|감성 팝|Bubbly|Colbie Caillat|||||C
 팝송|감성 팝|Hall of Fame|The Script|||||C
 팝송|감성 팝|Haven't Met You Yet|Michael Bublé|||||C
 팝송|감성 팝|How to Save a Life|The Fray|||||C
@@ -5669,23 +5536,15 @@ K-POP|솔로|오늘부터 1일|케이윌|||||U
 팝송|감성 팝|Fight Song|Rachel Platten|||||C
 힙합|해외 힙합|Love Me|Lil Wayne|||||U
 힙합|해외 힙합|Montero (Call Me by Your Name)|Lil Nas X|||||U
-힙합|해외 힙합|Black Beatles|Rae Sremmurd|||||U
 힙합|해외 힙합|WAP|Cardi B|||||U
 힙합|해외 힙합|Fancy|Iggy Azalea|||||U
 팝송|감성 팝|Pov|Ariana Grande|||||C
 팝송|신나는 팝|Brutal|Olivia Rodrigo|||||U
 팝송|감성 팝|Die for You|Joji|||||C
-팝송|감성 팝|Romantic Homicide|d4vd|||||C
 팝송|감성 팝|Sweater Weather|The Neighbourhood|||||C
-팝송|감성 팝|Daddy Issues|The Neighbourhood|||||C
-팝송|감성 팝|Line Without a Hook|Ricky Montgomery|||||C
-팝송|감성 팝|Mr. Loverman|Ricky Montgomery|||||C
-팝송|감성 팝|Night We Met|Lord Huron|||||C
-팝송|감성 팝|Little Do You Know|Alex & Sierra|||||C
 팝송|감성 팝|Let Me Down Slowly|Alec Benjamin|||||C
 팝송|감성 팝|Steal the Show|Lauv|||||C
 팝송|감성 팝|Wish You the Best|Lewis Capaldi|||||C
-팝송|감성 팝|Kiss Me|Ed Sheeran|||||C
 팝송|감성 팝|Dive|Ed Sheeran|||||C
 힙합|신나는 힙합|Tough Cookie|지코|||||U
 힙합|신나는 힙합|사람|지코|||||U
@@ -5999,44 +5858,20 @@ K-POP|걸그룹|원더우먼|브라운아이드걸스|||||U
 발라드|여자 발라드|어쩌다|브라운아이드걸스|||||C
 발라드|여자 발라드|한 여름밤의 꿈|브라운아이드걸스|||||C
 발라드|여자 발라드|내가 날 버린 이유|브라운아이드걸스|||||C
-R&B|해외 R&B|Don't Leave Me This Way|Thelma Houston|||||U
 R&B|해외 R&B|Someday (From "The Hunchback Of Notre Dame")|All-4-One|||||C
-팝송|신나는 팝|Blue (Da Ba Dee)|Eiffel 65|||||U
-힙합|해외 힙합|Bag Lady|Erykah Badu|||||C
 팝송|신나는 팝|All You Wanted|Michelle Branch|||||U
 R&B|해외 R&B|Dirrty|Christina Aguilera & Redman|||||U
 힙합|해외 힙합|Bump, Bump, Bump|B2K & P. Diddy|||||U
-팝송|신나는 팝|Old Days|Chicago|||||U
 팝송|신나는 팝|Born To Run|Bruce Springsteen|||||U
 R&B|해외 R&B|Copacabana (at The Copa)|Barry Manilow|||||U
-R&B|해외 R&B|A Little More Love|Olivia Newton-John|||||C
 팝송|신나는 팝|Dance The Night Away|Van Halen|||||U
-R&B|해외 R&B|Sail On|Commodores|||||C
-R&B|해외 R&B|Still|Commodores|||||C
-팝송|신나는 팝|Private Eyes|Daryl Hall John Oates|||||U
-팝송|신나는 팝|Point Of No Return|Expose|||||U
-R&B|해외 R&B|Rocket 2 U|The Jets|||||U
-팝송|신나는 팝|Circle In The Sand|Belinda Carlisle|||||U
-팝송|신나는 팝|Nobody's Fool (Theme From "Caddyshack II")|Kenny Loggins|||||U
-팝송|감성 팝|Didn't I (Blow Your Mind)|New Kids On The Block|||||C
-팝송|감성 팝|Price Of Love|Bad English|||||C
-힙합|해외 힙합|Shoop|Salt-N-Pepa|||||U
-힙합|해외 힙합|1, 2, 3, 4 (Sumpin' New)|Coolio|||||U
 R&B|해외 R&B|Can't Stop|Red Hot Chili Peppers|||||U
-힙합|해외 힙합|Dirt Off Your Shoulder|JAY-Z|||||U
 힙합|해외 힙합|Ch-Check It Out|Beastie Boys|||||U
 팝송|신나는 팝|4 Minutes|Madonna & Justin Timberlake & Timbaland|||||U
-R&B|해외 R&B|Nobody's Supposed To Be Here|Deborah Cox|||||C
-팝송|신나는 팝|Summer Girls|LFO|||||U
 팝송|신나는 팝|Sorry Not Sorry|Demi Lovato|||||U
-R&B|해외 R&B|Off The Wall|Michael Jackson|||||C
-팝송|감성 팝|Affair Of The Heart|Rick Springfield|||||C
 R&B|해외 R&B|Saving All My Love For You|Whitney Houston|||||C
 R&B|해외 R&B|Dirty Diana|Michael Jackson|||||U
-팝송|신나는 팝|Roll With It|Steve Winwood|||||U
-팝송|신나는 팝|Sowing The Seeds Of Love|Tears For Fears|||||U
 R&B|해외 R&B|All The Man That I Need|Whitney Houston|||||C
-팝송|감성 팝|Rhythm Of My Heart|Rod Stewart|||||C
 R&B|해외 R&B|Breathe Again|Toni Braxton|||||U
 팝송|신나는 팝|So Yesterday|Hilary Duff|||||U
 팝송|신나는 팝|Come Clean|Hilary Duff|||||U
@@ -6044,327 +5879,146 @@ R&B|해외 R&B|Breathe Again|Toni Braxton|||||U
 R&B|해외 R&B|S&M|Rihanna & Britney Spears|||||C
 팝송|신나는 팝|South Of The Border|Ed Sheeran & Camila Cabello & Cardi B|||||U
 팝송|신나는 팝|Against The Wind|Bob Seger|||||U
-R&B|해외 R&B|Church Of The Poison Mind|Culture Club|||||U
-팝송|신나는 팝|Blue Jean|David Bowie|||||U
-R&B|해외 R&B|Penny Lover|Lionel Richie|||||C
-팝송|감성 팝|R.O.C.K. In The U.S.A. (A Salute to 60's Rock)|John Mellencamp|||||C
-R&B|해외 R&B|Oops (Oh My)|Tweet|||||C
 힙합|해외 힙합|Cleanin' Out My Closet|Eminem|||||U
-힙합|해외 힙합|Change Clothes|JAY-Z|||||U
-힙합|해외 힙합|One Call Away|Chingy & J. Weav|||||U
-힙합|해외 힙합|Disco Inferno|50 Cent|||||U
 팝송|신나는 팝|Catch My Breath|Kelly Clarkson|||||U
 힙합|해외 힙합|Only|Nicki Minaj & Drake, Lil Wayne & Chris Brown|||||C
-R&B|해외 R&B|Bad Girls|Donna Summer|||||U
-팝송|신나는 팝|Take It Away|Paul McCartney|||||U
 팝송|신나는 팝|Crazy For You|Madonna|||||U
-팝송|감성 팝|Sentimental Street|Night Ranger|||||C
-팝송|신나는 팝|Respect Yourself|Bruce Willis|||||U
-힙합|해외 힙합|Right Here (Human Nature)/Downtown|SWV|||||U
-팝송|감성 팝|Said I Loved You...But I Lied|Michael Bolton|||||C
 R&B|해외 R&B|By The Way|Red Hot Chili Peppers|||||C
 힙합|해외 힙합|Superman|Eminem|||||U
-힙합|해외 힙합|Bust It Baby Part 2|Plies & Ne-Yo|||||U
-팝송|신나는 팝|Paper Planes|M.I.A.|||||U
 팝송|감성 팝|Solitaire|Carpenters|||||C
-팝송|감성 팝|Beth/Detroit Rock City|KISS|||||C
 힙합|해외 힙합|P.I.M.P.|50 Cent|||||U
-팝송|신나는 팝|Come Dancing|The Kinks|||||U
 R&B|해외 R&B|Buttons|The Pussycat Dolls & Snoop Dogg|||||U
-팝송|신나는 팝|Prove Your Love|Taylor Dayne|||||U
-힙합|해외 힙합|Rock Wit'cha|Bobby Brown|||||U
 팝송|감성 팝|Rock And Roll All Nite (live)|KISS|||||C
-팝송|감성 팝|Some Guys Have All The Luck|Rod Stewart|||||C
-팝송|신나는 팝|All I Need Is A Miracle|Mike + The Mechanics|||||U
-팝송|감성 팝|Cradle Of Love (From "Ford Fairlane")|Billy Idol|||||C
 힙합|해외 힙합|Beautiful Girls|Sean Kingston|||||U
-팝송|감성 팝|Slip Slidin' Away|Paul Simon|||||C
 팝송|신나는 팝|(oh) Pretty Woman|Van Halen|||||U
-팝송|감성 팝|Burning Heart|Survivor|||||C
-팝송|신나는 팝|Say You Will|Foreigner|||||U
-팝송|신나는 팝|Something So Strong|Crowded House|||||U
-팝송|신나는 팝|Nothin' But A Good Time|Poison|||||U
-힙합|해외 힙합|Real Love|Mary J. Blige|||||U
-팝송|감성 팝|Carnival|Natalie Merchant|||||C
 R&B|해외 R&B|Shower Me With Your Love|Surface|||||C
 팝송|신나는 팝|Rich Girl|Gwen Stefani & Eve|||||U
-힙합|해외 힙합|Runaway Love|Ludacris & Mary J. Blige|||||U
-팝송|감성 팝|Pass The Dutchie|Musical Youth|||||C
 팝송|감성 팝|Break Up With Your Girlfriend, I'm Bored|Ariana Grande|||||C
-힙합|해외 힙합|Nonstop|Drake|||||C
 힙합|해외 힙합|Berzerk|Eminem|||||U
 팝송|신나는 팝|7 Things|Miley Cyrus|||||U
-힙합|해외 힙합|6 Foot 7 Foot|Lil Wayne & Cory Gunz|||||U
-R&B|해외 R&B|Chante's Got A Man|Chante Moore|||||U
-팝송|신나는 팝|Runaway Train|Soul Asylum|||||U
 팝송|신나는 팝|Cryin'|Aerosmith|||||U
-힙합|해외 힙합|Bring Em Out|T.I.|||||U
 팝송|신나는 팝|Beautiful People|Ed Sheeran & Khalid|||||U
-팝송|감성 팝|Rock'n Me|Steve Miller|||||C
-팝송|신나는 팝|Do You Believe In Love|Huey Lewis & The News|||||U
-R&B|해외 R&B|Cruel Summer|Bananarama|||||U
 팝송|감성 팝|Shine|Collective Soul|||||C
 힙합|해외 힙합|Dance (A$$)|Big Sean & Nicki Minaj|||||U
-팝송|신나는 팝|Sexy Eyes|Dr. Hook|||||U
-팝송|감성 팝|Take It Easy On Me|Little River Band|||||C
-힙합|해외 힙합|Someone To Love|Jon B. & Babyface|||||C
-팝송|신나는 팝|Don't Forget Me (When I'm Gone)|Glass Tiger|||||U
-R&B|해외 R&B|Some Kind Of Lover|Jody Watley|||||C
 힙합|해외 힙합|Shake That|Eminem & Nate Dogg|||||U
-팝송|신나는 팝|Dazz|Brick|||||U
-팝송|감성 팝|Don't Let It End|Styx|||||C
-팝송|신나는 팝|Don't Let Me Get Me|P!nk|||||U
-팝송|감성 팝|Candle In The Wind 1997/Something About The Way You Look Tonight|Elton John|||||C
-팝송|감성 팝|Do I Make You Proud|Taylor Hicks|||||C
 팝송|신나는 팝|3|Britney Spears|||||U
 팝송|신나는 팝|Pillowtalk|Zayn|||||U
 팝송|신나는 팝|Sucker|Jonas Brothers|||||U
 힙합|해외 힙합|Rapstar|Polo G|||||C
-R&B|해외 R&B|4 Seasons Of Loneliness|Boyz II Men|||||C
 팝송|신나는 팝|Crush|David Archuleta|||||U
 팝송|감성 팝|Senorita|Shawn Mendes & Camila Cabello|||||C
-팝송|신나는 팝|One Week|Barenaked Ladies|||||U
-팝송|감성 팝|Solitaire|Clay Aiken|||||C
 팝송|신나는 팝|...Ready For It?|Taylor Swift|||||U
-힙합|해외 힙합|One More Chance/Stay With Me|The Notorious B.I.G.|||||U
-팝송|신나는 팝|Say You'll Be There|Spice Girls|||||U
 팝송|신나는 팝|Ray Of Light|Madonna|||||U
 팝송|신나는 팝|Burnin' Up|Jonas Brothers|||||U
 힙합|해외 힙합|Please Me|Cardi B & Bruno Mars|||||U
-팝송|신나는 팝|Stupid Love|Lady Gaga|||||U
-힙합|해외 힙합|amari|J. Cole|||||U
-R&B|해외 R&B|Runaway|Janet Jackson|||||U
 팝송|신나는 팝|Red|Taylor Swift|||||U
 팝송|신나는 팝|Applause|Lady Gaga|||||U
-힙합|해외 힙합|Summer Sixteen|Drake|||||C
-힙합|해외 힙합|ATM|J. Cole|||||C
-힙합|해외 힙합|Baby Pluto|Lil Uzi Vert|||||U
 팝송|감성 팝|All By Myself|Celine Dion|||||C
 팝송|신나는 팝|Sorry, Blame It On Me|Akon|||||U
 힙합|해외 힙합|Strange Clouds|B.o.B & Lil Wayne|||||U
-팝송|감성 팝|Begin Again|Taylor Swift|||||C
-힙합|해외 힙합|Deja Vu|J. Cole|||||C
-힙합|해외 힙합|Diplomatic Immunity|Drake|||||U
 R&B|해외 R&B|Pray For Me|The Weeknd & Kendrick Lamar|||||U
-힙합|해외 힙합|Conversations|Juice WRLD|||||U
-팝송|감성 팝|Sunny Came Home|Shawn Colvin|||||C
 팝송|신나는 팝|Can't Be Tamed|Miley Cyrus|||||U
 팝송|감성 팝|Speak Now|Taylor Swift|||||C
-팝송|감성 팝|Piece By Piece|Kelly Clarkson|||||C
-힙합|해외 힙합|Stargazing|Travis Scott|||||U
 팝송|신나는 팝|Boyfriend|Ariana Grande & Social House|||||U
 팝송|감성 팝|34+35|Ariana Grande|||||C
-힙합|해외 힙합|95.south|J. Cole|||||U
 팝송|감성 팝|Change The World|Eric Clapton|||||C
 R&B|해외 R&B|On The Floor|Jennifer Lopez & Pitbull|||||U
-힙합|해외 힙합|Portland|Drake & Quavo & Travis Scott|||||C
-팝송|신나는 팝|Say Something|Justin Timberlake & Chris Stapleton|||||U
-힙합|해외 힙합|Silly Watch|Lil Uzi Vert|||||C
 팝송|신나는 팝|Discotheque|U2|||||U
-팝송|감성 팝|Change|Taylor Swift|||||C
 힙합|해외 힙합|So Good|B.o.B|||||U
 팝송|신나는 팝|No|Meghan Trainor|||||U
-힙합|해외 힙합|Bandit|Juice WRLD & YoungBoy Never Broke Again|||||U
 힙합|해외 힙합|Diggin' On You|TLC|||||U
 힙합|해외 힙합|Runaway|Kanye West & Pusha T|||||U
 팝송|신나는 팝|Scream & Shout|will.i.am & Britney Spears|||||U
 힙합|해외 힙합|Body|Megan Thee Stallion|||||U
 팝송|신나는 팝|Bitter Sweet Symphony|The Verve|||||U
-팝송|감성 팝|Sex And Candy|Marcy Playground|||||C
 팝송|신나는 팝|Do What U Want|Lady Gaga & R. Kelly|||||U
-팝송|신나는 팝|Rock And Roll Music|The Beach Boys|||||U
-R&B|해외 R&B|Somewhere In The Night|Barry Manilow|||||C
-팝송|감성 팝|Take Me Home|Cher|||||C
-팝송|감성 팝|Same Old Lang Syne|Dan Fogelberg|||||C
-팝송|감성 팝|(There's) No Gettin' Over Me|Ronnie Milsap|||||C
-팝송|신나는 팝|Der Kommissar|After The Fire|||||U
 팝송|신나는 팝|Rock Of Ages|Def Leppard|||||U
-R&B|해외 R&B|P.Y.T. (Pretty Young Thing)|Michael Jackson|||||C
-팝송|감성 팝|Sunglasses At Night|Corey Hart|||||C
-팝송|신나는 팝|Strut|Sheena Easton|||||U
-팝송|신나는 팝|After The Rain|Nelson|||||U
 힙합|해외 힙합|Baby Got Back|Sir Mix-A-Lot|||||U
 팝송|신나는 팝|Can't Stop Lovin' You|Van Halen|||||U
 팝송|신나는 팝|All Star|Smash Mouth|||||U
 팝송|신나는 팝|Beautiful Day|U2|||||U
 R&B|해외 R&B|Butterfly|Crazy Town|||||U
-힙합|해외 힙합|Peaches & Cream|112|||||C
-힙합|해외 힙합|All Falls Down|Kanye West & Syleena Johnson|||||U
-힙합|해외 힙합|Oh|Ciara & Ludacris|||||C
 팝송|감성 팝|Photograph|Nickelback|||||C
 힙합|해외 힙합|Astronaut In The Ocean|Masked Wolf|||||U
-팝송|감성 팝|Still The One|Orleans|||||C
-R&B|해외 R&B|Shadow Dancing|Andy Gibb|||||C
 팝송|신나는 팝|One Way Or Another|Blondie|||||U
-팝송|감성 팝|Axel F|Harold Faltermeyer|||||C
-팝송|신나는 팝|Romeo|Dino|||||U
-힙합|해외 힙합|At Your Best (You Are Love)|Aaliyah|||||C
 팝송|신나는 팝|Crush|Jennifer Paige|||||U
 R&B|해외 R&B|Crazy|K-Ci & JoJo|||||U
 팝송|감성 팝|Superman (It's Not Easy)|Five For Fighting|||||C
 힙합|해외 힙합|Air Force Ones|Nelly & Kyjuan, Ali & Murphy Lee|||||C
-힙합|해외 힙합|Beautiful|Snoop Dogg & Pharrell & Uncle Charlie Wilson|||||U
-힙합|해외 힙합|Chain Hang Low|Jibbs|||||U
-팝송|감성 팝|Baby, What A Big Surprise|Chicago|||||C
-팝송|신나는 팝|Beast Of Burden|The Rolling Stones|||||U
-R&B|해외 R&B|(Our Love) Don't Throw It All Away|Andy Gibb|||||C
-R&B|해외 R&B|Dim All The Lights|Donna Summer|||||U
-팝송|감성 팝|Take The Long Way Home|Supertramp|||||C
 팝송|감성 팝|Angel Of The Morning|Juice Newton|||||C
 팝송|신나는 팝|Centerfold|The J. Geils Band|||||U
 R&B|해외 R&B|Cherish|Kool & The Gang|||||C
-R&B|해외 R&B|Back To Life|Soul II Soul|||||C
-팝송|감성 팝|Something To Believe In|Poison|||||C
 팝송|감성 팝|100 Years|Five For Fighting|||||C
-힙합|해외 힙합|Slow Motion|Juvenile & Soulja Slim|||||U
 힙합|해외 힙합|Scream|Usher|||||U
 팝송|신나는 팝|Slow Down|Selena Gomez|||||U
-R&B|해외 R&B|Strawberry Letter 23|The Brothers Johnson|||||C
-팝송|신나는 팝|Don't Do Me Like That|Tom Petty And The Heartbreakers|||||U
 R&B|해외 R&B|Arthur's Theme (Best That You Can Do)|Christopher Cross|||||C
-R&B|해외 R&B|Oh No|Commodores|||||C
-R&B|해외 R&B|Breakdance|Irene Cara|||||C
-팝송|신나는 팝|A Matter Of Trust|Billy Joel|||||U
-팝송|신나는 팝|Shiny Happy People|R.E.M.|||||U
 힙합|해외 힙합|Creep|TLC|||||C
-R&B|해외 R&B|Candy Rain|Soul For Real|||||U
-힙합|해외 힙합|All Night Long|Faith Evans & Puff Daddy|||||U
-팝송|신나는 팝|Steal My Sunshine|Len|||||U
-R&B|해외 R&B|Addictive|Truth Hurts & Rakim|||||C
 팝송|신나는 팝|She Hates Me|Puddle Of Mudd|||||U
 팝송|감성 팝|All My Life|Foo Fighters|||||C
 힙합|해외 힙합|Clique|Kanye West, Jay-Z, Big Sean|||||C
 힙합|해외 힙합|Roses|SAINt JHN|||||U
 팝송|신나는 팝|Notorious|Duran Duran|||||U
-힙합|해외 힙합|Back & Forth|Aaliyah|||||U
-힙합|해외 힙합|'03 Bonnie & Clyde|Jay-Z & Beyonce Knowles|||||U
 힙합|해외 힙합|Rock Wit U (Awww Baby)|Ashanti|||||U
-팝송|감성 팝|Sexy Chick|David Guetta & Akon|||||C
-팝송|신나는 팝|Shine A Little Love|Electric Light Orchestra|||||U
 R&B|해외 R&B|Ships|Barry Manilow|||||C
-R&B|해외 R&B|She's Out Of My Life|Michael Jackson|||||C
-R&B|해외 R&B|Running With The Night|Lionel Richie|||||C
-팝송|신나는 팝|Some Like It Hot|The Power Station|||||U
-팝송|감성 팝|A Different Corner|George Michael|||||C
-팝송|감성 팝|Seasons Change|Expose|||||C
-팝송|신나는 팝|Out Of The Blue|Debbie Gibson|||||U
-R&B|해외 R&B|Comforter|Shai|||||C
 팝송|감성 팝|Now And Forever|Richard Marx|||||C
-힙합|해외 힙합|Regulate (From "Above The Rim")|Warren G & Nate Dogg|||||U
 팝송|신나는 팝|Bitch|Meredith Brooks|||||U
-힙합|해외 힙합|Dangerous|Busta Rhymes|||||U
 팝송|감성 팝|All I Have To Give|Backstreet Boys|||||C
 R&B|해외 R&B|Come On Over Baby (All I Want Is You)|Christina Aguilera|||||U
 R&B|해외 R&B|Baby Boy|Beyonce & Sean Paul|||||C
 팝송|신나는 팝|Summertime|New Kids On The Block|||||U
 힙합|해외 힙합|R.I.C.O.|Meek Mill & Drake|||||U
-팝송|감성 팝|Silly Love Songs|Wings|||||C
 팝송|신나는 팝|Crazy Little Thing Called Love|Queen|||||U
-R&B|해외 R&B|Private Dancer|Tina Turner|||||C
 팝송|감성 팝|Blaze Of Glory (From "Young Guns II")|Jon Bon Jovi|||||C
-팝송|신나는 팝|Do Anything|Natural Selection|||||U
 R&B|해외 R&B|Crazy In Love|Beyonce & Jay Z|||||U
 R&B|해외 R&B|Diary|Alicia Keys & Tony! Toni! Tone!|||||C
-힙합|해외 힙합|Over And Over|Nelly & Tim McGraw|||||C
 팝송|신나는 팝|All The Right Moves|OneRepublic|||||U
-팝송|신나는 팝|Blow Me (One Last Kiss)|P!nk|||||U
-팝송|신나는 팝|Run To You|Bryan Adams|||||U
-팝송|감성 팝|Spies Like Us|Paul McCartney|||||C
 R&B|해외 R&B|Simply Irresistible|Robert Palmer|||||U
 팝송|감성 팝|After All (Love Theme From "Chances Are")|Cher & Peter Cetera|||||C
 R&B|해외 R&B|Can We Talk|Tevin Campbell|||||U
-힙합|해외 힙합|Not Gon' Cry (From "Waiting To Exhale")|Mary J. Blige|||||U
 R&B|해외 R&B|Doesn't Really Matter|Janet|||||U
-팝송|신나는 팝|Stand Back|Stevie Nicks|||||U
-팝송|신나는 팝|Suddenly Last Summer|The Motels|||||U
-팝송|감성 팝|Sugar Walls|Sheena Easton|||||C
-힙합|해외 힙합|Baby|Brandy|||||U
 팝송|신나는 팝|Bent|matchbox twenty|||||U
 팝송|감성 팝|All Or Nothing|O-Town|||||C
 팝송|감성 팝|A Moment Like This|Kelly Clarkson|||||C
-힙합|해외 힙합|Overnight Celebrity|Twista|||||U
 팝송|신나는 팝|She Looks So Perfect|5 Seconds Of Summer|||||U
 팝송|신나는 팝|Beautiful|Bazzi & Camila Cabello|||||U
 팝송|감성 팝|She Believes In Me|Kenny Rogers|||||C
-R&B|해외 R&B|Pop Muzik|M|||||U
-R&B|해외 R&B|Ride Like The Wind|Christopher Cross|||||U
-팝송|신나는 팝|Rapture|Blondie|||||U
 팝송|신나는 팝|Start Me Up|The Rolling Stones|||||U
-팝송|감성 팝|Desert Moon|Dennis DeYoung|||||C
-팝송|신나는 팝|Always On My Mind|Pet Shop Boys|||||U
-팝송|신나는 팝|She Wants To Dance With Me|Rick Astley|||||U
 팝송|신나는 팝|Rock Your Body|Justin Timberlake|||||U
 팝송|신나는 팝|Accidentally In Love|Counting Crows|||||U
 팝송|신나는 팝|Pieces Of Me|Ashlee Simpson|||||U
 팝송|감성 팝|Nobody's Home|Avril Lavigne|||||C
-팝송|감성 팝|1234|Feist|||||C
-R&B|해외 R&B|Sweet Freedom (Theme From "Running Scared")|Michael McDonald|||||C
 팝송|감성 팝|Circle Of Life (From "The Lion King")|Elton John|||||C
-힙합|해외 힙합|Case Of The Ex (Whatcha Gonna Do)|Mya|||||U
-힙합|해외 힙합|Breathe|Fabolous|||||U
 R&B|해외 R&B|All By Myself|Eric Carmen|||||C
-R&B|해외 R&B|December, 1963 (Oh, What a Night)|The 4 Seasons|||||C
 팝송|감성 팝|Best Of You|Foo Fighters|||||C
 팝송|감성 팝|Coming Home|Diddy - Dirty Money & Skylar Grey|||||C
 R&B|해외 R&B|Sexy Love|Ne-Yo|||||C
 팝송|신나는 팝|Rhinestone Cowboy|Glen Campbell|||||U
 R&B|해외 R&B|Bad Case Of Loving You (Doctor, Doctor)|Robert Palmer|||||U
-팝송|신나는 팝|Our House|Madness|||||U
-팝송|감성 팝|Sweet Dreams|Air Supply|||||C
-팝송|신나는 팝|Don't Get Me Wrong|Pretenders|||||U
 팝송|감성 팝|Be Still My Beating Heart|Sting|||||C
 R&B|해외 R&B|Bye Bye|Mariah Carey|||||C
 팝송|신나는 팝|Round and Round|Ratt|||||U
-팝송|감성 팝|Put A Little Love In Your Heart|Annie Lennox & Al Green|||||C
-R&B|해외 R&B|Buffalo Stance|Neneh Cherry|||||U
-힙합|해외 힙합|Ran$om|Lil Tecca|||||U
 팝송|감성 팝|Take It To The Limit|Eagles|||||C
-팝송|신나는 팝|Room To Move|Animotion|||||U
 R&B|해외 R&B|Best Thing I Never Had|Beyonce|||||C
-R&B|해외 R&B|Could It Be Magic|Barry Manilow|||||C
 팝송|신나는 팝|Photograph|Def Leppard|||||U
 R&B|해외 R&B|Ballerina Girl|Lionel Richie|||||C
 힙합|해외 힙합|Blueberry Faygo|Lil Mosey|||||U
 팝송|감성 팝|#thatPOWER|will.i.am & Justin Bieber|||||C
-팝송|감성 팝|Short People|Randy Newman|||||C
-팝송|감성 팝|Chevy Van|Sammy Johns|||||C
-R&B|해외 R&B|Supernatural Thing - Part I|Ben E. King|||||C
-R&B|해외 R&B|Ready Or Not|After 7|||||C
-R&B|해외 R&B|Shining Star|Earth, Wind & Fire|||||U
-팝송|감성 팝|Stand Tall|Burton Cummings|||||C
-팝송|신나는 팝|Come On Eileen|Dexy's Midnight Runners|||||U
-팝송|신나는 팝|She's A Beauty|The Tubes|||||U
-팝송|신나는 팝|Absolutely (Story Of A Girl)|Nine Days|||||U
 R&B|해외 R&B|A Woman's Worth|Alicia Keys|||||C
-R&B|해외 R&B|Being With You|Smokey Robinson|||||C
 팝송|신나는 팝|Beverly Hills|Weezer|||||U
-힙합|해외 힙합|Bounce Back|Big Sean|||||U
 R&B|해외 R&B|Pour It Up|Rihanna|||||C
-R&B|해외 R&B|Show Me Love|Robin S.|||||U
 팝송|감성 팝|Back For Good|Take That|||||C
-R&B|해외 R&B|Stomp!|The Brothers Johnson|||||U
 팝송|신나는 팝|Shake It Up|The Cars|||||U
-R&B|해외 R&B|Can't Stop|After 7|||||U
-팝송|신나는 팝|Strike It Up|Black Box|||||U
 팝송|감성 팝|September Morn'|Neil Diamond|||||C
-R&B|해외 R&B|No, No, No|Destiny's Child|||||C
 팝송|감성 팝|Always On My Mind|Willie Nelson|||||C
-팝송|감성 팝|Baby, I Love Your Way/Freebird Medley|Will To Power|||||C
 팝송|신나는 팝|Ain't It Fun|Paramore|||||U
 R&B|해외 R&B|Sweet Love|Anita Baker|||||U
-팝송|신나는 팝|C'est La Vie|Robbie Nevil|||||U
 팝송|신나는 팝|Pour Some Sugar On Me|Def Leppard|||||U
-팝송|신나는 팝|Rush Hour|Jane Wiedlin|||||U
-팝송|신나는 팝|Someday|Glass Tiger|||||U
 힙합|해외 힙합|1 Thing|Amerie|||||U
-팝송|감성 팝|Straight From The Heart|Bryan Adams|||||C
 팝송|감성 팝|Don't Call Me Angel (Charlie's Angels)|Ariana Grande, Miley Cyrus & Lana Del Rey|||||C
 팝송|신나는 팝|Save Tonight|Eagle-Eye Cherry|||||U
 R&B|해외 R&B|All For You|Janet|||||U
 힙합|해외 힙합|OMG|Usher & will.i.am|||||U
-팝송|신나는 팝|Rescue Me|Madonna|||||U
 R&B|해외 R&B|Again|Janet Jackson|||||C
-R&B|해외 R&B|All My Life|K-Ci & JoJo|||||C
 팝송|신나는 팝|One Less Lonely Girl|Justin Bieber|||||U
 팝송|감성 팝|Say Something|A Great Big World & Christina Aguilera|||||C
 팝송|감성 팝|Amnesia|5 Seconds Of Summer|||||C
@@ -6373,7 +6027,6 @@ R&B|해외 R&B|All My Life|K-Ci & JoJo|||||C
 힙합|해외 힙합|Panini|Lil Nas X|||||U
 팝송|감성 팝|Don't Cry For Me Argentina (From "Evita")|Madonna|||||C
 팝송|감성 팝|Semi-Charmed Life|Third Eye Blind|||||C
-R&B|해외 R&B|Show Stopper|Danity Kane|||||C
 팝송|감성 팝|Sparks Fly|Taylor Swift|||||C
 팝송|신나는 팝|Die In Your Arms|Justin Bieber|||||U
 힙합|해외 힙합|Survival|Eminem|||||U
@@ -6381,12 +6034,10 @@ R&B|해외 R&B|Show Stopper|Danity Kane|||||C
 힙합|해외 힙합|Stay|Post Malone|||||C
 팝송|감성 팝|Building A Mystery|Sarah McLachlan|||||C
 팝송|신나는 팝|Stars Are Blind|Paris Hilton|||||U
-R&B|해외 R&B|Disturbia|Rihanna|||||U
 R&B|해외 R&B|Ain't No Other Man|Christina Aguilera|||||U
 힙합|해외 힙합|DJ Got Us Fallin' In Love|Usher & Pitbull|||||U
 힙합|해외 힙합|Anaconda|Nicki Minaj|||||U
 팝송|신나는 팝|1979|The Smashing Pumpkins|||||U
-팝송|신나는 팝|Show Me Love|Robyn|||||U
 힙합|해외 힙합|Are You That Somebody?|Aaliyah|||||U
 팝송|신나는 팝|Baby I|Ariana Grande|||||U
 힙합|해외 힙합|Back To Back|Drake|||||C
@@ -6400,60 +6051,37 @@ R&B|해외 R&B|Ain't No Other Man|Christina Aguilera|||||U
 R&B|해외 R&B|Not Myself Tonight|Christina Aguilera|||||U
 R&B|해외 R&B|Dani California|Red Hot Chili Peppers|||||U
 R&B|해외 R&B|Scared To Live|The Weeknd|||||C
-팝송|신나는 팝|Slide|Goo Goo Dolls|||||U
 R&B|해외 R&B|All I Have|Jennifer Lopez & LL Cool J|||||U
 팝송|감성 팝|Call Me When You're Sober|Evanescence|||||C
-힙합|해외 힙합|Sugar|Flo Rida & Wynter|||||U
 팝송|캐롤|Christmas Lights|Coldplay|||||C
 팝송|감성 팝|One Of Us|Joan Osborne|||||C
 팝송|신나는 팝|Step By Step|New Kids On The Block|||||U
 팝송|감성 팝|(You Want To) Make A Memory|Bon Jovi|||||C
-R&B|해외 R&B|Do You Remember|Jay Sean & Sean Paul & Lil Jon|||||U
 R&B|해외 R&B|Dance Again|Jennifer Lopez & Pitbull|||||U
 팝송|감성 팝|Cool|Jonas Brothers|||||C
-팝송|신나는 팝|Overkill|Men At Work|||||U
 R&B|해외 R&B|Purple Rain|Prince And The Revolution|||||C
 팝송|신나는 팝|Bullet With Butterfly Wings|The Smashing Pumpkins|||||U
-힙합|해외 힙합|Doin It|LL Cool J|||||C
 팝송|감성 팝|Adia|Sarah McLachlan|||||C
-R&B|해외 R&B|Because Of Love|Janet Jackson|||||U
-힙합|해외 힙합|Can't Believe It|T-Pain & Lil Wayne|||||C
-팝송|감성 팝|Say It Isn't So|Daryl Hall John Oates|||||C
-R&B|해외 R&B|State of Shock|The Jacksons|||||U
-R&B|해외 R&B|Any Time, Any Place/And On And On|Janet Jackson|||||C
-팝송|신나는 팝|Secret|Madonna|||||U
-팝송|신나는 팝|Run Away|Real McCoy|||||U
-팝송|신나는 팝|Only Wanna Be With You|Hootie & The Blowfish|||||U
 팝송|신나는 팝|Beautiful Life|Ace Of Base|||||U
 힙합|해외 힙합|Big Things Poppin' (Do It)|T.I.|||||U
 팝송|감성 팝|Safe & Sound|Taylor Swift & The Civil Wars|||||C
 팝송|신나는 팝|Burn It Down|Linkin Park|||||U
 팝송|감성 팝|Rare|Selena Gomez|||||C
 힙합|해외 힙합|On Me|Lil Baby|||||U
-힙합|해외 힙합|Dear Mama/Old School|2Pac|||||U
-R&B|해외 R&B|Count On Me (From "Waiting To Exhale")|Whitney Houston & CeCe Winans|||||C
 R&B|해외 R&B|Battlefield|Jordin Sparks|||||C
 힙합|해외 힙합|Sucker For Pain|Lil Wayne, Wiz Khalifa & Imagine Dragons & Logic & Ty Dolla $ign & X Ambassadors|||||U
-팝송|신나는 팝|All Those Years Ago|George Harrison|||||U
-힙합|해외 힙합|Not Tonight|Lil' Kim & Da Brat, Left Eye, Missy Elliott & Angie Mar|||||U
 R&B|해외 R&B|Ridin' Solo|Jason Derulo|||||U
 R&B|해외 R&B|Run The World (Girls)|Beyonce|||||U
 팝송|감성 팝|Decode|Paramore|||||C
 팝송|감성 팝|Chinese Democracy|Guns N' Roses|||||C
 팝송|감성 팝|Sweeter Than Fiction|Taylor Swift|||||C
-힙합|해외 힙합|679|Fetty Wap & Remy Boyz|||||U
 힙합|해외 힙합|Carry Out|Timbaland & Justin Timberlake|||||U
 팝송|감성 팝|Reunited|Peaches & Herb|||||C
-팝송|감성 팝|America|Neil Diamond|||||C
 팝송|신나는 팝|Queen Of Hearts|Juice Newton|||||U
 팝송|신나는 팝|Allentown|Billy Joel|||||U
-팝송|신나는 팝|Borderline|Madonna|||||U
 R&B|해외 R&B|Overjoyed|Stevie Wonder|||||C
-팝송|감성 팝|Bad Boy|Miami Sound Machine|||||C
 팝송|신나는 팝|One|Metallica|||||U
-팝송|감성 팝|Release Me|Wilson Phillips|||||C
 팝송|감성 팝|One|U2|||||C
-팝송|신나는 팝|Damn I Wish I Was Your Lover|Sophie B. Hawkins|||||U
 R&B|해외 R&B|Someone To Call My Lover|Janet|||||U
 팝송|감성 팝|Only Time|Enya|||||C
 R&B|해외 R&B|Alive|P.O.D.|||||U
@@ -6462,220 +6090,107 @@ R&B|해외 R&B|Alive|P.O.D.|||||U
 힙합|해외 힙합|Stole|Kelly Rowland|||||U
 팝송|감성 팝|Seven Nation Army|The White Stripes|||||C
 힙합|해외 힙합|Caught Up|Usher|||||U
-힙합|해외 힙합|Sensual Seduction|Snoop Dogg|||||U
-힙합|해외 힙합|Superstar|Lupe Fiasco & Matthew Santos|||||U
 힙합|해외 힙합|Dead And Gone|T.I. & Justin Timberlake|||||U
 R&B|해외 R&B|After The Love Has Gone|Earth, Wind & Fire|||||C
 팝송|감성 팝|Another Brick In The Wall (Part II)|Pink Floyd|||||C
 R&B|해외 R&B|Sailing|Christopher Cross|||||C
-팝송|신나는 팝|Sweetheart|Franke & The Knockouts|||||U
-팝송|감성 팝|She Blinded Me With Science|Thomas Dolby|||||C
-팝송|신나는 팝|Shake Your Love|Debbie Gibson|||||U
-팝송|감성 팝|Stay|Shakespear's Sister|||||C
-팝송|신나는 팝|Another Night|Real McCoy|||||U
 팝송|신나는 팝|Don't Lie|The Black Eyed Peas|||||U
-팝송|신나는 팝|Don't Look Back|Boston|||||U
-팝송|신나는 팝|Don't Lose My Number|Phil Collins|||||U
-힙합|해외 힙합|Don't Matter To Me|Drake & Michael Jackson|||||U
-팝송|신나는 팝|Don't Mean Nothing|Richard Marx|||||U
-힙합|해외 힙합|Don't Mess With My Man|Nivea & Brian & Brandon Casey|||||U
-힙합|해외 힙합|Don't Mind|Kent Jones|||||U
 팝송|신나는 팝|Don't Phunk With My Heart|The Black Eyed Peas|||||U
 R&B|해외 R&B|Honey|Mariah Carey|||||U
 힙합|해외 힙합|Doo Wop (That Thing)|Lauryn Hill|||||C
 R&B|해외 R&B|I Believe|Fantasia|||||C
 팝송|감성 팝|Inside Your Heaven|Carrie Underwood|||||C
 팝송|신나는 팝|Hold It Against Me|Britney Spears|||||U
-팝송|감성 팝|Harlem Shake|Baauer|||||C
 힙합|해외 힙합|I'm The One|DJ Khaled & Justin Bieber, Quavo, Chance The Rapper & Lil Wayne|||||U
 힙합|해외 힙합|HIGHEST IN THE ROOM|Travis Scott|||||C
-팝송|감성 팝|Inside Your Heaven|Bo Bice|||||C
 팝송|신나는 팝|I Gotta Feeling|The Black Eyed Peas|||||U
-힙합|해외 힙합|Mona Lisa|Lil Wayne & Kendrick Lamar|||||U
-R&B|해외 R&B|Hit Me Off|New Edition|||||U
-R&B|해외 R&B|I Get Lonely|Janet & BLACKstreet|||||C
 힙합|해외 힙합|Love Lockdown|Kanye West|||||C
 팝송|신나는 팝|Mine|Taylor Swift|||||U
 팝송|신나는 팝|Live While We're Young|One Direction|||||U
-힙합|해외 힙합|Killshot|Eminem|||||U
-힙합|해외 힙합|Gooba|6ix9ine|||||U
-힙합|해외 힙합|Look Into My Eyes (From "Batman & Robin")|Bone Thugs-N-Harmony|||||U
-힙합|해외 힙합|Mo Money Mo Problems|The Notorious B.I.G. & Puff Daddy & Mase|||||U
-팝송|감성 팝|God Bless The U.S.A.|American Idol Finalists|||||C
-팝송|감성 팝|Don't Stop Believin'|Glee Cast|||||C
-힙합|해외 힙합|FEFE|6ix9ine & Nicki Minaj & Murda Beatz|||||C
 힙합|해외 힙합|Take What You Want|Post Malone & Ozzy Osbourne & Travis Scott|||||U
-힙합|해외 힙합|Take You There|Sean Kingston|||||U
-R&B|해외 R&B|Take Your Time (Do It Right) Part 1|The S.O.S. Band|||||C
 팝송|감성 팝|Beautiful Stranger|Madonna|||||C
 팝송|감성 팝|Sometimes When We Touch|Dan Hill|||||C
 팝송|신나는 팝|Stumblin' In|Suzi Quatro & Chris Norman|||||U
 팝송|감성 팝|Sacrifice|Elton John|||||C
-힙합|해외 힙합|Differences|Ginuwine|||||U
 팝송|감성 팝|She's Always A Woman|Billy Joel|||||C
 팝송|신나는 팝|9 To 5|Dolly Parton|||||U
 R&B|해외 R&B|One Last Cry|Brian McKnight|||||C
 R&B|해외 R&B|Shining Star|The Manhattans|||||C
 R&B|해외 R&B|Superwoman|Karyn White|||||U
-팝송|감성 팝|Sorry|Buckcherry|||||C
-팝송|신나는 팝|Stand|R.E.M.|||||U
-R&B|해외 R&B|Boogie Nights|Heatwave|||||C
-R&B|해외 R&B|Cool It Now|New Edition|||||C
 팝송|신나는 팝|Sugar, We're Goin' Down|Fall Out Boy|||||U
-힙합|해외 힙합|Angel Of Mine|Monica|||||U
-팝송|감성 팝|99 Luftballons|Nena|||||C
 R&B|해외 R&B|Play That Funky Music|Wild Cherry|||||U
-팝송|신나는 팝|Rhythm Is A Dancer|Snap!|||||U
-R&B|해외 R&B|Car Wash|Rose Royce|||||C
 R&B|해외 R&B|Beautiful Soul|Jesse McCartney|||||U
-힙합|해외 힙합|Dangerous|Kardinal Offishall & Akon|||||U
 팝송|감성 팝|At Seventeen|Janis Ian|||||C
-팝송|신나는 팝|Sharing The Night Together|Dr. Hook|||||U
 팝송|신나는 팝|Crazy|Aerosmith|||||U
 R&B|해외 R&B|Super Freak (Part I)|Rick James|||||C
-R&B|해외 R&B|Rock Steady|The Whispers|||||U
 팝송|신나는 팝|Only God Knows Why|Kid Rock|||||U
 팝송|신나는 팝|Do You Believe In Us|Jon Secada|||||U
-팝송|감성 팝|Poetry Man|Phoebe Snow|||||C
-팝송|감성 팝|Nobody Does It Better|Carly Simon|||||C
-힙합|해외 힙합|Don't Be Cruel|Bobby Brown|||||U
 힙합|해외 힙합|On Chill|Wale & Jeremih|||||U
 팝송|신나는 팝|Angel|Aerosmith|||||U
 팝송|신나는 팝|All The Things She Said|t.A.T.u.|||||U
-팝송|신나는 팝|Pop, Lock & Drop It|Huey|||||U
-R&B|해외 R&B|Our Love|Natalie Cole|||||C
-팝송|신나는 팝|(your Love Has Lifted Me) Higher And Higher|Rita Coolidge|||||U
-R&B|해외 R&B|Shame|Evelyn "Champagne" King|||||U
-팝송|감성 팝|Don't Dream It's Over|Crowded House|||||C
 R&B|해외 R&B|Beautiful Liar|Beyonce & Shakira|||||U
 팝송|신나는 팝|Stop|Spice Girls|||||U
 팝송|신나는 팝|Dance, Dance|Fall Out Boy|||||U
 R&B|해외 R&B|Soul To Squeeze (From "Coneheads")|Red Hot Chili Peppers|||||C
-R&B|해외 R&B|Breakin' My Heart (Pretty Brown Eyes)|Mint Condition|||||C
-힙합|해외 힙합|(Hot S**t) Country Grammar|Nelly|||||U
 팝송|감성 팝|Picture|Kid Rock & Sheryl Crow|||||C
 팝송|감성 팝|Slow Hands|Niall Horan|||||C
-팝송|감성 팝|All This Time|Tiffany|||||C
-힙합|해외 힙합|Promise|Jagged Edge|||||U
-팝송|감성 팝|(Keep Feeling) Fascination|The Human League|||||C
 팝송|신나는 팝|Are You Happy Now?|Michelle Branch|||||U
-R&B|해외 R&B|One Heartbeat|Smokey Robinson|||||C
-R&B|해외 R&B|Baby I'm Yours|Shai|||||C
 팝송|감성 팝|Amazing|Aerosmith|||||C
-팝송|감성 팝|Angel Eyes|The Jeff Healey Band|||||C
-팝송|신나는 팝|Signs|Tesla|||||U
 팝송|신나는 팝|Perfect|Simple Plan|||||U
-팝송|감성 팝|Songbird|Kenny G|||||C
 팝송|감성 팝|Bad Liar|Selena Gomez|||||C
 R&B|해외 R&B|Say I|Christina Milian & Young Jeezy|||||U
-힙합|해외 힙합|Pullin' Me Back|Chingy & Tyrese|||||C
 팝송|감성 팝|Dance With Me|Orleans|||||C
-팝송|감성 팝|Right Time Of The Night|Jennifer Warnes|||||C
-팝송|감성 팝|Sweet Thing|Rufus & Chaka Khan|||||C
-힙합|해외 힙합|Slow Down|Bobby Valentino|||||U
-R&B|해외 R&B|Stone Love|Kool & The Gang|||||C
 힙합|해외 힙합|Ayo|Chris Brown & Tyga|||||U
 힙합|해외 힙합|Caroline|Amine|||||C
-R&B|해외 R&B|Oh Girl|Paul Young|||||C
-팝송|감성 팝|Once Bitten Twice Shy|Great White|||||C
-R&B|해외 R&B|On Broadway|George Benson|||||C
 팝송|신나는 팝|Cross Me|Ed Sheeran & Chance The Rapper & PnB Rock|||||U
 팝송|신나는 팝|Cool Kids|Echosmith|||||U
 팝송|감성 팝|Now Or Never|Halsey|||||C
-팝송|감성 팝|Swayin' To The Music (slow Dancin')|Johnny Rivers|||||C
 팝송|감성 팝|Bluer Than Blue|Michael Johnson|||||C
 팝송|감성 팝|Blue Eyes|Elton John|||||C
-팝송|감성 팝|Baby Love|Regina|||||C
 팝송|신나는 팝|Breakout|Swing Out Sister|||||U
 팝송|감성 팝|Before The Next Teardrop Falls|Freddy Fender|||||C
-팝송|감성 팝|Come Sail Away|Styx|||||C
 팝송|신나는 팝|Sweet Dreams (Are Made Of This)|Eurythmics|||||U
 팝송|감성 팝|She's So High|Tal Bachman|||||C
 힙합|해외 힙합|Promise|Ciara|||||U
 힙합|해외 힙합|Be Without You|Mary J. Blige|||||U
 팝송|신나는 팝|Boyfriend|Ashlee Simpson|||||U
-팝송|감성 팝|Catch Me (I'm Falling) (From The Film "Hiding Out")|Pretty Poison|||||C
 팝송|신나는 팝|China Girl|David Bowie|||||U
-힙합|해외 힙합|Around The Way Girl|LL Cool J|||||U
 팝송|감성 팝|B.Y.O.B.|System Of A Down|||||C
 팝송|신나는 팝|Cold|Maroon 5 & Future|||||U
-팝송|감성 팝|Breathe|Faith Hill|||||C
 힙합|해외 힙합|Roll Up|Wiz Khalifa|||||U
 R&B|해외 R&B|Ai No Corrida (I-No-Ko-ree-da)|Quincy Jones|||||C
 팝송|감성 팝|Dare You To Move|Switchfoot|||||C
-팝송|신나는 팝|Blinded By The Light|Manfred Mann's Earth Band|||||U
-팝송|신나는 팝|Obsession|Animotion|||||U
 팝송|신나는 팝|Brave|Sara Bareilles|||||U
 힙합|해외 힙합|1-800-273-8255|Logic & Alessia Cara & Khalid|||||U
-팝송|신나는 팝|Shop Around|Captain & Tennille|||||U
 팝송|신나는 팝|Owner Of A Lonely Heart|Yes|||||U
-팝송|신나는 팝|Paper In Fire|John Mellencamp|||||U
-R&B|해외 R&B|Baby Don't Forget My Number|Milli Vanilli|||||U
 팝송|신나는 팝|Cover Girl|New Kids On The Block|||||U
-팝송|신나는 팝|Something Happened On The Way To Heaven|Phil Collins|||||U
-R&B|해외 R&B|Suicide Blonde|INXS|||||U
 팝송|신나는 팝|(You Drive Me) Crazy|Britney Spears|||||U
 팝송|감성 팝|Stuck In A Moment You Can't Get Out Of|U2|||||C
-힙합|해외 힙합|Slow Jamz|Twista & Kanye West & Jamie Foxx|||||U
 R&B|해외 R&B|Better In Time|Leona Lewis|||||U
 팝송|신나는 팝|Rock That Body|The Black Eyed Peas|||||U
 힙합|해외 힙합|5 O'Clock|T-Pain & Wiz Khalifa & Lily Allen|||||U
 팝송|신나는 팝|Some Nights|fun.|||||U
 R&B|해외 R&B|Can't Smile Without You|Barry Manilow|||||C
 팝송|감성 팝|Coward Of The County|Kenny Rogers|||||C
-팝송|신나는 팝|Crimson And Clover|Joan Jett & the Blackhearts|||||U
-팝송|신나는 팝|Self Control|Laura Branigan|||||U
-R&B|해외 R&B|Better Be Good To Me|Tina Turner|||||U
-R&B|해외 R&B|Cross My Broken Heart (From "Beverly Hills Cop II")|The Jets|||||C
-팝송|신나는 팝|Doing It All For My Baby|Huey Lewis & The News|||||U
 팝송|신나는 팝|Shattered Dreams|Johnny Hates Jazz|||||U
 팝송|감성 팝|Nothing Compares 2 U|Sinead O'Connor|||||C
-R&B|해외 R&B|Power Of Love/Love Power|Luther Vandross|||||C
 팝송|감성 팝|Angel|Sarah McLachlan|||||C
 팝송|신나는 팝|Breathe|Michelle Branch|||||U
-R&B|해외 R&B|Obsession (No Es Amor)|Frankie J & Baby Bash|||||C
 R&B|해외 R&B|Birthday Cake|Rihanna & Chris Brown|||||U
 힙합|해외 힙합|0 To 100 / The Catch Up|Drake|||||U
 팝송|신나는 팝|Nothing's Gonna Stop Us Now|Starship|||||U
-팝송|신나는 팝|Should've Known Better|Richard Marx|||||U
-힙합|해외 힙합|On Our Own (From "Ghostbusters II")|Bobby Brown|||||U
-R&B|해외 R&B|Sensitivity|Ralph Tresvant|||||U
 팝송|감성 팝|Can't Get You Out Of My Head|Kylie Minogue|||||C
 팝송|감성 팝|Bring Me To Life|Evanescence & Paul McCoy|||||C
 팝송|감성 팝|Slither|Velvet Revolver|||||C
-R&B|해외 R&B|Damaged|Danity Kane|||||U
-R&B|해외 R&B|Please Mr. Please|Olivia Newton-John|||||C
 팝송|감성 팝|Chuck E.'s In Love|Rickie Lee Jones|||||C
-팝송|신나는 팝|Take It On The Run|REO Speedwagon|||||U
-팝송|신나는 팝|Step By Step|Eddie Rabbitt|||||U
-팝송|신나는 팝|Solitaire|Laura Branigan|||||U
-팝송|신나는 팝|One Thing Leads To Another|The Fixx|||||U
 R&B|해외 R&B|Rhythm Of The Night|Debarge|||||U
-팝송|감성 팝|All She Wants to Do Is Dance|Don Henley|||||C
-팝송|신나는 팝|Sara|Starship|||||U
-팝송|신나는 팝|Opportunities (Let's Make Lots Of Money)|Pet Shop Boys|||||U
-R&B|해외 R&B|Devil Inside|INXS|||||U
-팝송|신나는 팝|Armageddon It|Def Leppard|||||U
-R&B|해외 R&B|Cold Hearted|Paula Abdul|||||U
-R&B|해외 R&B|Blame It On The Rain|Milli Vanilli|||||U
-팝송|신나는 팝|Dangerous|Roxette|||||U
 팝송|감성 팝|Streets Of Philadelphia (From "Philadelphia")|Bruce Springsteen|||||C
-힙합|해외 힙합|On Fire|Lloyd Banks|||||U
 팝송|감성 팝|S.O.S.|Jonas Brothers|||||C
-팝송|신나는 팝|Pocketful Of Sunshine|Natasha Bedingfield|||||U
 팝송|감성 팝|Not A Bad Thing|Justin Timberlake|||||C
-팝송|신나는 팝|Bad Blood|Neil Sedaka|||||U
 팝송|신나는 팝|Don't Go Breaking My Heart|Elton John & Kiki Dee|||||U
-팝송|신나는 팝|Summer Nights|John Travolta & Olivia Newton-John & Cast|||||U
-R&B|해외 R&B|Physical|Olivia Newton-John|||||U
-팝송|신나는 팝|Did It In A Minute|Daryl Hall John Oates|||||U
 R&B|해외 R&B|Suddenly|Billy Ocean|||||C
 팝송|신나는 팝|Shout|Tears For Fears|||||U
 팝송|감성 팝|Patience|Guns N' Roses|||||C
-팝송|감성 팝|Poison|Alice Cooper|||||C
-힙합|해외 힙합|Play That Funky Music|Vanilla Ice|||||C
-팝송|감성 팝|All This Time|Sting|||||C
-R&B|해외 R&B|Playground|Another Bad Creation|||||U
 R&B|해외 R&B|So Much In Love|All-4-One|||||C
 R&B|해외 R&B|Someday|Sugar Ray|||||U
 R&B|해외 R&B|Bootylicious|Destiny's Child|||||U
@@ -6683,29 +6198,16 @@ R&B|해외 R&B|Bootylicious|Destiny's Child|||||U
 힙합|해외 힙합|Shake Ya Tailfeather|Nelly, P. Diddy & Murphy Lee|||||U
 팝송|신나는 팝|Senorita|Justin Timberlake|||||U
 팝송|신나는 팝|Bigger Than My Body|John Mayer|||||U
-R&B|해외 R&B|Shake It Off|Mariah Carey|||||C
-R&B|해외 R&B|Cupid/I've Loved You For A Long Time|The Spinners|||||C
 R&B|해외 R&B|She Works Hard For The Money|Donna Summer|||||U
-팝송|신나는 팝|Change Of Heart|Cyndi Lauper|||||U
-R&B|해외 R&B|Pink Cadillac|Natalie Cole|||||C
 팝송|감성 팝|Silent Lucidity|Queensryche|||||C
-R&B|해외 R&B|She's Playing Hard To Get|Hi-Five|||||U
-R&B|해외 R&B|Saving Forever For You (From "Beverly Hills, 90210")|Shanice|||||C
 팝송|신나는 팝|Ordinary World|Duran Duran|||||U
-R&B|해외 R&B|Disco Lady|Johnnie Taylor|||||U
 팝송|감성 팝|Afternoon Delight|Starland Vocal Band|||||C
 팝송|신나는 팝|Devil Woman|Cliff Richard|||||U
-팝송|감성 팝|Don't Cry Out Loud|Melissa Manchester|||||C
 R&B|해외 R&B|Someone That I Used To Love|Natalie Cole|||||C
 R&B|해외 R&B|Dance With My Father|Luther Vandross|||||C
 팝송|신나는 팝|Boom Boom Pow|The Black Eyed Peas|||||U
-R&B|해외 R&B|Brick House|Commodores|||||U
-팝송|감성 팝|Babe|Styx|||||C
-팝송|신나는 팝|Boy From New York City|The Manhattan Transfer|||||U
 R&B|해외 R&B|Stuck On You|Lionel Richie|||||C
 팝송|감성 팝|Carrie|Europe|||||C
-팝송|감성 팝|Sign Your Name|Terence Trent D'Arby|||||C
-팝송|감성 팝|One Good Woman|Peter Cetera|||||C
 팝송|신나는 팝|Again|Lenny Kravitz|||||U
 R&B|해외 R&B|Son Of A Gun|Janet & Missy Elliott, P. Diddy & Carly Simon|||||U
 팝송|신나는 팝|Blurry|Puddle Of Mudd|||||U
@@ -6713,53 +6215,25 @@ R&B|해외 R&B|Son Of A Gun|Janet & Missy Elliott, P. Diddy & Carly Simon|||||U
 팝송|신나는 팝|1985|Bowling For Soup|||||U
 R&B|해외 R&B|Check On It|Beyonce & Slim Thug|||||U
 R&B|해외 R&B|Single Ladies (Put A Ring On It)|Beyonce|||||C
-R&B|해외 R&B|Sing A Song|Earth, Wind & Fire|||||U
-팝송|신나는 팝|Still The Same|Bob Seger & The Silver Bullet Band|||||U
-R&B|해외 R&B|An Everlasting Love|Andy Gibb|||||U
-팝송|감성 팝|Cool Change|Little River Band|||||C
-팝송|신나는 팝|Dirty Laundry|Don Henley|||||U
 팝송|감성 팝|Boys Do Fall In Love|Robin Gibb|||||C
-팝송|신나는 팝|Take Me Home|Phil Collins|||||U
-R&B|해외 R&B|Crush On You|The Jets|||||U
-R&B|해외 R&B|Control|Janet Jackson|||||U
-팝송|신나는 팝|Come Go With Me|Expose|||||U
-R&B|해외 R&B|Real Love|Jody Watley|||||U
-팝송|신나는 팝|Soldier Of Love|Donny Osmond|||||U
-R&B|해외 R&B|One|Bee Gees|||||C
-팝송|신나는 팝|Bad Boys (Theme From "Cops")|Inner Circle|||||U
-힙합|해외 힙합|Stutter|Joe & Mystikal|||||U
 팝송|신나는 팝|Dig In|Lenny Kravitz|||||U
 팝송|신나는 팝|Soak Up The Sun|Sheryl Crow|||||U
-힙합|해외 힙합|Can't Let You Go|Fabolous & Mike Shorey & Lil' Mo|||||U
 팝송|신나는 팝|Addicted|Simple Plan|||||U
 팝송|신나는 팝|Are You Gonna Be My Girl|Jet|||||U
 팝송|신나는 팝|Scars|Papa Roach|||||U
 R&B|해외 R&B|Call On Me|Janet & Nelly|||||U
 팝송|감성 팝|Only Yesterday|Carpenters|||||C
-팝송|감성 팝|50 Ways To Leave Your Lover|Paul Simon|||||C
-팝송|감성 팝|Don't Give Up On Us|David Soul|||||C
 R&B|해외 R&B|Sir Duke|Stevie Wonder|||||C
-팝송|감성 팝|Stay (I Missed You) (From "Reality Bites")|Lisa Loeb & Nine Stories|||||C
 R&B|해외 R&B|Ain't It Funny|Jennifer Lopez & Ja Rule|||||U
 팝송|신나는 팝|Prayer|Disturbed|||||U
 R&B|해외 R&B|Can't Hold Us Down|Christina Aguilera & Lil' Kim|||||U
-힙합|해외 힙합|Splash Waterfalls|Ludacris|||||U
 힙합|해외 힙합|1, 2 Step|Ciara & Missy Elliott|||||C
-팝송|감성 팝|Summer Love|Justin Timberlake|||||C
-R&B|해외 R&B|A Fifth Of Beethoven|Walter Murphy & The Big Apple Band|||||C
-팝송|감성 팝|Summer|War|||||C
 팝송|신나는 팝|Call Me|Blondie|||||U
 팝송|감성 팝|De Do Do Do, De Da Da Da|The Police|||||C
-팝송|신나는 팝|Bette Davis Eyes|Kim Carnes|||||U
-팝송|신나는 팝|Rock This Town|Stray Cats|||||U
 R&B|해외 R&B|Do You Really Want To Hurt Me|Culture Club|||||C
-R&B|해외 R&B|Secret Lovers|Atlantic Starr|||||C
 팝송|신나는 팝|(I Just) Died In Your Arms|Cutting Crew|||||U
 팝송|감성 팝|Because I Love You (The Postman Song)|Stevie B|||||C
-팝송|감성 팝|Run-Around|Blues Traveler|||||C
 R&B|해외 R&B|Otherside|Red Hot Chili Peppers|||||U
-힙합|해외 힙합|Shortie Like Mine|Bow Wow & Chris Brown & Johnta Austin|||||U
-힙합|해외 힙합|Party Like A Rockstar|Shop Boyz|||||U
 R&B|해외 R&B|California King Bed|Rihanna|||||C
 팝송|감성 팝|One Last Time|Ariana Grande|||||C
 팝송|감성 팝|Roxanne|Arizona Zervas|||||C
@@ -6767,219 +6241,94 @@ R&B|해외 R&B|California King Bed|Rihanna|||||C
 힙합|해외 힙합|Body Party|Ciara|||||U
 힙합|해외 힙합|Only One|Kanye West & Paul McCartney|||||C
 팝송|감성 팝|Separate Ways (Worlds Apart)|Journey|||||C
-팝송|신나는 팝|Nobody Told Me|John Lennon|||||U
-팝송|신나는 팝|Dancing In The Dark|Bruce Springsteen|||||U
 R&B|해외 R&B|Rush Rush|Paula Abdul|||||C
-팝송|신나는 팝|Do You Know (What It Takes)|Robyn|||||U
 힙합|해외 힙합|BedRock|Young Money & Lloyd|||||U
 팝송|신나는 팝|T.H.E (The Hardest Ever)|will.i.am & Mick Jagger & Jennifer Lopez|||||U
 힙합|해외 힙합|Believe Me|Lil Wayne & Drake|||||C
 팝송|감성 팝|Cool For The Summer|Demi Lovato|||||C
 팝송|감성 팝|Crying|Don McLean|||||C
-R&B|해외 R&B|Raspberry Beret|Prince And The Revolution|||||U
 팝송|신나는 팝|Cherish|Madonna|||||U
-R&B|해외 R&B|Black Cat|Janet Jackson|||||U
-R&B|해외 R&B|Someday|Mariah Carey|||||U
-R&B|해외 R&B|All 4 Love|Color Me Badd|||||U
-힙합|해외 힙합|Brokenhearted|Brandy|||||C
-R&B|해외 R&B|Nobody|Keith Sweat & Athena Cage|||||C
-팝송|신나는 팝|Cruel Summer|Ace Of Base|||||U
 팝송|신나는 팝|Antisocial|Ed Sheeran & Travis Scott|||||U
 팝송|신나는 팝|(Just Like) Starting Over|John Lennon|||||U
-팝송|신나는 팝|Deeper And Deeper|Madonna|||||U
-팝송|감성 팝|Body Like A Back Road|Sam Hunt|||||C
 힙합|해외 힙합|Blue World|Mac Miller|||||U
-팝송|신나는 팝|Sussudio|Phil Collins|||||U
-팝송|신나는 팝|Satisfied|Richard Marx|||||U
-힙합|해외 힙합|Red Light Special|TLC|||||C
 팝송|신나는 팝|A Public Affair|Jessica Simpson|||||U
 R&B|해외 R&B|Party Monster|The Weeknd|||||C
 팝송|신나는 팝|Da Ya Think I'm Sexy?|Rod Stewart|||||U
-팝송|감성 팝|Shame On The Moon|Bob Seger & The Silver Bullet Band|||||C
-R&B|해외 R&B|Dancing On The Ceiling|Lionel Richie|||||U
-팝송|신나는 팝|Brilliant Disguise|Bruce Springsteen|||||U
-팝송|감성 팝|One More Try|George Michael|||||C
 팝송|감성 팝|Back To You|Louis Tomlinson & Bebe Rexha & Digital Farm Animals|||||C
-팝송|신나는 팝|Don't Bring Me Down|Electric Light Orchestra|||||U
-팝송|신나는 팝|Causing A Commotion|Madonna|||||U
 팝송|감성 팝|Praying For Time|George Michael|||||C
-R&B|해외 R&B|Body Bumpin' Yippie-Yi-Yo|Public Announcement|||||C
-팝송|신나는 팝|Die Another Day|Madonna|||||U
 R&B|해외 R&B|Soldier|Destiny's Child & T.I. & Lil Wayne|||||C
 팝송|신나는 팝|Big Girls Don't Cry|Fergie|||||U
-팝송|신나는 팝|Crumblin' Down|John Cougar Mellencamp|||||U
 팝송|신나는 팝|Papa Don't Preach|Madonna|||||U
-팝송|감성 팝|Stuck With You|Huey Lewis & The News|||||C
-R&B|해외 R&B|Can't Let Go|Mariah Carey|||||C
-R&B|해외 R&B|Return Of The Mack|Mark Morrison|||||U
 팝송|감성 팝|Stray Cat Strut|Stray Cats|||||C
-팝송|신나는 팝|Adult Education|Daryl Hall John Oates|||||U
-팝송|신나는 팝|California Girls|David Lee Roth|||||U
-팝송|신나는 팝|Only The Young|Journey|||||U
-팝송|신나는 팝|A View To A Kill|Duran Duran|||||U
 팝송|신나는 팝|Bad Medicine|Bon Jovi|||||U
 팝송|신나는 팝|American Pie|Madonna|||||U
-팝송|감성 팝|Same Old Love|Selena Gomez|||||C
-R&B|해외 R&B|Desire|Andy Gibb|||||C
 R&B|해외 R&B|Deja Vu|Beyonce & Jay Z|||||U
-팝송|감성 팝|Sara|Fleetwood Mac|||||C
-팝송|신나는 팝|Pink Houses|John Mellencamp|||||U
-R&B|해외 R&B|Alright|Janet Jackson|||||U
 R&B|해외 R&B|Anytime You Need A Friend|Mariah Carey|||||C
 팝송|감성 팝|Take A Bow|Madonna|||||C
 팝송|감성 팝|Can't Fight This Feeling|REO Speedwagon|||||C
-R&B|해외 R&B|Pop Life|Prince And The Revolution|||||U
-힙합|해외 힙합|Sittin' Up In My Room (From "Waiting To Exhale")|Brandy|||||U
-팝송|캐롤|A Holly Jolly Christmas|Burl Ives|||||C
 팝송|신나는 팝|Sultans Of Swing|Dire Straits|||||U
-팝송|감성 팝|Oh, Sherrie|Steve Perry|||||C
-팝송|신나는 팝|Dancing In The Street|David Bowie & Mick Jagger|||||U
-R&B|해외 R&B|So Emotional|Whitney Houston|||||U
-R&B|해외 R&B|Blowing Kisses In The Wind|Paula Abdul|||||C
-R&B|해외 R&B|Stroke You Up|Changing Faces|||||U
 팝송|감성 팝|Take Back The Night|Justin Timberlake|||||C
 팝송|신나는 팝|Out Of Touch|Daryl Hall John Oates|||||U
-팝송|감성 팝|Angel|Madonna|||||C
 팝송|신나는 팝|Over It|Katharine McPhee|||||U
-팝송|신나는 팝|Sad Songs (say So Much)|Elton John|||||U
-팝송|감성 팝|All Through The Night|Cyndi Lauper|||||C
-팝송|신나는 팝|Sleeping Bag|ZZ Top|||||U
 R&B|해외 R&B|Rhythm Nation|Janet Jackson|||||U
-R&B|해외 R&B|Rub You The Right Way|Johnny Gill|||||U
 팝송|감성 팝|Passion|Rod Stewart|||||C
-팝송|신나는 팝|Don't Cry|Asia|||||U
 팝송|감성 팝|One More Night|Phil Collins|||||C
-R&B|해외 R&B|Didn't We Almost Have It All|Whitney Houston|||||C
-팝송|신나는 팝|Desire|U2|||||U
-팝송|신나는 팝|She Ain't Worth It|Glenn Medeiros & Bobby Brown|||||U
-팝송|신나는 팝|Can't Stop This Thing We Started|Bryan Adams|||||U
 팝송|신나는 팝|Back To You|Selena Gomez|||||U
-팝송|감성 팝|Someone Saved My Life Tonight|Elton John|||||C
-R&B|해외 R&B|Send One Your Love|Stevie Wonder|||||C
-팝송|감성 팝|One On One|Daryl Hall John Oates|||||C
-팝송|신나는 팝|(she's) Sexy + 17|Stray Cats|||||U
-팝송|감성 팝|An Innocent Man|Billy Joel|||||C
-팝송|신나는 팝|Small Town|John Mellencamp|||||U
-팝송|감성 팝|Be Good To Yourself|Journey|||||C
 팝송|감성 팝|Amanda|Boston|||||C
 팝송|신나는 팝|Open Your Heart|Madonna|||||U
-팝송|신나는 팝|Perfect World|Huey Lewis & The News|||||U
-R&B|해외 R&B|All Or Nothing|Milli Vanilli|||||U
-팝송|감성 팝|Do You Remember?|Phil Collins|||||C
-힙합|해외 힙합|Before You Walk Out Of My Life/Like This And Like That|Monica|||||U
-팝송|신나는 팝|Raise Your Glass|P!nk|||||U
 팝송|신나는 팝|Diamonds|Sam Smith|||||U
 팝송|신나는 팝|Panama|Van Halen|||||U
 팝송|신나는 팝|She Bop|Cyndi Lauper|||||U
-팝송|신나는 팝|Cover Me|Bruce Springsteen|||||U
-팝송|감성 팝|Born In The USA|Bruce Springsteen|||||C
-팝송|신나는 팝|Alive & Kicking|Simple Minds|||||U
-팝송|신나는 팝|Big Love|Fleetwood Mac|||||U
-팝송|감성 팝|Shakedown (From "Beverly Hills Cop II")|Bob Seger|||||C
-팝송|신나는 팝|Angelia|Richard Marx|||||U
-힙합|해외 힙합|Poison|Bell Biv DeVoe|||||U
-R&B|해외 R&B|Romantic|Karyn White|||||U
-팝송|감성 팝|Piano In The Dark|Brenda Russell & Joe Esposito|||||C
 팝송|감성 팝|Please Don't Go Girl|New Kids On The Block|||||C
-팝송|감성 팝|Don't Be Cruel|Cheap Trick|||||C
-힙합|해외 힙합|Roni|Bobby Brown|||||U
-힙합|해외 힙합|Do Me!|Bell Biv DeVoe|||||U
-팝송|감성 팝|One More Try|Timmy T.|||||C
 R&B|해외 R&B|Save The Best For Last|Vanessa Williams|||||C
 팝송|신나는 팝|All That She Wants|Ace Of Base|||||U
 팝송|감성 팝|Shy Guy (From "Bad Boys")|Diana King|||||C
-힙합|해외 힙합|Salt Shaker|Ying Yang Twins & Lil Jon & The East Side Boyz|||||U
-힙합|해외 힙합|Shawty Get Loose|Lil Mama & Chris Brown & T-Pain|||||U
 팝송|신나는 팝|Bulletproof|La Roux|||||U
 힙합|해외 힙합|Chun-Li|Nicki Minaj|||||U
 힙합|해외 힙합|Talk About Our Love|Brandy & Kanye West|||||U
-팝송|신나는 팝|Talk Dirty To Me|Poison|||||U
 R&B|해외 R&B|Talk Dirty|Jason Derulo & 2 Chainz|||||U
 R&B|해외 R&B|Talk That Talk|Rihanna & Jay-Z|||||U
-팝송|신나는 팝|Talk To Me|Stevie Nicks|||||U
-팝송|신나는 팝|Talking In Your Sleep|The Romantics|||||U
-팝송|신나는 팝|Telefone (long Distance Love Affair)|Sheena Easton|||||U
-팝송|감성 팝|Telephone Line|Electric Light Orchestra|||||C
 팝송|감성 팝|From This Moment On|Shania Twain|||||C
 힙합|해외 힙합|I Need A Doctor|Dr. Dre & Eminem & Skylar Grey|||||U
 힙합|해외 힙합|No Brainer|DJ Khaled & Justin Bieber, Chance The Rapper & Quavo|||||U
 힙합|해외 힙합|Homicide|Logic & Eminem|||||U
-힙합|해외 힙합|Futsal Shuffle 2020|Lil Uzi Vert|||||C
-힙합|해외 힙합|How Deep Is Your Love|Dru Hill & Redman|||||C
-팝송|감성 팝|I'll Stand By You|Carrie Underwood|||||C
-팝송|신나는 팝|Loser Like Me|Glee Cast|||||U
 힙합|해외 힙합|No Sleep|Wiz Khalifa|||||U
-힙합|해외 힙합|Look Alive|BlocBoy JB & Drake|||||U
 힙합|해외 힙합|Lucky You|Eminem & Joyner Lucas|||||U
 힙합|해외 힙합|I Love It|Kanye West & Lil Pump|||||C
-힙합|해외 힙합|Going Bad|Meek Mill & Drake|||||C
-팝송|감성 팝|I Got Id/Long Road|Pearl Jam|||||C
 팝송|감성 팝|Jesus To A Child|George Michael|||||C
 팝송|감성 팝|I'll Be|Edwin McCain|||||C
 R&B|해외 R&B|Keeps Gettin' Better|Christina Aguilera|||||U
 팝송|감성 팝|Just A Kiss|Lady Antebellum|||||C
 팝송|신나는 팝|Focus|Ariana Grande|||||U
-힙합|해외 힙합|Money In The Grave|Drake & Rick Ross|||||C
-힙합|해외 힙합|Follow God|Kanye West|||||U
 팝송|감성 팝|Frozen|Madonna|||||C
 팝송|신나는 팝|Never Again|Kelly Clarkson|||||U
 힙합|해외 힙합|Forever|Drake & Kanye West, Lil Wayne & Eminem|||||U
 힙합|해외 힙합|Holy Grail|Jay Z & Justin Timberlake|||||U
-팝송|감성 팝|Dope|Lady Gaga|||||C
-힙합|해외 힙합|Kevin's Heart|J. Cole|||||U
-힙합|해외 힙합|Emotionless|Drake|||||U
-힙합|해외 힙합|Lo Mein|Lil Uzi Vert|||||U
-힙합|해외 힙합|interlude|J. Cole|||||C
 힙합|해외 힙합|For You I Will (From "Space Jam")|Monica|||||U
 힙합|해외 힙합|Nice & Slow|Usher|||||C
-힙합|해외 힙합|My Little Secret|Xscape|||||C
-팝송|신나는 팝|Fearless|Taylor Swift|||||U
 팝송|신나는 팝|My First Kiss|3OH!3 & Ke$ha|||||U
 팝송|감성 팝|Good For You|Selena Gomez & A$AP Rocky|||||C
-팝송|감성 팝|Filthy|Justin Timberlake|||||C
 힙합|해외 힙합|Freaky Friday|Lil Dicky & Chris Brown|||||U
-팝송|감성 팝|Free As A Bird|The Beatles|||||C
-힙합|해외 힙합|Never Make A Promise|Dru Hill|||||C
-팝송|감성 팝|Gotta Be Somebody|Nickelback|||||C
-팝송|신나는 팝|He Could Be The One|Hannah Montana|||||U
-팝송|신나는 팝|Jump Then Fall|Taylor Swift|||||U
 팝송|신나는 팝|Judas|Lady Gaga|||||U
 팝송|감성 팝|If This Was A Movie|Taylor Swift|||||C
-R&B|해외 R&B|Formation|Beyonce|||||U
-힙합|해외 힙합|KOD|J. Cole|||||U
-힙합|해외 힙합|Let It Fly|Lil Wayne & Travis Scott|||||U
 팝송|신나는 팝|Mean|Taylor Swift|||||U
-팝송|감성 팝|Follow You Down/Til I Hear It From You|Gin Blossoms|||||C
-팝송|신나는 팝|Lullaby|Shawn Mullins|||||U
 힙합|해외 힙합|Just A Dream|Nelly|||||U
 팝송|감성 팝|Hair|Lady Gaga|||||C
 팝송|신나는 팝|Heart Attack|Demi Lovato|||||U
 R&B|해외 R&B|Drunk In Love|Beyonce & Jay Z|||||U
-팝송|신나는 팝|Erotica|Madonna|||||U
-힙합|해외 힙합|My Way|Usher|||||C
 팝송|감성 팝|Never Ever|All Saints|||||C
-힙합|해외 힙합|Got Money|Lil Wayne & T-Pain|||||U
-힙합|해외 힙합|How Low|Ludacris|||||C
-팝송|신나는 팝|Give Me All Your Luvin'|Madonna & Nicki Minaj & M.I.A.|||||U
 팝송|감성 팝|Gorgeous|Taylor Swift|||||C
-힙합|해외 힙합|Good Life|Kanye West & T-Pain|||||U
-R&B|해외 R&B|Leavin'|Jesse McCartney|||||U
 팝송|감성 팝|Heathens|twenty one pilots|||||C
-힙합|해외 힙합|MotorSport|Migos, Nicki Minaj & Cardi B|||||C
-R&B|해외 R&B|In The Still Of The Nite (From "The Jacksons")|Boyz II Men|||||C
 팝송|감성 팝|I Will Come To You|Hanson|||||C
-힙합|해외 힙합|Have You Ever?|Brandy|||||C
 팝송|감성 팝|Maria Maria|Santana & The Product G&B|||||C
 팝송|신나는 팝|Nightmare|Halsey|||||U
 팝송|신나는 팝|Never Really Over|Katy Perry|||||U
 힙합|해외 힙합|Hollywood's Bleeding|Post Malone|||||U
 R&B|해외 R&B|I'm Still In Love With You|New Edition|||||C
-팝송|감성 팝|Jumper|Third Eye Blind|||||C
 힙합|해외 힙합|Lighters|Bad Meets Evil & Bruno Mars|||||U
 힙합|해외 힙합|Mirror|Lil Wayne & Bruno Mars|||||U
 힙합|해외 힙합|Ghost Town|Kanye West & PARTYNEXTDOOR|||||C
 R&B|해외 R&B|In Your Eyes|The Weeknd|||||U
-R&B|해외 R&B|Fly Like An Eagle (From "Space Jam")|Seal|||||U
 힙합|해외 힙합|Just Lose It|Eminem|||||U
 팝송|신나는 팝|Make Me...|Britney Spears & G-Eazy|||||U
 팝송|감성 팝|NASA|Ariana Grande|||||C
@@ -6988,28 +6337,19 @@ R&B|해외 R&B|Fly Like An Eagle (From "Space Jam")|Seal|||||U
 팝송|신나는 팝|Mr. Know It All|Kelly Clarkson|||||U
 힙합|해외 힙합|Love.|Kendrick Lamar & Zacari|||||U
 R&B|해외 R&B|Every Time I Close My Eyes|Babyface|||||C
-힙합|해외 힙합|I'm Upset|Drake|||||U
-팝송|감성 팝|Make It Hot|Nicole & Missy "Misdemeanor" Elliott & Mocha|||||C
 R&B|해외 R&B|Love On Top|Beyonce|||||U
 R&B|해외 R&B|Love Never Felt So Good|Michael Jackson & Justin Timberlake|||||U
-힙합|해외 힙합|Love Like This|Faith Evans|||||U
-팝송|신나는 팝|Liquid Dreams|O-Town|||||U
 팝송|신나는 팝|I Don't Care|Fall Out Boy|||||U
 팝송|신나는 팝|Never Let You Go|Justin Bieber|||||U
 팝송|신나는 팝|Live My Life|Far*East Movement & Justin Bieber|||||U
 힙합|해외 힙합|Him & I|G-Eazy & Halsey|||||U
-팝송|신나는 팝|Name|Goo Goo Dolls|||||U
-팝송|감성 팝|Gone Till November|Wyclef Jean|||||C
 힙합|해외 힙합|Guts Over Fear|Eminem & Sia|||||U
 팝송|감성 팝|Hold Me, Thrill Me, Kiss Me, Kill Me (From "Batman Forever")|U2|||||C
 팝송|감성 팝|Given To Fly|Pearl Jam|||||C
 힙합|해외 힙합|No Love|Eminem & Lil Wayne|||||U
-팝송|감성 팝|Hands|Jewel|||||C
 팝송|신나는 팝|Good Girl|Carrie Underwood|||||U
 팝송|감성 팝|Magic|Coldplay|||||C
-힙합|해외 힙합|Fake Love|Drake|||||C
 팝송|감성 팝|Imagine|Ariana Grande|||||C
-R&B|해외 R&B|My Body|LSG|||||C
 팝송|감성 팝|Mary, Did You Know?|Pentatonix|||||C
 팝송|신나는 팝|Hold On|Justin Bieber|||||U
 R&B|해외 R&B|I Can Love You Like That|All-4-One|||||U
@@ -7017,98 +6357,52 @@ R&B|해외 R&B|I Can Love You Like That|All-4-One|||||U
 팝송|신나는 팝|Lost In The Fire|Gesaffelstein & The Weeknd|||||U
 팝송|감성 팝|Look At Her Now.|Selena Gomez|||||C
 팝송|감성 팝|I Finally Found Someone (From "The Mirror Has Two Faces")|Barbra Streisand & Bryan Adams|||||C
-R&B|해외 R&B|G.H.E.T.T.O.U.T.|Changing Faces|||||C
-힙합|해외 힙합|Drip Too Hard|Lil Baby & Gunna|||||U
-힙합|해외 힙합|Feel So Good|Mase|||||U
 힙합|해외 힙합|Fire Burning|Sean Kingston|||||U
 팝송|감성 팝|Every Teardrop Is A Waterfall|Coldplay|||||C
 팝송|감성 팝|How Do You Sleep?|Sam Smith|||||C
 팝송|신나는 팝|Hungry Heart|Bruce Springsteen|||||U
-힙합|해외 힙합|Hey Lover|LL Cool J|||||C
 R&B|해외 R&B|Lose My Breath|Destiny's Child|||||U
 힙합|해외 힙합|Eenie Meenie|Sean Kingston & Justin Bieber|||||U
-R&B|해외 R&B|Endless Love|Luther Vandross & Mariah Carey|||||C
 팝송|신나는 팝|I Want You|Savage Garden|||||U
 팝송|감성 팝|Love On The Rocks|Neil Diamond|||||C
-팝송|감성 팝|Hello Again|Neil Diamond|||||C
 팝송|신나는 팝|Human|The Killers|||||U
 R&B|해외 R&B|Heartless|The Weeknd|||||C
-팝송|감성 팝|Emotional Rescue|The Rolling Stones|||||C
-팝송|감성 팝|I Don't Need You|Kenny Rogers|||||C
-팝송|감성 팝|Hold Me|Fleetwood Mac|||||C
 팝송|신나는 팝|Never Say Never|Justin Bieber & Jaden Smith|||||U
 팝송|신나는 팝|Fastlove|George Michael|||||U
 힙합|해외 힙합|Find Your Love|Drake|||||U
-팝송|감성 팝|I'll Remember (From "With Honors")|Madonna|||||C
 팝송|감성 팝|I'll Never Break Your Heart|Backstreet Boys|||||C
 힙합|해외 힙합|Moonlight|XXXTENTACION|||||C
 팝송|감성 팝|Every Breath You Take|The Police|||||C
-팝송|신나는 팝|Dress You Up|Madonna|||||U
 팝송|신나는 팝|Love Is A Wonderful Thing|Michael Bolton|||||U
-팝송|감성 팝|How's It Going To Be|Third Eye Blind|||||C
-힙합|해외 힙합|Lately|Divine|||||U
-힙합|해외 힙합|Lovers And Friends|Lil Jon & The East Side Boyz & Usher & Ludacris|||||C
 팝송|감성 팝|Monster|Paramore|||||C
 팝송|감성 팝|I'll Never Love Again|Lady Gaga|||||C
 R&B|해외 R&B|Love You Inside Out|Bee Gees|||||C
-팝송|신나는 팝|King Of Pain|The Police|||||U
-R&B|해외 R&B|Escapade|Janet Jackson|||||U
-R&B|해외 R&B|Get It Together|702|||||C
-R&B|해외 R&B|Hard To Say I'm Sorry|Az Yet & Peter Cetera|||||C
 팝송|신나는 팝|Get On Your Boots|U2|||||U
 팝송|신나는 팝|Funny The Way It Is|Dave Matthews Band|||||U
 팝송|신나는 팝|Heartbeat Song|Kelly Clarkson|||||U
 팝송|감성 팝|Fallin'|Why Don't We|||||C
-팝송|신나는 팝|Goodnight Tonight|Wings|||||U
-팝송|신나는 팝|It's Still Rock And Roll To Me|Billy Joel|||||U
 팝송|감성 팝|Dreaming Of You|Selena|||||C
-힙합|해외 힙합|Lookin' At Me|Mase & Puff Daddy|||||C
-힙합|해외 힙합|In The Ayer|Flo Rida & will.i.am|||||U
 힙합|해외 힙합|Mercy|Kanye West, Big Sean, Pusha T, 2 Chainz|||||C
 팝송|감성 팝|Lady|Kenny Rogers|||||C
-R&B|해외 R&B|Masterpiece|Atlantic Starr|||||C
 힙합|해외 힙합|Humpin' Around|Bobby Brown|||||U
 R&B|해외 R&B|It Girl|Jason Derulo|||||U
 힙합|해외 힙합|i|Kendrick Lamar|||||U
 팝송|신나는 팝|Me Too|Meghan Trainor|||||U
-R&B|해외 R&B|I Wish|Stevie Wonder|||||U
-팝송|감성 팝|Mr. Roboto|Styx|||||C
-R&B|해외 R&B|Miss Me Blind|Culture Club|||||U
-팝송|신나는 팝|Lonely Ol' Night|John Mellencamp|||||U
-팝송|감성 팝|Jacob's Ladder|Huey Lewis & The News|||||C
-팝송|신나는 팝|Hanky Panky|Madonna|||||U
 R&B|해외 R&B|Dreamlover|Mariah Carey|||||U
 팝송|신나는 팝|Know Your Enemy|Green Day|||||U
-팝송|신나는 팝|Express Yourself|Madonna|||||U
 팝송|신나는 팝|Music|Madonna|||||U
-팝송|감성 팝|It's A Mistake|Men At Work|||||C
-R&B|해외 R&B|I Would Die 4 U|Prince And The Revolution|||||U
-팝송|신나는 팝|Hip To Be Square|Huey Lewis & The News|||||U
-팝송|신나는 팝|Monkey|George Michael|||||U
 팝송|감성 팝|Lost In Your Eyes|Debbie Gibson|||||C
-R&B|해외 R&B|Miss You Much|Janet Jackson|||||U
 R&B|해외 R&B|I'm Your Baby Tonight|Whitney Houston|||||U
-팝송|신나는 팝|Just Like Fire|P!nk|||||U
-팝송|신나는 팝|Family Man|Daryl Hall John Oates|||||U
 팝송|신나는 팝|Freedom|Wham!|||||U
-힙합|해외 힙합|Nasty Freestyle|T-Wayne|||||C
 R&B|해외 R&B|Love Lies|Khalid & Normani|||||U
-팝송|신나는 팝|Got A Hold On Me|Christine McVie|||||U
 팝송|신나는 팝|If You Love Somebody Set Them Free|Sting|||||U
-힙합|해외 힙합|Lately|Jodeci|||||C
 팝송|감성 팝|If It Makes You Happy|Sheryl Crow|||||C
 팝송|감성 팝|Dusk Till Dawn|Zayn & Sia|||||C
-팝송|신나는 팝|If This Is It|Huey Lewis & The News|||||U
 R&B|해외 R&B|Let's Go Crazy|Prince And The Revolution|||||C
 팝송|감성 팝|I Want To Know What Love Is|Foreigner|||||C
 팝송|신나는 팝|Invisible Touch|Genesis|||||U
 힙합|해외 힙합|No Lie|2 Chainz & Drake|||||U
 팝송|감성 팝|Graveyard|Halsey|||||C
-팝송|신나는 팝|Late In The Evening|Paul Simon|||||U
-팝송|신나는 팝|Election Day|Arcadia|||||U
-팝송|신나는 팝|Everything Your Heart Desires|Daryl Hall John Oates|||||U
-팝송|신나는 팝|Justify My Love|Madonna|||||U
-R&B|해외 R&B|In The Closet|Michael Jackson|||||U
 R&B|해외 R&B|Love Don't Cost A Thing|Jennifer Lopez|||||U
 힙합|해외 힙합|I Can|Nas|||||U
 팝송|신나는 팝|Everything|Michael Buble|||||U
@@ -7116,16 +6410,10 @@ R&B|해외 R&B|Love Don't Cost A Thing|Jennifer Lopez|||||U
 힙합|해외 힙합|My Chick Bad|Ludacris & Nicki Minaj|||||U
 팝송|신나는 팝|No Excuses|Meghan Trainor|||||U
 팝송|신나는 팝|Jump|Van Halen|||||U
-팝송|신나는 팝|Infatuation|Rod Stewart|||||U
-팝송|신나는 팝|Harlem Shuffle|The Rolling Stones|||||U
-R&B|해외 R&B|Lean On Me|Club Nouveau|||||U
-팝송|감성 팝|Kissing A Fool|George Michael|||||C
-팝송|신나는 팝|Mixed Emotions|The Rolling Stones|||||U
 R&B|해외 R&B|I Write The Songs|Barry Manilow|||||C
 팝송|감성 팝|New Kid In Town|Eagles|||||C
 팝송|감성 팝|No More Lonely Nights|Paul McCartney|||||C
 팝송|신나는 팝|Glory Days|Bruce Springsteen|||||U
-팝송|신나는 팝|I'm Goin' Down|Bruce Springsteen|||||U
 힙합|해외 힙합|No Diggity|BLACKstreet (Featuring Dr. Dre)|||||U
 팝송|감성 팝|Jesus, Take The Wheel|Carrie Underwood|||||C
 팝송|신나는 팝|I Really Like You|Carly Rae Jepsen|||||U
@@ -7134,559 +6422,254 @@ R&B|해외 R&B|I Write The Songs|Barry Manilow|||||C
 팝송|신나는 팝|Island Girl|Elton John|||||U
 팝송|신나는 팝|Love Somebody|Rick Springfield|||||U
 팝송|신나는 팝|Lucky Star|Madonna|||||U
-팝송|신나는 팝|Head Over Heels|Tears For Fears|||||U
 팝송|감성 팝|Live To Tell|Madonna|||||C
 팝송|신나는 팝|La Isla Bonita|Madonna|||||U
-팝송|감성 팝|Father Figure|George Michael|||||C
-R&B|해외 R&B|Get Outta My Dreams, Get Into My Car|Billy Ocean|||||U
-팝송|신나는 팝|I Don't Want Your Love|Duran Duran|||||U
-R&B|해외 R&B|Got To Give It Up (Pt. I)|Marvin Gaye|||||C
-팝송|감성 팝|Method Of Modern Love|Daryl Hall John Oates|||||C
 R&B|해외 R&B|I Don't Wanna Cry|Mariah Carey|||||C
-R&B|해외 R&B|I Turn To You|Christina Aguilera|||||C
 팝송|감성 팝|My Sacrifice|Creed|||||C
 힙합|해외 힙합|Hey Ma|Cam'Ron & Juelz Santana, Freekey Zekey & Toya|||||U
 팝송|신나는 팝|Me Against The Music|Britney Spears & Madonna|||||U
 팝송|감성 팝|Imma Be|The Black Eyed Peas|||||C
 R&B|해외 R&B|Happy|Leona Lewis|||||C
-R&B|해외 R&B|Love Rollercoaster|Ohio Players|||||U
-팝송|신나는 팝|Money Honey|Bay City Rollers|||||U
 팝송|감성 팝|Drive|The Cars|||||C
-팝송|감성 팝|Fortress Around Your Heart|Sting|||||C
-팝송|감성 팝|In Too Deep|Genesis|||||C
-팝송|감성 팝|I Want Your Sex (From "Beverly Hills Cop II")|George Michael|||||C
 팝송|신나는 팝|I Still Haven't Found What I'm Looking For|U2|||||U
-힙합|해외 힙합|Good Enough|Bobby Brown|||||U
-팝송|감성 팝|My Heart Belongs To Me|Barbra Streisand|||||C
-팝송|신나는 팝|Hot Blooded|Foreigner|||||U
 팝송|감성 팝|Heartache Tonight|Eagles|||||C
-팝송|신나는 팝|Keep The Fire Burnin'|REO Speedwagon|||||U
 R&B|해외 R&B|Karma Chameleon|Culture Club|||||U
-팝송|신나는 팝|King For A Day|Thompson Twins|||||U
 R&B|해외 R&B|Kiss|Prince And The Revolution|||||C
-R&B|해외 R&B|Love Will Save The Day|Whitney Houston|||||U
 팝송|신나는 팝|Love Bites|Def Leppard|||||U
-팝송|감성 팝|Groovy Kind Of Love|Phil Collins|||||C
-팝송|감성 팝|I've Been Thinking About You|Londonbeat|||||C
-팝송|감성 팝|If You're Gone|matchbox twenty|||||C
-힙합|해외 힙합|Lean Back|Terror Squad|||||U
 팝송|신나는 팝|Let's Get It Started|The Black Eyed Peas|||||U
 힙합|해외 힙합|Fine China|Chris Brown|||||U
 팝송|신나는 팝|Here's To Never Growing Up|Avril Lavigne|||||U
-팝송|신나는 팝|Here Comes The Rain Again|Eurythmics|||||U
 팝송|신나는 팝|Is This Love|Whitesnake|||||U
-팝송|감성 팝|Endless Summer Nights|Richard Marx|||||C
-R&B|해외 R&B|Girl I'm Gonna Miss You|Milli Vanilli|||||C
-팝송|신나는 팝|Freedom|George Michael|||||U
-힙합|해외 힙합|Mr. Wendal|Arrested Development|||||C
-힙합|해외 힙합|Excuse Me Miss|JAY-Z|||||U
 R&B|해외 R&B|Get Right|Jennifer Lopez|||||U
 R&B|해외 R&B|It's Like That|Mariah Carey|||||U
 팝송|신나는 팝|I Bet My Life|Imagine Dragons|||||U
-팝송|감성 팝|Got To Get You Into My Life|The Beatles|||||C
 팝송|감성 팝|Here I Am (Just When I Thought I Was Over You)|Air Supply|||||C
 팝송|신나는 팝|Let's Dance|David Bowie|||||U
-팝송|감성 팝|I'm On Fire|Bruce Springsteen|||||C
-R&B|해외 R&B|Freeway Of Love|Aretha Franklin|||||U
-팝송|신나는 팝|Love Touch (Theme From "Legal Eagles")|Rod Stewart|||||U
-팝송|감성 팝|Modern Woman (From "Ruthless People")|Billy Joel|||||C
 팝송|신나는 팝|Dreamtime|Daryl Hall|||||U
-팝송|신나는 팝|Heat Of The Night|Bryan Adams|||||U
-팝송|신나는 팝|I Know What I Like|Huey Lewis & The News|||||U
-팝송|감성 팝|I Get Weak|Belinda Carlisle|||||C
-팝송|감성 팝|Downtown Train|Rod Stewart|||||C
-R&B|해외 R&B|I'll Give All My Love To You|Keith Sweat|||||C
-R&B|해외 R&B|If I Ever Fall In Love|Shai|||||C
 팝송|신나는 팝|If You Go|Jon Secada|||||U
-R&B|해외 R&B|Freak Like Me|Adina Howard|||||U
 팝송|신나는 팝|Love Somebody|Maroon 5|||||U
-팝송|감성 팝|He Don't Love You (Like I Love You)|Tony Orlando & Dawn|||||C
-R&B|해외 R&B|Love To Love You Baby|Donna Summer|||||C
 팝송|감성 팝|I Need To Be In Love|Carpenters|||||C
-R&B|해외 R&B|My Love|Lionel Richie|||||C
 팝송|감성 팝|Faithfully|Journey|||||C
-팝송|신나는 팝|I'm Your Man|Wham!|||||U
 팝송|감성 팝|My Hometown|Bruce Springsteen|||||C
 팝송|신나는 팝|Dreams|Van Halen|||||U
-팝송|감성 팝|Love Will Lead You Back|Taylor Dayne|||||C
-힙합|해외 힙합|Miss You|Aaliyah|||||C
 힙합|해외 힙합|Motivation|Kelly Rowland & Lil Wayne|||||U
-R&B|해외 R&B|Let's Hear It For The Boy|Deniece Williams|||||C
-R&B|해외 R&B|Lover Boy|Billy Ocean|||||C
-팝송|신나는 팝|Lay Your Hands On Me|Thompson Twins|||||U
-R&B|해외 R&B|Love Will Conquer All|Lionel Richie|||||C
-팝송|감성 팝|Just Like Paradise|David Lee Roth|||||C
 팝송|신나는 팝|I Saw Him Standing There|Tiffany|||||U
 팝송|감성 팝|Eternal Flame|The Bangles|||||C
-팝송|신나는 팝|Love In An Elevator|Aerosmith|||||U
-팝송|신나는 팝|Keep It Together|Madonna|||||U
-팝송|신나는 팝|I'll Be Your Shelter|Taylor Dayne|||||U
 R&B|해외 R&B|My, My, My|Johnny Gill|||||C
 팝송|신나는 팝|Hoedown Throwdown|Miley Cyrus|||||U
 팝송|신나는 팝|Mine|Bazzi|||||U
 팝송|감성 팝|I Just Fall In Love Again|Anne Murray|||||C
-팝송|신나는 팝|Don't Talk To Strangers|Rick Springfield|||||U
 팝송|신나는 팝|Is There Something I Should Know|Duran Duran|||||U
-팝송|감성 팝|Foolish Beat|Debbie Gibson|||||C
 팝송|신나는 팝|Joyride|Roxette|||||U
-R&B|해외 R&B|If|Janet Jackson|||||U
-힙합|해외 힙합|I Know What You Want|Busta Rhymes & Mariah Carey & The Flipmode Squad|||||U
 팝송|신나는 팝|Invisible|Clay Aiken|||||U
 팝송|신나는 팝|If I Never See Your Face Again|Maroon 5 & Rihanna|||||U
 힙합|해외 힙합|John|Lil Wayne & Rick Ross|||||U
-팝송|신나는 팝|New Moon On Monday|Duran Duran|||||U
-팝송|신나는 팝|Get It On (Bang A Gong)|The Power Station|||||U
 팝송|감성 팝|Lay Your Hands On Me|Bon Jovi|||||C
-팝송|신나는 팝|Love Song|The Cure|||||U
-팝송|감성 팝|If Wishes Came True|Sweet Sensation|||||C
 팝송|신나는 팝|Jaded|Aerosmith|||||U
 팝송|신나는 팝|Have A Nice Day|Bon Jovi|||||U
-팝송|감성 팝|Let 'em In|Wings|||||C
-팝송|감성 팝|Maybe I'm Amazed|Wings|||||C
 팝송|감성 팝|I Can't Go For That (No Can Do)|Daryl Hall John Oates|||||C
-팝송|신나는 팝|Lovin' Every Minute Of It|Loverboy|||||U
-팝송|신나는 팝|Miami Vice Theme|Jan Hammer|||||U
 R&B|해외 R&B|I Knew You Were Waiting (For Me)|Aretha Franklin & George Michael|||||C
 팝송|감성 팝|Fading Like A Flower (Every Time You Leave)|Roxette|||||C
-힙합|해외 힙합|Izzo (H.O.V.A.)|JAY-Z|||||U
 팝송|감성 팝|If You Leave Me Now|Chicago|||||C
 팝송|감성 팝|I Can't Tell You Why|Eagles|||||C
 팝송|감성 팝|Everything She Wants|Wham!|||||C
-팝송|신나는 팝|Is It Love|Mr. Mister|||||U
-팝송|신나는 팝|I Don't Wanna Go On With You Like That|Elton John|||||U
 팝송|감성 팝|Every Rose Has Its Thorn|Poison|||||C
-힙합|해외 힙합|Funky Cold Medina|Tone-Loc|||||U
-팝송|신나는 팝|I Drove All Night|Cyndi Lauper|||||U
-R&B|해외 R&B|I Adore Mi Amor|Color Me Badd|||||C
-팝송|감성 팝|Give Me One Reason|Tracy Chapman|||||C
-R&B|해외 R&B|Heartbreaker|Mariah Carey & Jay-Z|||||U
-팝송|신나는 팝|Girl On TV|LFO|||||U
 팝송|신나는 팝|Drive By|Train|||||U
 팝송|감성 팝|Gorilla|Bruno Mars|||||C
 팝송|신나는 팝|Mmm Yeah|Austin Mahone & Pitbull|||||U
-팝송|신나는 팝|Rich Girl|Daryl Hall John Oates|||||U
-팝송|감성 팝|Cold As Ice|Foreigner|||||C
-팝송|감성 팝|Reminiscing|Little River Band|||||C
-팝송|감성 팝|Cars|Gary Numan|||||C
-팝송|감성 팝|One Night In Bangkok|Murray Head|||||C
-팝송|감성 팝|Strong Enough|Sheryl Crow|||||C
 팝송|신나는 팝|Angel|Shaggy & Rayvon|||||U
 팝송|신나는 팝|Breathless|The Corrs|||||U
 팝송|신나는 팝|One Step Closer|Linkin Park|||||U
-힙합|해외 힙합|Nothin'|N.O.R.E.|||||U
 팝송|신나는 팝|Someday|Nickelback|||||U
-힙합|해외 힙합|Pimpin' All Over The World|Ludacris & Bobby Valentino|||||U
 R&B|해외 R&B|Don't Forget About Us|Mariah Carey|||||C
 R&B|해외 R&B|SOS|Rihanna|||||U
 R&B|해외 R&B|Bust Your Windows|Jazmine Sullivan|||||U
 힙합|해외 힙합|Say Aah|Trey Songz & Fabolous|||||U
 힙합|해외 힙합|Oui|Jeremih|||||U
 팝송|신나는 팝|Bad At Love|Halsey|||||U
-R&B|해외 R&B|Swearin' To God|Frankie Valli|||||U
-R&B|해외 R&B|Sweet Love|Commodores|||||C
 R&B|해외 R&B|Best Of My Love|The Emotions|||||U
-팝송|감성 팝|Baker Street|Gerry Rafferty|||||C
-R&B|해외 R&B|Boogie Oogie Oogie|A Taste Of Honey|||||C
 팝송|신나는 팝|Paradise By The Dashboard Light|Meat Loaf|||||U
-R&B|해외 R&B|Shake Your Body (Down To The Ground)|The Jacksons|||||U
 팝송|신나는 팝|Roxanne|The Police|||||U
 팝송|신나는 팝|Come Back|The J. Geils Band|||||U
 팝송|신나는 팝|Back In Black|AC/DC|||||U
-팝송|신나는 팝|'65 Love Affair|Paul Davis|||||U
-R&B|해외 R&B|Automatic|The Pointer Sisters|||||U
-힙합|해외 힙합|People Everyday|Arrested Development|||||U
-힙합|해외 힙합|Big Poppa/Warning|The Notorious B.I.G.|||||U
 팝송|신나는 팝|Can't Fight The Moonlight|LeAnn Rimes|||||U
 팝송|신나는 팝|Scandalous|Mis-Teeq|||||U
 팝송|신나는 팝|Come Get It Bae|Pharrell Williams|||||U
-R&B|해외 R&B|Rockin' Chair|Gwen McCrae|||||U
 팝송|신나는 팝|Sweet Emotion|Aerosmith|||||U
 R&B|해외 R&B|Boogie Shoes|KC And The Sunshine Band|||||U
-팝송|신나는 팝|Shake Your Groove Thing|Peaches & Herb|||||U
-팝송|감성 팝|Rise|Herb Alpert|||||C
 R&B|해외 R&B|Deja Vu|Dionne Warwick|||||C
 R&B|해외 R&B|Sukiyaki|A Taste Of Honey|||||C
-R&B|해외 R&B|Slow Hand|The Pointer Sisters|||||C
 팝송|감성 팝|Red Red Wine|UB40|||||C
 팝송|감성 팝|Rock You Like A Hurricane|Scorpions|||||C
 R&B|해외 R&B|Addicted To Love|Robert Palmer|||||C
-R&B|해외 R&B|Secret Rendezvous|Karyn White|||||U
-R&B|해외 R&B|Crazy|Seal|||||U
 팝송|감성 팝|Angel|Jon Secada|||||C
-R&B|해외 R&B|24/7|Kevon Edmonds|||||C
 팝송|신나는 팝|Smile|Lily Allen|||||U
 힙합|해외 힙합|Old Town Road|Lil Nas & Featuring Billy Ray Cyrus|||||U
-R&B|해외 R&B|Boogie Fever|The Sylvers|||||U
-R&B|해외 R&B|Burning Down The House|Talking Heads|||||U
-팝송|신나는 팝|Relax|Frankie Goes To Hollywood|||||U
-팝송|감성 팝|Broken Wings|Mr. Mister|||||C
-팝송|신나는 팝|Diamonds|Herb Alpert|||||U
 팝송|감성 팝|She's Like The Wind|Patrick Swayze (Featuring Wendy Fraser)|||||C
-팝송|감성 팝|Real Real Real|Jesus Jones|||||C
-R&B|해외 R&B|Anniversary|Tony Toni Tone|||||C
 팝송|감성 팝|All I Wanna Do|Sheryl Crow|||||C
 R&B|해외 R&B|Bills, Bills, Bills|Destiny's Child|||||C
 힙합|해외 힙합|Always On Time|Ja Rule & Ashanti|||||U
-힙합|해외 힙합|Stand Up|Ludacris & Shawnna|||||U
 팝송|신나는 팝|(There's Gotta Be) More To Life|Stacie Orrico|||||U
-힙합|해외 힙합|Buy U A Drank (Shawty Snappin')|T-Pain & Yung Joc|||||U
 팝송|신나는 팝|Brokenhearted|Karmin|||||U
 팝송|감성 팝|Suit & Tie|Justin Timberlake & JAY Z|||||C
 팝송|신나는 팝|Saturday Night|Bay City Rollers|||||U
-팝송|감성 팝|Only Sixteen|Dr. Hook|||||C
-팝송|감성 팝|After The Lovin'|Engelbert Humperdinck|||||C
-팝송|감성 팝|Sad Eyes|Robert John|||||C
 팝송|감성 팝|99|Toto|||||C
 팝송|신나는 팝|Always Something There To Remind Me|Naked Eyes|||||U
 R&B|해외 R&B|Caribbean Queen (No More Love On The Run)|Billy Ocean|||||U
-R&B|해외 R&B|Oh Sheila|Ready For The World|||||C
-R&B|해외 R&B|Something About You|Level 42|||||C
-R&B|해외 R&B|Don't Disturb This Groove|The System|||||U
-팝송|신나는 팝|See You Again|Miley Cyrus|||||U
 팝송|감성 팝|Say You'll Stay Until Tomorrow|Tom Jones|||||C
-R&B|해외 R&B|Please Don't Go|KC And The Sunshine Band|||||C
 R&B|해외 R&B|AM To PM|Christina Milian|||||C
-팝송|감성 팝|Only The Lonely|The Motels|||||C
 팝송|신나는 팝|Paloma Blanca|George Baker Selection|||||U
 팝송|감성 팝|Right Here, Right Now|Jesus Jones|||||C
 힙합|해외 힙합|Deuces|Chris Brown & Tyga & Kevin McCall|||||U
 팝송|감성 팝|Carry On|fun.|||||C
 팝송|감성 팝|Sister Christian|Night Ranger|||||C
-R&B|해외 R&B|Disappear|INXS|||||U
 팝송|신나는 팝|Over You|Daughtry|||||U
 팝송|감성 팝|Starving|Hailee Steinfeld & Grey & Zedd|||||C
-힙합|해외 힙합|Outta Control (Remix)|50 Cent & Mobb Deep|||||U
 팝송|감성 팝|Sky High|Jigsaw|||||C
-R&B|해외 R&B|Cruisin'|Smokey Robinson|||||U
 팝송|신나는 팝|Over My Head (Cable Car)|The Fray|||||U
-팝송|신나는 팝|Be My Lover|La Bouche|||||U
 팝송|신나는 팝|50 Ways To Say Goodbye|Train|||||U
 팝송|신나는 팝|Conga|Miami Sound Machine|||||U
-R&B|해외 R&B|(Love Is) Thicker Than Water|Andy Gibb|||||C
-팝송|신나는 팝|Close To You|Maxi Priest|||||U
-R&B|해외 R&B|Another Sad Love Song|Toni Braxton|||||U
-팝송|신나는 팝|Back On The Chain Gang|Pretenders|||||U
 팝송|신나는 팝|Stereo Hearts|Gym Class Heroes & Adam Levine|||||U
 팝송|신나는 팝|She's Not There|Santana|||||U
-R&B|해외 R&B|One In A Million You|Larry Graham|||||C
 팝송|신나는 팝|Break It Down Again|Tears For Fears|||||U
-팝송|감성 팝|Rocky|Austin Roberts|||||C
-팝송|신나는 팝|Take Me Home Tonight|Eddie Money|||||U
 R&B|해외 R&B|Sweet Dreams|Beyonce|||||U
-팝송|감성 팝|Say It|Voices Of Theory|||||C
 힙합|해외 힙합|River|Eminem & Ed Sheeran|||||U
-팝송|감성 팝|Don't It Make My Brown Eyes Blue|Crystal Gayle|||||C
-팝송|신나는 팝|Roll To Me|Del Amitri|||||U
-팝송|신나는 팝|Shake It|Metro Station|||||U
-R&B|해외 R&B|Dance, Dance, Dance (Yowsah, Yowsah, Yowsah)|Chic|||||U
-팝송|신나는 팝|Rock The Casbah|The Clash|||||U
-R&B|해외 R&B|Angel In Your Arms|Hot|||||C
 팝송|감성 팝|Desert Rose|Sting & Cheb Mami|||||C
 R&B|해외 R&B|Scars To Your Beautiful|Alessia Cara|||||U
 힙합|해외 힙합|Can't Help But Wait|Trey Songz|||||U
 힙합|해외 힙합|Bugatti|Ace Hood & Future & Rick Ross|||||U
-R&B|해외 R&B|A Woman Needs Love (Just Like You Do)|Ray Parker Jr. & Raydio|||||C
-팝송|감성 팝|867-5309/jenny|Tommy Tutone|||||C
 팝송|신나는 팝|911|Wyclef Jean & Mary J. Blige|||||U
 R&B|해외 R&B|Closer|Ne-Yo|||||U
 힙합|해외 힙합|Rolex|Ayo & Teo|||||U
 팝송|감성 팝|Nothing's Gonna Change My Love For You|Glenn Medeiros|||||C
-팝송|신나는 팝|Only In My Dreams|Debbie Gibson|||||U
-R&B|해외 R&B|Stranger In My House|Tamia|||||C
 힙합|해외 힙합|She Ain't You|Chris Brown|||||U
-팝송|감성 팝|Show Me The Way|Styx|||||C
-팝송|감성 팝|Steppin' Out|Joe Jackson|||||C
 R&B|해외 R&B|Spotlight|Jennifer Hudson|||||U
 팝송|신나는 팝|Runaway|Bon Jovi|||||U
-팝송|신나는 팝|Big Time|Peter Gabriel|||||U
-힙합|해외 힙합|Cantaloop (Flip Fantasia)|US3|||||U
 팝송|신나는 팝|Cruise|Florida Georgia Line & Nelly|||||U
 R&B|해외 R&B|Dip It Low|Christina Milian|||||U
 팝송|감성 팝|Sitting, Waiting, Wishing|Jack Johnson|||||C
 팝송|신나는 팝|Behind These Hazel Eyes|Kelly Clarkson|||||U
-팝송|신나는 팝|Dirty Little Secret|The All-American Rejects|||||U
 팝송|신나는 팝|Bat Country|Avenged Sevenfold|||||U
-팝송|감성 팝|Cupid's Chokehold/Breakfast In America|Gym Class Heroes & Patrick Stump|||||C
 팝송|감성 팝|Do Re Mi|Blackbear|||||C
-힙합|해외 힙합|Suge|DaBaby|||||U
-R&B|해외 R&B|On My Own|Patti LaBelle & Michael McDonald|||||C
-R&B|해외 R&B|(It's Just) The Way That You Love Me|Paula Abdul|||||C
-팝송|신나는 팝|Roam|The B-52s|||||U
 힙합|해외 힙합|Switch|Will Smith|||||U
-힙합|해외 힙합|Ridin'|Chamillionaire & Krayzie Bone|||||U
-힙합|해외 힙합|So What|Field Mob & Ciara|||||C
 팝송|신나는 팝|Suddenly I See|KT Tunstall|||||U
 팝송|감성 팝|Da Doo Ron Ron|Shaun Cassidy|||||C
-팝송|감성 팝|Star Wars (Main Title)|London Symphony Orchestra|||||C
 팝송|신나는 팝|Sledgehammer|Peter Gabriel|||||U
 R&B|해외 R&B|Scar Tissue|Red Hot Chili Peppers|||||U
-팝송|감성 팝|Auld Lang Syne|Kenny G|||||C
 팝송|신나는 팝|One More Time|Daft Punk|||||U
-R&B|해외 R&B|Bed|J. Holiday|||||C
-팝송|감성 팝|Sentimental Lady|Bob Welch|||||C
 R&B|해외 R&B|Ring My Bell|Anita Ward|||||C
-팝송|감성 팝|Tainted Love|Soft Cell|||||C
-팝송|감성 팝|St. Elmo's Fire (Man In Motion)|John Parr|||||C
-R&B|해외 R&B|Casanova|Levert|||||U
-팝송|신나는 팝|Breakfast At Tiffany's|Deep Blue Something|||||U
-힙합|해외 힙합|Deja Vu [Uptown Baby]|Lord Tariq & Peter Gunz|||||U
 팝송|감성 팝|American Life|Madonna|||||C
-R&B|해외 R&B|Come Back To Me|Janet Jackson|||||C
-팝송|신나는 팝|(Can't Live Without Your) Love And Affection|Nelson|||||U
 R&B|해외 R&B|Beep|The Pussycat Dolls & will.i.am|||||U
 힙합|해외 힙합|Control Myself|LL Cool J & Jennifer Lopez|||||U
-힙합|해외 힙합|Come To Me|Diddy & Nicole Scherzinger|||||C
 팝송|감성 팝|Cupid Shuffle|Cupid|||||C
 팝송|신나는 팝|Rocketeer|Far*East Movement & Ryan Tedder|||||U
 힙합|해외 힙합|Dive In|Trey Songz|||||U
 팝송|감성 팝|Cups (Pitch Perfect's When I'm Gone)|Anna Kendrick|||||C
 팝송|신나는 팝|Sledgehammer|Fifth Harmony|||||U
 팝송|감성 팝|Only Human|Jonas Brothers|||||C
-팝송|감성 팝|Chariots Of Fire - Titles|Vangelis|||||C
-팝송|감성 팝|Break My Stride|Matthew Wilder|||||C
-팝송|감성 팝|On The Dark Side|John Cafferty & The Beaver Brown Band|||||C
-팝송|감성 팝|So Alive|Love And Rockets|||||C
-팝송|신나는 팝|3 A.M. Eternal|The KLF|||||U
-힙합|해외 힙합|Rump Shaker|Wreckx-N-Effect|||||U
-힙합|해외 힙합|Before I Let You Go|BLACKstreet|||||C
-팝송|감성 팝|Boombastic/In The Summertime|Shaggy|||||C
 R&B|해외 R&B|Put Your Records On|Corinne Bailey Rae|||||C
-팝송|신나는 팝|Rockstar|Nickelback|||||U
-힙합|해외 힙합|Shawty|Plies & T-Pain|||||U
 힙합|해외 힙합|Rack City|Tyga|||||C
 R&B|해외 R&B|Blurred Lines|Robin Thicke & T.I. + Pharrell|||||C
 팝송|신나는 팝|Dear Future Husband|Meghan Trainor|||||U
-힙합|해외 힙합|Stir Fry|Migos|||||U
-팝송|신나는 팝|Right Back Where We Started From|Maxine Nightingale|||||U
 팝송|감성 팝|Running Up That Hill|Kate Bush|||||C
-팝송|감성 팝|Silent Running (On Dangerous Ground)|Mike + The Mechanics|||||C
 팝송|감성 팝|Nobody's Fool|Cinderella|||||C
-힙합|해외 힙합|Nuthin' But A "G" Thang|Dr. Dre|||||U
-힙합|해외 힙합|Put It On Me|Ja Rule & Lil' Mo & Vita|||||U
 R&B|해외 R&B|Don't Cha|The Pussycat Dolls & Busta Rhymes|||||U
 R&B|해외 R&B|Break It Off|Rihanna & Sean Paul|||||U
-힙합|해외 힙합|A Bay Bay|Hurricane Chris|||||U
 팝송|신나는 팝|Pictures Of You|The Last Goodnight|||||U
 팝송|감성 팝|Speechless|Dan + Shay|||||C
 R&B|해외 R&B|Tarzan Boy (From "Teenage Mutant Ninja Turtles III")|Baltimora|||||C
 힙합|해외 힙합|Taste|Tyga & Offset|||||U
-R&B|해외 R&B|Tattoo|Jordin Sparks|||||U
 팝송|신나는 팝|Tell Her About It|Billy Joel|||||U
-팝송|감성 팝|Tell It To My Heart(Dub)|Taylor Dayne|||||C
 R&B|해외 R&B|Tell Me It's Real|K-Ci & JoJo|||||C
-R&B|해외 R&B|Tell Me What You Want Me To Do|Tevin Campbell|||||C
-팝송|신나는 팝|Tell Me Why|Expose|||||U
-R&B|해외 R&B|Tell Me|Groove Theory|||||C
 팝송|신나는 팝|Tempted To Touch|Rupee|||||U
-R&B|해외 R&B|Tender Love|Force M.D.'s|||||C
-힙합|해외 힙합|Tennessee|Arrested Development|||||U
 팝송|감성 팝|Team|Lorde|||||C
-팝송|감성 팝|Teenage Dream|Glee Cast|||||C
 R&B|해외 R&B|Teenage Love Affair|Alicia Keys|||||U
 팝송|신나는 팝|Teenagers|My Chemical Romance|||||U
-팝송|감성 팝|The End Of The Innocence|Don Henley|||||C
 R&B|해외 R&B|Rollin'|Limp Bizkit|||||U
 R&B|해외 R&B|Crawling In The Dark|Hoobastank|||||U
-힙합|해외 힙합|Oh Boy|Cam'Ron & Juelz Santana|||||U
-R&B|해외 R&B|Sexy Can I|Ray J & Yung Berg|||||U
 R&B|해외 R&B|After Hours|The Weeknd|||||C
 팝송|감성 팝|One Of These Nights|Eagles|||||C
-팝송|신나는 팝|Cherry Bomb|John Mellencamp|||||U
 팝송|신나는 팝|Born To Be My Baby|Bon Jovi|||||U
-R&B|해외 R&B|All Around The World|Lisa Stansfield|||||U
 팝송|감성 팝|Baby I Love Your Way (From "Reality Bites")|Big Mountain|||||C
 팝송|신나는 팝|Smooth|Santana & Rob Thomas|||||U
-힙합|해외 힙합|Rain On Me|Ashanti|||||U
-힙합|해외 힙합|Sunshine|Lil' Flip & Lea|||||C
 힙합|해외 힙합|Crack A Bottle|Eminem, Dr. Dre & 50 Cent|||||U
 힙합|해외 힙합|Beez In The Trap|Nicki Minaj & 2 Chainz|||||U
-힙합|해외 힙합|Rake It Up|Yo Gotti & Nicki Minaj|||||C
-팝송|신나는 팝|Once You Get Started|Rufus & Chaka Khan|||||U
 R&B|해외 R&B|(Shake, Shake, Shake) Shake Your Booty|KC And The Sunshine Band|||||U
-팝송|신나는 팝|Rock Me Amadeus|Falco|||||U
 R&B|해외 R&B|Always|Atlantic Starr|||||C
 R&B|해외 R&B|Straight Up|Paula Abdul|||||U
 R&B|해외 R&B|Cat's In The Cradle|Ugly Kid Joe|||||C
-힙합|해외 힙합|Slam|Onyx|||||U
-R&B|해외 R&B|Nobody Knows|The Tony Rich Project|||||C
-힙합|해외 힙합|Say Goodbye|Chris Brown|||||C
 팝송|신나는 팝|Cake By The Ocean|DNCE|||||U
 팝송|신나는 팝|Bleed It Out|Linkin Park|||||U
-힙합|해외 힙합|Bartender|T-Pain & Akon|||||C
-R&B|해외 R&B|Paralyzer|Finger Eleven|||||U
 힙합|해외 힙합|2 Reasons|Trey Songz & T.I.|||||U
 팝송|신나는 팝|Rude|MAGIC!|||||U
-힙합|해외 힙합|Black Widow|Iggy Azalea & Rita Ora|||||U
 팝송|감성 팝|Consequences|Camila Cabello|||||C
 팝송|신나는 팝|The Fighter|Gym Class Heroes & Ryan Tedder|||||U
-팝송|신나는 팝|The Finer Things|Steve Winwood|||||U
-힙합|해외 힙합|The First Night|Monica|||||U
-R&B|해외 R&B|The First Time|Surface|||||C
 팝송|감성 팝|The Flame|Cheap Trick|||||C
 팝송|신나는 팝|The Fox|Ylvis|||||U
-팝송|감성 팝|The Freshmen|The Verve Pipe|||||C
 팝송|감성 팝|The Gambler|Kenny Rogers|||||C
 팝송|신나는 팝|The Game Of Love|Santana & Michelle Branch|||||U
-R&B|해외 R&B|The Glamorous Life|Sheila E.|||||U
 팝송|신나는 팝|The Goonies `R' Good Enough|Cyndi Lauper|||||U
 팝송|신나는 팝|The Great Escape|Boys Like Girls|||||U
 팝송|신나는 팝|The Greatest|Sia & Kendrick Lamar|||||U
-R&B|해외 R&B|The Groove Line|Heatwave|||||U
-R&B|해외 R&B|I Made It Through The Rain|Barry Manilow|||||C
-R&B|해외 R&B|Muscles|Diana Ross|||||C
 팝송|감성 팝|Hard Habit To Break|Chicago|||||C
-팝송|감성 팝|Invincible (Theme From The Legend Of Billie Jean)|Pat Benatar|||||C
 팝송|신나는 팝|Kyrie|Mr. Mister|||||U
-팝송|감성 팝|Don't You Know What The Night Can Do?|Steve Winwood|||||C
-R&B|해외 R&B|Hold On|En Vogue|||||C
-팝송|감성 팝|I'm Not In Love|Will To Power|||||C
 팝송|신나는 팝|Don't Turn Around|Ace Of Base|||||U
-힙합|해외 힙합|I Wanna Be Down|Brandy|||||C
 팝송|신나는 팝|Get Over It|Eagles|||||U
-팝송|감성 팝|Foolish Games/You Were Meant For Me|Jewel|||||C
-팝송|감성 팝|Never Had A Dream Come True|S Club 7|||||C
-팝송|신나는 팝|Just Like A Pill|P!nk|||||U
 힙합|해외 힙합|Gangsta Lovin'|Eve & Alicia Keys|||||U
 팝송|신나는 팝|Lifestyles Of The Rich And Famous|Good Charlotte|||||U
 팝송|신나는 팝|Miss Independent|Kelly Clarkson|||||U
-팝송|신나는 팝|Never Leave You - Uh Ooh, Uh Oooh!|Lumidee|||||U
 팝송|신나는 팝|Meant To Be|Bebe Rexha & Florida Georgia Line|||||U
 힙합|해외 힙합|Martin & Gina|Polo G|||||C
-R&B|해외 R&B|Jump (for My Love)|The Pointer Sisters|||||U
 팝송|감성 팝|Glory Of Love (Theme From "The Karate Kid Part II")|Peter Cetera|||||C
-팝송|신나는 팝|Impulsive|Wilson Phillips|||||U
-힙합|해외 힙합|I Got 5 On It|Luniz|||||U
-힙합|해외 힙합|Keep On, Keepin' On (From "Sunset Park")|MC Lyte & Xscape|||||U
 팝송|신나는 팝|Falling In Love (Is Hard On The Knees)|Aerosmith|||||U
 팝송|신나는 팝|Everywhere|Michelle Branch|||||U
 팝송|신나는 팝|Hey Baby|No Doubt & Bounty Killer|||||U
 힙합|해외 힙합|Gangsta|Kehlani|||||C
-R&B|해외 R&B|Have You Never Been Mellow|Olivia Newton-John|||||C
-팝송|감성 팝|Fool To Cry|The Rolling Stones|||||C
-팝송|감성 팝|Lonesome Loser|Little River Band|||||C
-R&B|해외 R&B|Hold On To My Love|Jimmy Ruffin|||||U
 팝송|신나는 팝|I Love Rock 'N Roll|Joan Jett & the Blackhearts|||||U
-팝송|신나는 팝|Eyes Without A Face|Billy Idol|||||U
-팝송|신나는 팝|High On You|Survivor|||||U
-R&B|해외 R&B|New Sensation|INXS|||||U
 팝송|감성 팝|I Remember You|Skid Row|||||C
 R&B|해외 R&B|Miracle|Whitney Houston|||||C
-R&B|해외 R&B|Motownphilly|Boyz II Men|||||U
-R&B|해외 R&B|Live And Learn|Joe Public|||||U
 R&B|해외 R&B|He Wasn't Man Enough|Toni Braxton|||||U
-힙합|해외 힙합|Like You|Bow Wow & Ciara|||||U
 R&B|해외 R&B|In My Head|Jason Derulo|||||U
-팝송|감성 팝|I'm Sorry|John Denver|||||C
-R&B|해외 R&B|I'll Tumble 4 Ya|Culture Club|||||U
-팝송|신나는 팝|Legs|ZZ Top|||||U
-팝송|신나는 팝|Land Of Confusion|Genesis|||||U
-팝송|감성 팝|I Don't Want To Live Without You|Foreigner|||||C
 팝송|감성 팝|Listen To Your Heart|Roxette|||||C
-팝송|감성 팝|It Ain't Over 'til It's Over|Lenny Kravitz|||||C
 R&B|해외 R&B|Jam|Michael Jackson|||||U
-힙합|해외 힙합|How Do U Want It/California Love|2Pac & K-Ci And JoJo|||||U
-R&B|해외 R&B|Last Night (From "The Nutty Professor")|Az Yet|||||C
 R&B|해외 R&B|I'm Glad|Jennifer Lopez|||||C
-팝송|감성 팝|Here Without You|3 Doors Down|||||C
 힙합|해외 힙합|Like Toy Soldiers|Eminem|||||U
-팝송|감성 팝|Malibu|Miley Cyrus|||||C
-팝송|감성 팝|Listen To What The Man Said|Wings|||||C
-팝송|신나는 팝|Fire Lake|Bob Seger|||||U
-팝송|감성 팝|Little Jeannie|Elton John|||||C
-팝송|감성 팝|Hey Nineteen|Steely Dan|||||C
-팝송|감성 팝|Maneater|Daryl Hall John Oates|||||C
-팝송|신나는 팝|I Guess That's Why They Call It The Blues|Elton John|||||U
-R&B|해외 R&B|Love Zone|Billy Ocean|||||U
-팝송|감성 팝|Dr. Feelgood|Motley Crue|||||C
-R&B|해외 R&B|Jerk Out|The Time|||||U
-힙합|해외 힙합|Funkdafied|Da Brat|||||C
 힙합|해외 힙합|In My Bed|Dru Hill|||||U
 R&B|해외 R&B|Emotion|Destiny's Child|||||C
 팝송|신나는 팝|Hands Clean|Alanis Morissette|||||U
 팝송|신나는 팝|No Such Thing|John Mayer|||||U
 팝송|신나는 팝|I'm Gonna Getcha Good!|Shania Twain|||||U
-힙합|해외 힙합|How We Do|The Game & 50 Cent|||||U
 팝송|감성 팝|It's Not Over|Daughtry|||||C
 R&B|해외 R&B|Knock You Down|Keri Hilson & Kanye West & Ne-Yo|||||U
 팝송|신나는 팝|Haven't Met You Yet|Michael Buble|||||U
 힙합|해외 힙합|Heart Attack|Trey Songz|||||U
-팝송|신나는 팝|Every Little Thing She Does Is Magic|The Police|||||U
-R&B|해외 R&B|It's Gonna Take A Miracle|Deniece Williams|||||C
-팝송|신나는 팝|Little Lies|Fleetwood Mac|||||U
 팝송|신나는 팝|Got My Mind Set On You|George Harrison|||||U
 팝송|신나는 팝|Hysteria|Def Leppard|||||U
-R&B|해외 R&B|I'm Ready|Tevin Campbell|||||U
 팝송|감성 팝|Have You Ever Really Loved A Woman?|Bryan Adams|||||C
 R&B|해외 R&B|I'm Real|Jennifer Lopez & Ja Rule|||||C
-R&B|해외 R&B|Nightingale|Carole King|||||C
-팝송|신나는 팝|Double Vision|Foreigner|||||U
 R&B|해외 R&B|In The Navy|Village People|||||U
-팝송|감성 팝|Lookin' For Love|Johnny Lee|||||C
-팝송|신나는 팝|Hold On Tight|Electric Light Orchestra|||||U
-팝송|감성 팝|Freeze-frame|The J. Geils Band|||||C
 팝송|감성 팝|Even The Nights Are Better|Air Supply|||||C
-R&B|해외 R&B|Heart Attack|Olivia Newton-John|||||C
-팝송|감성 팝|I Won't Hold You Back|Toto|||||C
 R&B|해외 R&B|Give It Up|KC|||||U
-R&B|해외 R&B|Go Home|Stevie Wonder|||||C
-팝송|신나는 팝|It's Not Over ('til It's Over)|Starship|||||U
-팝송|신나는 팝|I Go To Extremes|Billy Joel|||||U
 팝송|신나는 팝|It Must Have Been Love (From "Pretty Woman")|Roxette|||||U
-팝송|신나는 팝|I'm Too Sexy|Right Said Fred|||||U
-힙합|해외 힙합|Lady|D'Angelo|||||C
 팝송|신나는 팝|Like I Love You|Justin Timberlake|||||U
 R&B|해외 R&B|Jenny From The Block|Jennifer Lopez & Styles & Jadakiss|||||U
-힙합|해외 힙합|Mesmerize|Ja Rule & Ashanti|||||U
-힙합|해외 힙합|Into You|Fabolous & Tamia Or Ashanti|||||C
 팝송|신나는 팝|Hey Mama|The Black Eyed Peas|||||U
 힙합|해외 힙합|Down On Me|Jeremih & 50 Cent|||||U
 팝송|감성 팝|Everything Has Changed|Taylor Swift & Ed Sheeran|||||C
-R&B|해외 R&B|Let's Do It Again|The Staple Singers|||||C
-팝송|감성 팝|Muskrat Love|Captain & Tennille|||||C
 R&B|해외 R&B|Hopelessly Devoted To You|Olivia Newton-John|||||C
-팝송|감성 팝|Guilty|Barbra Streisand & Barry Gibb|||||C
-팝송|신나는 팝|Heat Of The Moment|Asia|||||U
-R&B|해외 R&B|Heartbreaker|Dionne Warwick|||||C
-팝송|신나는 팝|I Want A New Drug|Huey Lewis & The News|||||U
-팝송|감성 팝|Never Surrender|Corey Hart|||||C
 팝송|신나는 팝|Girls, Girls, Girls|Motley Crue|||||U
-R&B|해외 R&B|Forever Your Girl|Paula Abdul|||||U
 팝송|감성 팝|I'll Be Loving You (Forever)|New Kids On The Block|||||C
-팝송|신나는 팝|How Can We Be Lovers|Michael Bolton|||||U
-R&B|해외 R&B|Feels Good|Tony Toni Tone|||||U
 팝송|감성 팝|I'd Do Anything For Love (But I Won't Do That)|Meat Loaf|||||C
-R&B|해외 R&B|Getto Jam|Domino|||||C
-힙합|해외 힙합|Flava In Ya Ear|Craig Mack|||||U
-힙합|해외 힙합|I'll Be There For You/You're All I Need To Get By|Method Man & Mary J. Blige|||||U
-R&B|해외 R&B|I Try|Macy Gray|||||U
 팝송|신나는 팝|I'm A Slave 4 U|Britney Spears|||||U
 힙합|해외 힙합|Full Moon|Brandy|||||U
 힙합|해외 힙합|Fallen|Mya|||||U
 R&B|해외 R&B|Naughty Girl|Beyonce|||||C
 R&B|해외 R&B|Don't You Worry Child|Swedish House Mafia & John Martin|||||U
-팝송|신나는 팝|Lonely Night (angel Face)|Captain & Tennille|||||U
-R&B|해외 R&B|Misty Blue|Dorothy Moore|||||C
-R&B|해외 R&B|Grease|Frankie Valli|||||C
 팝송|신나는 팝|My Life|Billy Joel|||||U
-R&B|해외 R&B|He's The Greatest Dancer|Sister Sledge|||||U
-팝송|감성 팝|Mama Can't Buy You Love|Elton John|||||C
-팝송|신나는 팝|Let My Love Open The Door|Pete Townshend|||||U
 팝송|신나는 팝|Kiss On My List|Daryl Hall John Oates|||||U
-R&B|해외 R&B|Make A Move On Me|Olivia Newton-John|||||C
-팝송|감성 팝|Jack & Diane|John Cougar|||||C
-R&B|해외 R&B|I Keep Forgettin' (Every Time You're Near)|Michael McDonald|||||C
-팝송|감성 팝|Heartlight|Neil Diamond|||||C
-팝송|감성 팝|Far From Over|Frank Stallone|||||C
-팝송|감성 팝|Mandolin Rain|Bruce Hornsby & The Range|||||C
-팝송|감성 팝|Hold On To The Nights|Richard Marx|||||C
-팝송|감성 팝|Good Thing|Fine Young Cannibals|||||C
-R&B|해외 R&B|Everything About You|Ugly Kid Joe|||||U
-R&B|해외 R&B|My Love Is The Shhh!|Somethin' For The People & Trina & Tamara|||||U
 R&B|해외 R&B|I Still Believe|Mariah Carey|||||C
 팝송|감성 팝|I Wanna Love You Forever|Jessica Simpson|||||C
 팝송|신나는 팝|I Wanna Be With You|Mandy Moore|||||U
-팝송|신나는 팝|Get The Party Started|P!nk|||||U
-R&B|해외 R&B|I'm Gonna Be Alright|Jennifer Lopez & Nas|||||C
 팝송|감성 팝|Hero|Chad Kroeger & Josey Scott|||||C
 팝송|감성 팝|Goodbye To You|Michelle Branch|||||C
 팝송|신나는 팝|I'd Do Anything|Simple Plan|||||U
@@ -7696,120 +6679,68 @@ R&B|해외 R&B|I'm Gonna Be Alright|Jennifer Lopez & Nas|||||C
 팝송|신나는 팝|Good Life|OneRepublic|||||U
 힙합|해외 힙합|How To Love|Lil Wayne|||||U
 팝송|신나는 팝|I Love It|Icona Pop & Charli XCX|||||U
-R&B|해외 R&B|I Love Music (Part 1)|The O'Jays|||||C
-R&B|해외 R&B|Love So Right|Bee Gees|||||C
 팝송|감성 팝|I Was Only Joking|Rod Stewart|||||C
 팝송|신나는 팝|I Was Made For Lovin' You|KISS|||||U
-팝송|신나는 팝|Love's Been A Little Bit Hard On Me|Juice Newton|||||U
 R&B|해외 R&B|Everytime You Go Away|Paul Young|||||U
-팝송|감성 팝|It's A Sin|Pet Shop Boys|||||C
-팝송|신나는 팝|Everything You Want|Vertical Horizon|||||U
 팝송|감성 팝|My Immortal|Evanescence|||||C
 팝송|감성 팝|Look What You've Done|Jet|||||C
 팝송|신나는 팝|Give Your Heart A Break|Demi Lovato|||||U
 팝송|신나는 팝|Hey Mama|David Guetta & Nicki Minaj, Bebe Rexha & Afrojack|||||U
-팝송|신나는 팝|Go Your Own Way|Fleetwood Mac|||||U
 팝송|감성 팝|Honesty|Billy Joel|||||C
-R&B|해외 R&B|Nightshift|Commodores|||||C
 팝송|신나는 팝|Nikita|Elton John|||||U
-팝송|감성 팝|Human|The Human League|||||C
-팝송|감성 팝|I Don't Wanna Live Without Your Love|Chicago|||||C
 팝송|감성 팝|Hangin' Tough|New Kids On The Block|||||C
-힙합|해외 힙합|Just A Friend|Biz Markie|||||U
-팝송|감성 팝|I Wish It Would Rain Down|Phil Collins|||||C
-R&B|해외 R&B|Epic|Faith No More|||||C
 힙합|해외 힙합|Girl Talk|TLC|||||U
 팝송|신나는 팝|Headstrong|Trapt|||||U
 힙합|해외 힙합|Kiss Me Thru The Phone|Soulja Boy Tell 'em & Sammie|||||U
-팝송|감성 팝|Feel Like Makin' Love|Bad Company|||||C
 팝송|감성 팝|Evergreen (Love Theme From "A Star Is Born")|Barbra Streisand|||||C
 팝송|신나는 팝|Don't Stop|Fleetwood Mac|||||U
-R&B|해외 R&B|Good Times|Chic|||||C
-팝송|감성 팝|Him|Rupert Holmes|||||C
-팝송|감성 팝|Hard To Say|Dan Fogelberg|||||C
-팝송|감성 팝|No One Is To Blame|Howard Jones|||||C
 팝송|신나는 팝|Mony Mony|Billy Idol|||||U
 팝송|신나는 팝|Heaven Is A Place On Earth|Belinda Carlisle|||||U
-팝송|신나는 팝|Don't Shed A Tear|Paul Carrack|||||U
-팝송|신나는 팝|Living In Sin|Bon Jovi|||||U
-팝송|감성 팝|Free Fallin'|Tom Petty|||||C
-팝송|신나는 팝|Forever|KISS|||||U
 팝송|신나는 팝|In These Arms|Bon Jovi|||||U
 R&B|해외 R&B|I Swear|All-4-One|||||C
 팝송|신나는 팝|Don't Say You Love Me|M2M|||||U
-팝송|감성 팝|Follow Me|Uncle Kracker|||||C
 R&B|해외 R&B|Here To Stay|Korn|||||C
 팝송|감성 팝|Like A Stone|Audioslave|||||C
-힙합|해외 힙합|In Those Jeans|Ginuwine|||||C
 R&B|해외 R&B|I Don't Wanna Know|Mario Winans & Enya & P. Diddy|||||C
 힙합|해외 힙합|My Band|D12|||||U
-힙합|해외 힙합|Let's Go|Trick Daddy & Lil Jon & Twista|||||U
 팝송|감성 팝|Far Away|Nickelback|||||C
 R&B|해외 R&B|Down|Jay Sean & Lil Wayne|||||U
 팝송|신나는 팝|Love You Like A Love Song|Selena Gomez & The Scene|||||U
 R&B|해외 R&B|Marry Me|Jason Derulo|||||C
 팝송|신나는 팝|Friends|Marshmello & Anne-Marie|||||U
-팝송|신나는 팝|Fly Like An Eagle|Steve Miller|||||U
 팝송|신나는 팝|Life In The Fast Lane|Eagles|||||U
-팝송|신나는 팝|Jack And Jill|Raydio|||||U
-팝송|감성 팝|Hit Me With Your Best Shot|Pat Benatar|||||C
-팝송|감성 팝|Hold Me Now|Thompson Twins|||||C
 R&B|해외 R&B|I Feel For You|Chaka Khan|||||U
-R&B|해외 R&B|Neutron Dance|The Pointer Sisters|||||U
-R&B|해외 R&B|Fresh|Kool & The Gang|||||C
-팝송|신나는 팝|Hazy Shade Of Winter|The Bangles|||||U
-팝송|감성 팝|In Your Room|The Bangles|||||C
 R&B|해외 R&B|Love Takes Time|Mariah Carey|||||C
 팝송|신나는 팝|Losing My Religion|R.E.M.|||||U
-힙합|해외 힙합|How You Gonna Act Like That|Tyrese|||||C
 팝송|신나는 팝|Intuition|Jewel|||||U
 팝송|신나는 팝|Faint|Linkin Park|||||U
-힙합|해외 힙합|Holidae In|Chingy & Ludacris & Snoop Dogg|||||U
 팝송|감성 팝|Fallen|Sarah McLachlan|||||C
-R&B|해외 R&B|Move Ya Body|Nina Sky & Jabba|||||U
 팝송|신나는 팝|I Don't Want To Be|Gavin DeGraw|||||U
 팝송|감성 팝|I Wanna Go|Britney Spears|||||C
-힙합|해외 힙합|F**kin Problems|A$AP Rocky & Drake, 2 Chainz & Kendrick Lamar|||||U
 팝송|신나는 팝|Kings & Queens|Ava Max|||||U
 팝송|신나는 팝|Hard Luck Woman|KISS|||||U
 R&B|해외 R&B|Magic|Olivia Newton-John|||||C
 팝송|감성 팝|Morning Train (Nine To Five)|Sheena Easton|||||C
 R&B|해외 R&B|Nasty|Janet Jackson|||||U
-팝송|신나는 팝|Is This Love|Survivor|||||U
-팝송|신나는 팝|Let's Go!|Wang Chung|||||U
-R&B|해외 R&B|I Heard A Rumour (From "Disorderlies")|Bananarama|||||C
-R&B|해외 R&B|Girlfriend|Pebbles|||||U
 팝송|신나는 팝|Hold On|Wilson Phillips|||||U
-R&B|해외 R&B|Make It Happen|Mariah Carey|||||C
-R&B|해외 R&B|Jumpin', Jumpin'|Destiny's Child|||||U
 R&B|해외 R&B|Love Of My Life|Brian McKnight|||||C
 팝송|신나는 팝|I Drove All Night|Celine Dion|||||U
 팝송|신나는 팝|Hit That|The Offspring|||||U
 힙합|해외 힙합|Feel Good Inc|Gorillaz|||||U
-힙합|해외 힙합|Let It Go|Keyshia Cole & Missy Elliott & Lil Kim|||||U
 팝송|감성 팝|Midnight City|M83.|||||C
 팝송|신나는 팝|Everybody Talks|Neon Trees|||||U
 팝송|감성 팝|For The First Time In Forever|Kristen Bell & Idina Menzel|||||C
 힙합|해외 힙합|I Don't Like It, I Love It|Flo Rida & Robin Thicke & Verdine White|||||U
 팝송|감성 팝|My Sweet Lady|John Denver|||||C
 팝송|감성 팝|Lay Down Sally|Eric Clapton|||||C
-R&B|해외 R&B|Every 1's A Winner|Hot Chocolate|||||C
-팝송|감성 팝|More Love|Kim Carnes|||||C
-R&B|해외 R&B|Let's Wait Awhile|Janet Jackson|||||C
-팝송|감성 팝|I've Been In Love Before|Cutting Crew|||||C
-R&B|해외 R&B|Miss You Like Crazy|Natalie Cole|||||C
-팝송|신나는 팝|Don't Wanna Fall In Love|Jane Child|||||U
 팝송|감성 팝|From A Distance|Bette Midler|||||C
-R&B|해외 R&B|Hole Hearted|Extreme|||||U
 팝송|신나는 팝|Loser|Beck|||||U
-힙합|해외 힙합|Fantastic Voyage|Coolio|||||U
 R&B|해외 R&B|Every Morning|Sugar Ray|||||U
 팝송|신나는 팝|Last Resort|Papa Roach|||||U
 R&B|해외 R&B|Drive|Incubus|||||U
 팝송|신나는 팝|Fat Lip|Sum 41|||||U
 팝송|감성 팝|No Letting Go|Wayne Wonder|||||C
 팝송|신나는 팝|Drift Away|Uncle Kracker & Dobie Gray|||||U
-힙합|해외 힙합|Magic Stick|Lil' Kim & 50 Cent|||||C
 R&B|해외 R&B|Megalomaniac|Incubus|||||C
 팝송|신나는 팝|Meant To Live|Switchfoot|||||U
 R&B|해외 R&B|I Like That|Houston & Chingy, Nate Dogg & I-20|||||C
@@ -7821,79 +6752,33 @@ R&B|해외 R&B|I Like That|Houston & Chingy, Nate Dogg & I-20|||||C
 힙합|해외 힙합|Falling|Trevor Daniel|||||C
 R&B|해외 R&B|Night Fever|Bee Gees|||||U
 R&B|해외 R&B|Even Now|Barry Manilow|||||C
-팝송|신나는 팝|Miss You|The Rolling Stones|||||U
-R&B|해외 R&B|Medley|Stars On 45|||||U
-R&B|해외 R&B|Love You Down|Ready For The World|||||C
 R&B|해외 R&B|Lost In Emotion|Lisa Lisa And Cult Jam|||||U
-R&B|해외 R&B|Giving You The Benefit|Pebbles|||||U
 팝송|신나는 팝|Keep The Faith|Bon Jovi|||||U
-힙합|해외 힙합|Gangsta Lean|DRS|||||C
 팝송|감성 팝|I Live My Life For You|Firehouse|||||C
-팝송|감성 팝|I Don't Ever Want To See You Again|Uncle Sam|||||C
 팝송|신나는 팝|From The Bottom Of My Broken Heart|Britney Spears|||||U
-R&B|해외 R&B|No More|Ruff Endz|||||U
 팝송|신나는 팝|Hanging By A Moment|Lifehouse|||||U
 R&B|해외 R&B|Don't Wanna Try|Frankie J|||||C
 팝송|신나는 팝|Harder To Breathe|Maroon 5|||||U
 팝송|신나는 팝|Good Girls Go Bad|Cobra Starship & Leighton Meester|||||U
 힙합|해외 힙합|More|Usher|||||U
 팝송|감성 팝|Dreams|Fleetwood Mac|||||C
-팝송|신나는 팝|Hey Deanie|Shaun Cassidy|||||U
 R&B|해외 R&B|Fantasy|Earth, Wind & Fire|||||U
 팝송|감성 팝|Josie|Steely Dan|||||C
-R&B|해외 R&B|Give Me The Night|George Benson|||||C
-팝송|감성 팝|Dreaming|Cliff Richard|||||C
-팝송|감성 팝|Living Inside Myself|Gino Vannelli|||||C
 팝송|신나는 팝|Hungry Like The Wolf|Duran Duran|||||U
 팝송|신나는 팝|Jeopardy|Greg Kihn Band|||||U
-팝송|신나는 팝|Higher Love|Steve Winwood|||||U
-팝송|신나는 팝|Let Me Be The One|Expose|||||U
-R&B|해외 R&B|I Want Her|Keith Sweat|||||C
-R&B|해외 R&B|Mercedes Boy|Pebbles|||||C
-팝송|감성 팝|Look Away|Chicago|||||C
-팝송|신나는 팝|Everybody Everybody|Black Box|||||U
 팝송|신나는 팝|I'll Never Let You Go|Steelheart|||||U
-R&B|해외 R&B|I Can't Wait Another Minute|Hi-Five|||||U
-팝송|감성 팝|Love. . .Thy Will Be Done|Martika|||||C
 R&B|해외 R&B|It's So Hard To Say Goodbye To Yesterday|Boyz II Men|||||C
-팝송|신나는 팝|Mysterious Ways|U2|||||U
-R&B|해외 R&B|My Lovin' (You're Never Gonna Get It)|En Vogue|||||U
-R&B|해외 R&B|If I Had No Loot|Tony Toni Tone|||||U
-힙합|해외 힙합|Gin And Juice|Snoop Doggy Dogg|||||U
 팝송|신나는 팝|I Need You|LeAnn Rimes|||||U
 R&B|해외 R&B|Incomplete|Sisqo|||||C
-팝송|감성 팝|Drops Of Jupiter (Tell Me)|Train|||||C
 힙합|해외 힙합|I Love You|Faith Evans|||||U
 힙합|해외 힙합|Happy|Ashanti|||||C
-팝송|신나는 팝|Gotta Get Thru This|Daniel Bedingfield|||||U
 힙합|해외 힙합|No Type|Rae Sremmurd|||||C
 팝송|감성 팝|Irresistible|Fall Out Boy|||||C
 팝송|감성 팝|Hands To Myself|Selena Gomez|||||C
-팝송|감성 팝|No No Song/snookeroo|Ringo Starr|||||C
-팝송|신나는 팝|Low Rider|War|||||U
-R&B|해외 R&B|Love Hangover|Diana Ross|||||U
 R&B|해외 R&B|Easy|Commodores|||||C
 팝송|감성 팝|It's A Heartache|Bonnie Tyler|||||C
-팝송|신나는 팝|Love Is In The Air|John Paul Young|||||U
-팝송|감성 팝|I Want You To Want Me|Cheap Trick|||||C
-R&B|해외 R&B|Master Blaster (Jammin')|Stevie Wonder|||||C
-팝송|감성 팝|Don't Stand So Close To Me|The Police|||||C
-팝송|감성 팝|Elvira|The Oak Ridge Boys|||||C
-팝송|신나는 팝|Love Is A Battlefield|Pat Benatar|||||U
-R&B|해외 R&B|Make Me Lose Control|Eric Carmen|||||C
-팝송|감성 팝|It Would Take A Strong Strong Man|Rick Astley|||||C
-힙합|해외 힙합|My Prerogative|Bobby Brown|||||U
 팝송|감성 팝|Heaven|Warrant|||||C
-R&B|해외 R&B|Here And Now|Luther Vandross|||||C
-R&B|해외 R&B|Iesha|Another Bad Creation|||||U
-팝송|신나는 팝|I Touch Myself|Divinyls|||||U
-팝송|감성 팝|I Can't Dance|Genesis|||||C
 팝송|감성 팝|Hazard|Richard Marx|||||C
-힙합|해외 힙합|I'll Be|Foxy Brown & Jay-Z|||||U
-R&B|해외 R&B|Fortunate|Maxwell|||||C
-R&B|해외 R&B|Independent Women Part I|Destiny's Child|||||C
-팝송|감성 팝|Don't Tell Me|Madonna|||||C
-힙합|해외 힙합|Livin' It Up|Ja Rule & Case|||||U
 힙합|해외 힙합|Foolish|Ashanti|||||U
 R&B|해외 R&B|Me, Myself And I|Beyonce|||||C
 팝송|신나는 팝|Lying From You|Linkin Park|||||U
@@ -7901,58 +6786,34 @@ R&B|해외 R&B|Me, Myself And I|Beyonce|||||C
 팝송|신나는 팝|L.O.V.E.|Ashlee Simpson|||||U
 힙합|해외 힙합|I'm On One|DJ Khaled & Drake, Rick Ross & Lil Wayne|||||U
 팝송|신나는 팝|Jealous|Nick Jonas|||||U
-R&B|해외 R&B|Fight The Power Part 1|The Isley Brothers|||||U
 팝송|신나는 팝|Lyin' Eyes|Eagles|||||U
 팝송|감성 팝|Mr. Blue Sky|Electric Light Orchestra|||||C
 R&B|해외 R&B|Hot Stuff|Donna Summer|||||U
-팝송|신나는 팝|I've Done Everything For You|Rick Springfield|||||U
-R&B|해외 R&B|Love Is In Control (Finger On The Trigger)|Donna Summer|||||U
 R&B|해외 R&B|I'm So Excited|The Pointer Sisters|||||U
 팝송|신나는 팝|Down Under|Men At Work|||||U
 R&B|해외 R&B|Memory|Barry Manilow|||||C
-R&B|해외 R&B|Lover Girl|Teena Marie|||||C
-R&B|해외 R&B|I Didn't Mean To Turn You On|Robert Palmer|||||C
-팝송|감성 팝|I Found Someone|Cher|||||C
 R&B|해외 R&B|Make It Real|The Jets|||||C
-팝송|감성 팝|How Can I Fall?|Breathe|||||C
-R&B|해외 R&B|Kisses On The Wind|Neneh Cherry|||||U
 팝송|감성 팝|Missing You Now|Michael Bolton|||||C
 팝송|감성 팝|Layla|Eric Clapton|||||C
-R&B|해외 R&B|Hey Mr. D.J.|Zhane|||||C
-R&B|해외 R&B|If You Love Me|Brownstone|||||C
-팝송|감성 팝|I Belong To You (Every Time I See Your Face)|Rome|||||C
 힙합|해외 힙합|My Name Is|Eminem|||||U
-힙합|해외 힙합|Jamboree|Naughty By Nature & Zhane|||||U
-팝송|감성 팝|It's Been Awhile|Staind|||||C
 R&B|해외 R&B|Loverboy|Mariah Carey & Cameo|||||C
-팝송|감성 팝|Fergalicious|Fergie|||||C
 R&B|해외 R&B|I Hate This Part|The Pussycat Dolls|||||C
 팝송|신나는 팝|Marry The Night|Lady Gaga|||||U
 팝송|감성 팝|Love Me Harder|Ariana Grande & The Weeknd|||||C
 R&B|해외 R&B|Lovin' You|Minnie Riperton|||||C
 팝송|감성 팝|Handy Man|James Taylor|||||C
-R&B|해외 R&B|Got To Get You Into My Life|Earth, Wind & Fire|||||U
-팝송|감성 팝|Harden My Heart|Quarterflash|||||C
-R&B|해외 R&B|Mirror, Mirror|Diana Ross|||||U
 R&B|해외 R&B|Making Love|Roberta Flack|||||C
 팝송|감성 팝|Here I Go Again|Whitesnake|||||C
-R&B|해외 R&B|Don't You Want Me|Jody Watley|||||C
-힙합|해외 힙합|Ain't 2 Proud 2 Beg|TLC|||||U
-R&B|해외 R&B|7|Prince And The New Power Generation|||||U
 팝송|감성 팝|Counting Blue Cars|Dishwalla|||||C
 팝송|신나는 팝|Pon De River, Pon De Bank|Elephant Man|||||U
-힙합|해외 힙합|Snap Yo Fingers|Lil Jon & E-40 & Sean Paul Of The YoungBloodZ|||||U
 팝송|캐롤|Snow ((Hey Oh))|Red Hot Chili Peppers|||||U
 R&B|해외 R&B|And I Am Telling You I'm Not Going|Jennifer Hudson|||||C
 R&B|해외 R&B|American Boy|Estelle & Kanye West|||||U
-팝송|감성 팝|Second Chance|Shinedown|||||C
-힙합|해외 힙합|Blame It|Jamie Foxx & T-Pain|||||U
 팝송|신나는 팝|Shots|LMFAO & Lil Jon|||||U
 팝송|신나는 팝|Somebody To Love|Justin Bieber & Usher|||||U
 팝송|신나는 팝|Ready Or Not|Bridgit Mendler|||||U
 팝송|신나는 팝|Really Don't Care|Demi Lovato & Cher Lloyd|||||U
 힙합|해외 힙합|Post To Be|Omarion & Chris Brown & Jhene Aiko|||||U
-팝송|감성 팝|(Hey Won't You Play) Another Somebody Done Somebody Wrong Song|B.J. Thomas|||||C
 팝송|신나는 팝|Believe|Cher|||||U
 팝송|감성 팝|Same Love|Macklemore & Ryan Lewis & Mary Lambert|||||C
 팝송|신나는 팝|Safe And Sound|Capital Cities|||||U
@@ -7965,136 +6826,70 @@ R&B|해외 R&B|American Boy|Estelle & Kanye West|||||U
 R&B|해외 R&B|Russian Roulette|Rihanna|||||C
 팝송|신나는 팝|Ass Back Home|Gym Class Heroes & Neon Hitch|||||U
 팝송|감성 팝|Breaking Free|Zac Efron, Andrew Seeley & Vanessa Anne Hudgens|||||C
-힙합|해외 힙합|Tha Crossroads|Bone Thugs-N-Harmony|||||C
 R&B|해외 R&B|Thank God I Found You|Mariah Carey & Joe & 98 Degrees|||||C
 팝송|감성 팝|Thank God I'm A Country Boy|John Denver|||||C
 팝송|감성 팝|Thank U|Alanis Morissette|||||C
 팝송|감성 팝|Thank You|Dido|||||C
-팝송|신나는 팝|That Don't Impress Me Much|Shania Twain|||||U
-R&B|해외 R&B|That Girl|Stevie Wonder|||||C
-팝송|신나는 팝|That's All|Genesis|||||U
-팝송|신나는 팝|That's Rock 'N' Roll|Shaun Cassidy|||||U
 R&B|해외 R&B|That's The Way (I Like It)|KC And The Sunshine Band|||||U
 R&B|해외 R&B|That's What Friends Are For|Dionne & Friends|||||C
-팝송|감성 팝|The 1|Taylor Swift|||||C
 팝송|신나는 팝|The Animal Song|Savage Garden|||||U
-힙합|해외 힙합|The Arms Of The One Who Loves You|Xscape|||||C
-팝송|신나는 팝|The Heart Of Rock & Roll|Huey Lewis & The News|||||U
 팝송|신나는 팝|The Heart Wants What It Wants|Selena Gomez|||||U
 팝송|신나는 팝|The Heat Is On|Glenn Frey|||||U
 팝송|감성 팝|The Lady In Red|Chris de Burgh|||||C
-팝송|감성 팝|The Living Years|Mike + The Mechanics|||||C
-팝송|신나는 팝|The Loco-Motion|Kylie Minogue|||||U
 팝송|신나는 팝|The Logical Song|Supertramp|||||U
 힙합|해외 힙합|The London|Young Thug, J. Cole & Travis Scott|||||U
-팝송|감성 팝|The Long Run|Eagles|||||C
 팝송|감성 팝|The Longest Time|Billy Joel|||||C
 팝송|신나는 팝|The Look|Roxette|||||U
-팝송|신나는 팝|The Lover In Me|Sheena Easton|||||U
-팝송|감성 팝|The Main Event/Fight|Barbra Streisand|||||C
-R&B|해외 R&B|The Man|Aloe Blacc|||||U
 팝송|신나는 팝|The Memory Remains|Metallica|||||U
 팝송|신나는 팝|The Middle|Jimmy Eat World|||||U
-팝송|신나는 팝|The Motown Song|Rod Stewart|||||U
 힙합|해외 힙합|The Motto|Drake & Lil Wayne|||||C
 힙합|해외 힙합|Power Trip|J. Cole & Miguel|||||U
 팝송|신나는 팝|Picture To Burn|Taylor Swift|||||U
-팝송|감성 팝|Sara Smile|Daryl Hall John Oates|||||C
 팝송|감성 팝|1, 2, 3, 4|Plain White T's|||||C
 R&B|해외 R&B|Dance With Me|Debelah Morgan|||||U
 팝송|신나는 팝|Ride|twenty one pilots|||||U
-팝송|신나는 팝|As I Lay Me Down|Sophie B. Hawkins|||||U
-힙합|해외 힙합|C'mon N' Ride It (The Train)|Quad City DJ's|||||U
 팝송|감성 팝|Spin|Lifehouse|||||C
 R&B|해외 R&B|One Of Those Days|Whitney Houston|||||U
 R&B|해외 R&B|Countdown|Beyonce|||||U
-힙합|해외 힙합|Play|David Banner|||||U
-힙합|해외 힙합|Shoulder Lean|Young Dro & T.I.|||||C
-힙합|해외 힙합|Show Me What You Got|JAY-Z|||||U
-팝송|감성 팝|18 And Life|Skid Row|||||C
 힙합|해외 힙합|Crazy|Gnarls Barkley|||||U
 팝송|감성 팝|Clumsy|Fergie|||||C
 힙합|해외 힙합|Birthday Sex|Jeremih|||||C
 R&B|해외 R&B|Cheers (Drink To That)|Rihanna|||||U
 팝송|신나는 팝|Birthday|Katy Perry|||||U
-팝송|신나는 팝|Am I Wrong|Nico & Vinz|||||U
 팝송|신나는 팝|Cum On Feel The Noize|Quiet Riot|||||U
-힙합|해외 힙합|Damn!|YoungBloodZ & Lil Jon|||||U
-팝송|신나는 팝|Cherry Pie|Warrant|||||U
 팝송|감성 팝|Black Velvet|Alannah Myles|||||C
-팝송|신나는 팝|Replay|Iyaz|||||U
-팝송|신나는 팝|Pump Up The Jam|Technotronic & Felly|||||U
-팝송|신나는 팝|Southern Nights|Glen Campbell|||||U
 팝송|신나는 팝|Pump It|The Black Eyed Peas|||||U
 팝송|신나는 팝|Not Over You|Gavin DeGraw|||||U
 힙합|해외 힙합|Panda|Desiigner|||||U
 팝송|신나는 팝|She Drives Me Crazy|Fine Young Cannibals|||||U
-힙합|해외 힙합|Right Thurr|Chingy|||||U
 R&B|해외 R&B|Pon de Replay|Rihanna|||||U
-팝송|신나는 팝|(When You Gonna) Give It Up To Me|Sean Paul & Keyshia Cole|||||U
 팝송|감성 팝|Paradise City|Guns N' Roses|||||C
-R&B|해외 R&B|On The Radio|Donna Summer|||||C
-팝송|감성 팝|Could've Been|Tiffany|||||C
-팝송|신나는 팝|Cry For Help|Rick Astley|||||U
 팝송|신나는 팝|Come Undone|Duran Duran|||||U
-힙합|해외 힙합|Baby-Baby-Baby|TLC|||||U
-힙합|해외 힙합|O.P.P.|Naughty By Nature|||||U
-팝송|신나는 팝|C'est La Vie|B*Witched|||||U
 R&B|해외 R&B|Stickwitu|The Pussycat Dolls|||||C
 팝송|신나는 팝|Cooler Than Me|Mike Posner|||||U
 힙합|해외 힙합|Strip|Chris Brown & Kevin K-MAC McCall|||||U
-팝송|감성 팝|Ain't No Way To Treat A Lady|Helen Reddy|||||C
 팝송|감성 팝|Do That To Me One More Time|Captain & Tennille|||||C
 팝송|감성 팝|The Best Of Times|Styx|||||C
-힙합|해외 힙합|The Bigger Picture|Lil Baby|||||U
 팝송|감성 팝|The Bones|Maren Morris|||||C
 팝송|신나는 팝|The Boys Are Back In Town|Thin Lizzy|||||U
-팝송|감성 팝|The Boys Of Summer|Don Henley|||||C
 팝송|감성 팝|The Catalyst|Linkin Park|||||C
 팝송|캐롤|The Christmas Song (Chestnuts Roasting On An Open Fire)|Christina Aguilera|||||U
 팝송|신나는 팝|The Day That Never Comes|Metallica|||||U
 팝송|감성 팝|The Edge Of Glory|Lady Gaga|||||C
-팝송|신나는 팝|The Edge Of Heaven|Wham!|||||U
-팝송|신나는 팝|The Tide Is High|Blondie|||||U
 팝송|신나는 팝|The Time (Dirty Bit)|The Black Eyed Peas|||||U
-팝송|감성 팝|The Time Of My Life|David Cook|||||C
 팝송|감성 팝|The Unforgiven|Metallica|||||C
-팝송|감성 팝|The Valley Road|Bruce Hornsby & The Range|||||C
 R&B|해외 R&B|The Voice Within|Christina Aguilera|||||C
-R&B|해외 R&B|The Wanderer|Donna Summer|||||U
-힙합|해외 힙합|The Way I Are|Timbaland & Keri Hilson|||||U
-팝송|감성 팝|The Way I Want To Touch You|Captain & Tennille|||||C
-팝송|신나는 팝|The Way It Is|Bruce Hornsby & The Range|||||U
-팝송|감성 팝|The Way You Do The Things You Do|UB40|||||C
-팝송|신나는 팝|The Way You Love Me|Faith Hill|||||U
-R&B|해외 R&B|The Way You Love Me|Karyn White|||||U
-힙합|해외 힙합|The Way You Move|OutKast & Sleepy Brown|||||U
 팝송|신나는 팝|The Way|Ariana Grande & Mac Miller|||||U
-팝송|신나는 팝|The Wild Boys|Duran Duran|||||U
 팝송|감성 팝|The World I Know|Collective Soul|||||C
 R&B|해외 R&B|The Zephyr Song|Red Hot Chili Peppers|||||U
-팝송|신나는 팝|Theme From "Greatest American Hero" (Believe It or Not)|Joey Scarbury|||||U
-R&B|해외 R&B|Theme From Mahogany (Do You Know Where You're Going To)|Diana Ross|||||C
-팝송|감성 팝|Theme From S.W.A.T.|Rhythm Heritage|||||C
 힙합|해외 힙합|There Goes My Baby|Usher|||||C
 팝송|감성 팝|If You Asked Me To|Celine Dion|||||C
 팝송|신나는 팝|Learn To Fly|Foo Fighters|||||U
-힙합|해외 힙합|Let Me Blow Ya Mind|Eve & Gwen Stefani|||||C
 R&B|해외 R&B|Goin' Crazy|Natalie|||||C
 힙합|해외 힙합|I Remember|Keyshia Cole|||||U
-R&B|해외 R&B|Hard|Rihanna & Jeezy|||||C
-힙합|해외 힙합|iSpy|KYLE & Lil Yachty|||||U
-R&B|해외 R&B|Love Won't Let Me Wait|Major Harris|||||C
-팝송|감성 팝|My Little Town|Simon & Garfunkel|||||C
-R&B|해외 R&B|Float On|The Floaters|||||U
 팝송|감성 팝|Dust In The Wind|Kansas|||||C
 팝송|감성 팝|Just When I Needed You Most|Randy Vanwarmer|||||C
-팝송|신나는 팝|Jessie's Girl|Rick Springfield|||||U
-팝송|감성 팝|Leader Of The Band|Dan Fogelberg|||||C
-R&B|해외 R&B|Misled|Kool & The Gang|||||U
 팝송|감성 팝|Forever|Kenny Loggins|||||C
-팝송|신나는 팝|If You Leave|Orchestral Manoeuvres In The Dark|||||U
-팝송|신나는 팝|Don't Rush Me|Taylor Dayne|||||U
 R&B|해외 R&B|If You Don't Know Me By Now|Simply Red|||||C
 팝송|감성 팝|Love Of A Lifetime|Firehouse|||||C
 팝송|신나는 팝|Mr. Vain|Culture Beat|||||U
@@ -8108,90 +6903,41 @@ R&B|해외 R&B|My Way|Limp Bizkit|||||U
 힙합|해외 힙합|Like A Boy|Ciara|||||U
 힙합|해외 힙합|I Cry|Flo Rida|||||U
 힙합|해외 힙합|Gucci Gang|Lil Pump|||||C
-R&B|해외 R&B|Long Tall Glasses (I Can Dance)|Leo Sayer|||||U
-R&B|해외 R&B|It Only Takes A Minute|Tavares|||||U
 R&B|해외 R&B|Nights On Broadway|Bee Gees|||||U
 팝송|신나는 팝|Golden Years|David Bowie|||||U
-팝송|감성 팝|Get Closer|Seals & Crofts (Featuring Carolyn Willis)|||||C
-팝송|신나는 팝|Lowdown|Boz Scaggs|||||U
-R&B|해외 R&B|Enjoy Yourself|The Jacksons|||||U
-R&B|해외 R&B|Keep It Comin' Love|KC And The Sunshine Band|||||U
-팝송|감성 팝|Here You Come Again|Dolly Parton|||||C
 R&B|해외 R&B|Le Freak|Chic|||||U
 R&B|해외 R&B|I'll Never Love This Way Again|Dionne Warwick|||||C
 R&B|해외 R&B|More Than I Can Say|Leo Sayer|||||C
 팝송|신나는 팝|In Your Letter|REO Speedwagon|||||U
 팝송|신나는 팝|Hurts So Good|John Cougar|||||U
-R&B|해외 R&B|Missing You|Diana Ross|||||C
-팝송|감성 팝|Everybody Have Fun Tonight|Wang Chung|||||C
-팝송|신나는 팝|Midnight Blue|Lou Gramm|||||U
-R&B|해외 R&B|Looking For A New Love|Jody Watley|||||C
 팝송|감성 팝|In My Dreams|REO Speedwagon|||||C
-팝송|감성 팝|I'll Always Love You|Taylor Dayne|||||C
 팝송|감성 팝|I'll Be There For You|Bon Jovi|||||C
-힙합|해외 힙합|Don't Take It Personal (Just One Of Dem Days)|Monica|||||C
-힙합|해외 힙합|It's All About Me|Mya & Sisqo|||||C
-힙합|해외 힙합|It's Over Now|112|||||U
 팝송|신나는 팝|Get Busy|Sean Paul|||||U
-팝송|신나는 팝|Hotel|Cassidy & R. Kelly|||||U
 힙합|해외 힙합|Love|Keyshia Cole|||||C
 힙합|해외 힙합|I Tried|Bone Thugs-N-Harmony & Akon|||||U
 힙합|해외 힙합|Moment 4 Life|Nicki Minaj & Drake|||||U
 힙합|해외 힙합|Good Feeling|Flo Rida|||||U
-힙합|해외 힙합|Loyal|Chris Brown & Lil Wayne & French Montana Or Too $hort Or Tyga|||||C
-힙합|해외 힙합|Mo Bamba|Sheck Wes|||||U
 팝송|감성 팝|My Oh My|Camila Cabello & DaBaby|||||C
 팝송|신나는 팝|I Only Want To Be With You|Bay City Rollers|||||U
-팝송|감성 팝|Lonely Boy|Andrew Gold|||||C
-팝송|감성 팝|Lucille|Kenny Rogers|||||C
-R&B|해외 R&B|Let's Get Serious|Jermaine Jackson|||||U
-R&B|해외 R&B|He's So Shy|The Pointer Sisters|||||U
-R&B|해외 R&B|Never Knew Love Like This Before|Stephanie Mills|||||C
 R&B|해외 R&B|Just The Two Of Us|Grover Washington, Jr. (With Bill Withers)|||||C
 팝송|감성 팝|For Your Eyes Only|Sheena Easton|||||C
-팝송|신나는 팝|Mickey|Toni Basil|||||U
-팝송|신나는 팝|Heart And Soul|Huey Lewis & The News|||||U
-R&B|해외 R&B|Head To Toe|Lisa Lisa And Cult Jam|||||U
-팝송|감성 팝|Funkytown|Pseudo Echo|||||C
-팝송|감성 팝|Don't Worry, Be Happy (From "Cocktail")|Bobby McFerrin|||||C
-R&B|해외 R&B|Girl You Know It's True|Milli Vanilli|||||U
-팝송|신나는 팝|Just Between You And Me|Lou Gramm|||||U
-팝송|신나는 팝|Life Is A Highway|Tom Cochrane|||||U
-R&B|해외 R&B|I Don't Wanna Fight (From "What's Love Got To Do With It")|Tina Turner|||||C
 R&B|해외 R&B|Hit 'Em Up Style (Oops!)|Blu Cantrell|||||U
 팝송|감성 팝|Home|Daughtry|||||C
 힙합|해외 힙합|Love In This Club|Usher & Young Jeezy|||||U
 힙합|해외 힙합|Magic|B.o.B & Rivers Cuomo|||||U
 R&B|해외 R&B|Give It 2 U|Robin Thicke & Kendrick Lamar|||||U
-팝송|감성 팝|Magic|Pilot|||||C
 팝송|감성 팝|I'm Not In Love|10cc|||||C
-R&B|해외 R&B|Get Up And Boogie (That's Right)|Silver Convention|||||C
-R&B|해외 R&B|I've Got Love On My Mind|Natalie Cole|||||C
-R&B|해외 R&B|I'm Your Boogie Man|KC And The Sunshine Band|||||U
-팝송|감성 팝|Margaritaville|Jimmy Buffett|||||C
-팝송|신나는 팝|Gonna Fly Now|Bill Conti|||||U
 팝송|신나는 팝|Hold The Line|Toto|||||U
 팝송|감성 팝|Heart Of Glass|Blondie|||||C
 팝송|신나는 팝|Fool For Your Loving|Whitesnake|||||U
-팝송|감성 팝|Every Woman In The World|Air Supply|||||C
-R&B|해외 R&B|Lady (You Bring Me Up)|Commodores|||||C
 R&B|해외 R&B|Just Once|Quincy Jones & James Ingram|||||C
 팝송|신나는 팝|Gloria|Laura Branigan|||||U
 팝송|신나는 팝|Everybody Wants You|Billy Squier|||||U
 팝송|신나는 팝|Holding Out For A Hero|Bonnie Tyler|||||U
-R&B|해외 R&B|I Can Dream About You|Dan Hartman|||||C
 팝송|신나는 팝|La Bamba|Los Lobos|||||U
 팝송|신나는 팝|I Think We're Alone Now|Tiffany|||||U
 팝송|신나는 팝|Dude (Looks Like A Lady)|Aerosmith|||||U
-힙합|해외 힙합|Every Little Step|Bobby Brown|||||U
-R&B|해외 R&B|It's No Crime|Babyface|||||U
-팝송|신나는 팝|Love Shack|The B-52s|||||U
-힙합|해외 힙합|Hip Hop Hooray|Naughty By Nature|||||U
 팝송|신나는 팝|Just A Girl|No Doubt|||||U
-힙합|해외 힙합|Let's Ride|Montell Jordan & Master P & Silkk The Shocker|||||C
-R&B|해외 R&B|Heartbreak Hotel|Whitney Houston & Faith Evans & Kelly Price|||||C
-팝송|신나는 팝|Last Kiss|Pearl Jam|||||U
-힙합|해외 힙합|Grillz|Nelly & Paul Wall, Ali & Gipp|||||C
 팝송|신나는 팝|London Bridge|Fergie|||||U
 팝송|신나는 팝|Makes Me Wonder|Maroon 5|||||U
 R&B|해외 R&B|Feedback|Janet|||||U
@@ -8199,60 +6945,27 @@ R&B|해외 R&B|Feedback|Janet|||||U
 팝송|감성 팝|Madness|Muse|||||C
 힙합|해외 힙합|G.D.F.R.|Flo Rida & Sage The Gemini & Lookas|||||U
 팝송|감성 팝|Lalala|Y2K & bbno$|||||C
-R&B|해외 R&B|Express|B.T. Express|||||U
-R&B|해외 R&B|Just To Be Close To You|Commodores|||||C
-팝송|신나는 팝|Night Moves|Bob Seger|||||U
-R&B|해외 R&B|Last Dance|Donna Summer|||||C
-R&B|해외 R&B|MacArthur Park|Donna Summer|||||U
-팝송|감성 팝|I Was Made For Dancin'|Leif Garrett|||||C
-R&B|해외 R&B|Knock On Wood|Amii Stewart|||||U
-팝송|감성 팝|Escape (The Pina Colada Song)|Rupert Holmes|||||C
 팝송|감성 팝|Eye In The Sky|The Alan Parsons Project|||||C
-R&B|해외 R&B|Giving You The Best That I Got|Anita Baker|||||C
-팝송|신나는 팝|Janie's Got A Gun|Aerosmith|||||U
 팝송|신나는 팝|I Saw Red|Warrant|||||U
 팝송|감성 팝|Fields Of Gold|Sting|||||C
-팝송|감성 팝|I Believe|Blessid Union Of Souls|||||C
-팝송|신나는 팝|Most Girls|P!nk|||||U
 팝송|신나는 팝|Gotta Tell You|Samantha Mumba|||||U
-힙합|해외 힙합|Hate It Or Love It|The Game & 50 Cent|||||U
 팝송|신나는 팝|My Humps|The Black Eyed Peas|||||U
 팝송|신나는 팝|Let It Rock|Kevin Rudolf & Lil Wayne|||||U
 팝송|감성 팝|Need You Now|Lady Antebellum|||||C
 팝송|신나는 팝|Glad You Came|The Wanted|||||U
 팝송|신나는 팝|Locked Away|R. City & Adam Levine|||||U
-힙합|해외 힙합|No Limit|G-Eazy & A$AP Rocky & Cardi B|||||U
-팝송|감성 팝|How Sweet It Is (To Be Loved By You)|James Taylor|||||C
 R&B|해외 R&B|Inseparable|Natalie Cole|||||C
 팝송|신나는 팝|I Do, I Do, I Do, I Do, I Do|ABBA|||||U
 팝송|감성 팝|I Never Cry|Alice Cooper|||||C
 팝송|감성 팝|More Than A Feeling|Boston|||||C
-R&B|해외 R&B|Hot Line|The Sylvers|||||U
-팝송|감성 팝|Just A Song Before I Go|Crosby, Stills & Nash|||||C
-R&B|해외 R&B|I Feel Love|Donna Summer|||||U
-R&B|해외 R&B|It's Ecstasy When You Lay Down Next To Me|Barry White|||||C
-R&B|해외 R&B|I Love The Nightlife (Disco 'round)|Alicia Bridges|||||U
-힙합|해외 힙합|Get Off|Foxy|||||C
 R&B|해외 R&B|I'm Every Woman|Chaka Khan|||||U
-R&B|해외 R&B|Fire|The Pointer Sisters|||||C
 팝송|신나는 팝|My Sharona|The Knack|||||U
-R&B|해외 R&B|It's My Turn|Diana Ross|||||C
 팝송|감성 팝|Hearts|Marty Balin|||||C
-팝송|감성 팝|Key Largo|Bertie Higgins|||||C
 팝송|신나는 팝|Don't You Want Me|The Human League|||||U
-팝송|신나는 팝|I Ran (So Far Away)|A Flock Of Seagulls|||||U
-R&B|해외 R&B|I Miss You|Klymaxx|||||C
 팝송|감성 팝|Manic Monday|The Bangles|||||C
-팝송|신나는 팝|Mad About You|Belinda Carlisle|||||U
-R&B|해외 R&B|Nite And Day|Al B. Sure!|||||C
 팝송|신나는 팝|I Should Be So Lucky|Kylie Minogue|||||U
-R&B|해외 R&B|Never Tear Us Apart|INXS|||||U
-팝송|신나는 팝|Get Up! (Before The Night Is Over)|Technotronic|||||U
-R&B|해외 R&B|I Don't Have The Heart|James Ingram|||||C
 팝송|신나는 팝|Don't Treat Me Bad|Firehouse|||||U
 팝송|감성 팝|Have I Told You Lately|Rod Stewart|||||C
-R&B|해외 R&B|Never Lie|Immature|||||C
-힙합|해외 힙합|Faded Pictures|Case & Joe|||||C
 팝송|신나는 팝|I Disappear|Metallica|||||U
 R&B|해외 R&B|Hit The Freeway|Toni Braxton & Loon|||||U
 힙합|해외 힙합|Lose Control|Missy Elliott & Ciara & Fat Man Scoop|||||U
@@ -8260,131 +6973,50 @@ R&B|해외 R&B|Hit The Freeway|Toni Braxton & Loon|||||U
 팝송|감성 팝|If U Seek Amy|Britney Spears|||||C
 팝송|신나는 팝|I'm On A Boat|The Lonely Island & T-Pain|||||U
 힙합|해외 힙합|Love Sex Magic|Ciara & Justin Timberlake|||||U
-팝송|감성 팝|F**kin' Perfect|P!nk|||||C
-R&B|해외 R&B|Jive Talkin'|Bee Gees|||||C
-R&B|해외 R&B|Fly, Robin, Fly|Silver Convention|||||C
-팝송|감성 팝|Evil Woman|Electric Light Orchestra|||||C
-팝송|감성 팝|Feels So Good|Chuck Mangione|||||C
-팝송|감성 팝|Magnet And Steel|Walter Egan|||||C
-팝송|감성 팝|I Just Wanna Stop|Gino Vannelli|||||C
 팝송|감성 팝|Longer|Dan Fogelberg|||||C
-R&B|해외 R&B|In My House|Mary Jane Girls|||||U
 팝송|신나는 팝|Never Ending Story|Limahl|||||U
 팝송|신나는 팝|Money For Nothing|Dire Straits|||||U
 팝송|감성 팝|I'll Be Over You|Toto|||||C
-R&B|해외 R&B|Everybody Plays The Fool|Aaron Neville|||||C
-힙합|해외 힙합|Loungin|LL Cool J|||||U
-R&B|해외 R&B|It's Not Right But It's Okay|Whitney Houston|||||U
 팝송|신나는 팝|Mirror Mirror|M2M|||||U
 R&B|해외 R&B|I'd Rather|Luther Vandross|||||C
-힙합|해외 힙합|Just A Lil Bit|50 Cent|||||U
-힙합|해외 힙합|I'm N Luv (Wit A Stripper)|T-Pain & Mike Jones|||||C
-힙합|해외 힙합|Ms. New Booty|Bubba Sparxxx & Ying Yang Twins & Mr. ColliPark|||||U
 R&B|해외 R&B|Irreplaceable|Beyonce|||||C
 힙합|해외 힙합|Give It To Me|Timbaland & Nelly Furtado & Justin Timberlake|||||U
 팝송|신나는 팝|Me And My Broken Heart|Rixton|||||U
 팝송|감성 팝|Issues|Julia Michaels|||||C
-R&B|해외 R&B|I'll Be Good To You|The Brothers Johnson|||||U
-R&B|해외 R&B|I Just Want To Be Your Everything|Andy Gibb|||||U
-R&B|해외 R&B|Looks Like We Made It|Barry Manilow|||||C
 팝송|신나는 팝|Ebony Eyes|Bob Welch|||||U
-팝송|신나는 팝|Hot Child In The City|Nick Gilder|||||U
-팝송|감성 팝|Lady|Little River Band|||||C
-R&B|해외 R&B|I Want Your Love|Chic|||||C
-팝송|신나는 팝|I'm Alright|Kenny Loggins|||||U
-R&B|해외 R&B|I'm Coming Out|Diana Ross|||||U
 팝송|신나는 팝|Keep On Loving You|REO Speedwagon|||||U
-R&B|해외 R&B|Get Down On It|Kool & The Gang|||||U
-R&B|해외 R&B|Let It Whip|Dazz Band|||||U
 팝송|신나는 팝|Live Is Life|Opus|||||U
 R&B|해외 R&B|Holding Back The Years|Simply Red|||||C
 R&B|해외 R&B|Hungry Eyes (From "Dirty Dancing")|Eric Carmen|||||C
-R&B|해외 R&B|I Want To Be Your Man|Roger|||||C
-팝송|신나는 팝|Electric Blue|Icehouse|||||U
-팝송|감성 팝|Just Another Dream|Cathy Dennis|||||C
 R&B|해외 R&B|I Wanna Sex You Up (From "New Jack City")|Color Me Badd|||||C
-힙합|해외 힙합|Just A Friend 2002|Mario|||||U
-힙합|해외 힙합|Move B***h|Ludacris & Mystikal & Infamous 2.0|||||U
-힙합|해외 힙합|Get It Poppin'|Fat Joe & Nelly|||||U
 팝송|감성 팝|I Do Not Hook Up|Kelly Clarkson|||||C
 팝송|신나는 팝|Impossible|Shontelle|||||U
 팝송|감성 팝|Merry Go 'round|Kacey Musgraves|||||C
 R&B|해외 R&B|How Far I'll Go|Alessia Cara|||||C
-R&B|해외 R&B|Emma|Hot Chocolate|||||C
-힙합|해외 힙합|How Long|Ace|||||C
-팝송|신나는 팝|Happy Days|Pratt & McClain & Brother Love|||||U
-팝송|감성 팝|I Like Dreamin'|Kenny Nolan|||||C
-R&B|해외 R&B|I Wanna Get Next To You|Rose Royce|||||C
-팝송|신나는 팝|Feels Like The First Time|Foreigner|||||U
-팝송|감성 팝|I Go Crazy|Paul Davis|||||C
 팝송|감성 팝|Just The Way You Are|Billy Joel|||||C
-R&B|해외 R&B|If I Can't Have You|Yvonne Elliman|||||U
-팝송|감성 팝|Lead Me On|Maxine Nightingale|||||C
 R&B|해외 R&B|Funkytown|Lipps, Inc.|||||C
-팝송|신나는 팝|I Love A Rainy Night|Eddie Rabbitt|||||U
-팝송|감성 팝|Electric Avenue|Eddy Grant|||||C
 팝송|감성 팝|Maniac|Michael Sembello|||||C
 팝송|감성 팝|Missing You|John Waite|||||C
-팝송|감성 팝|Life In A Northern Town|The Dream Academy|||||C
-R&B|해외 R&B|Just To See Her|Smokey Robinson|||||C
-R&B|해외 R&B|I Wanna Have Some Fun|Samantha Fox|||||C
-팝송|신나는 팝|I Like It|Dino|||||U
-팝송|감성 팝|If I Could Turn Back Time|Cher|||||C
-팝송|감성 팝|How Am I Supposed To Live Without You|Michael Bolton|||||C
 팝송|감성 팝|High Enough|Damn Yankees|||||C
-R&B|해외 R&B|Love Will Never Do (Without You)|Janet Jackson|||||U
 R&B|해외 R&B|Get Here|Oleta Adams|||||C
-R&B|해외 R&B|Free Your Mind|En Vogue|||||U
 힙합|해외 힙합|Fu-Gee-La|Fugees|||||U
 R&B|해외 R&B|Just Friends (Sunny)|Musiq|||||C
-팝송|감성 팝|Frontin'|Pharrell & Jay-Z|||||C
 팝송|신나는 팝|My Love|Justin Timberlake & T.I.|||||U
 힙합|해외 힙합|Don't Wake Me Up|Chris Brown|||||U
-힙합|해외 힙합|Don't Tell 'Em|Jeremih & YG|||||C
 팝송|신나는 팝|HandClap|Fitz And The Tantrums|||||U
-팝송|감성 팝|Midnight Blue|Melissa Manchester|||||C
-팝송|감성 팝|Fame|David Bowie|||||C
-R&B|해외 R&B|Love Machine (Part 1)|The Miracles|||||C
-팝송|신나는 팝|Moonlight Feels Right|Starbuck|||||U
-팝송|신나는 팝|Drivin' My Life Away|Eddie Rabbitt|||||U
-팝송|감성 팝|Hooked On Classics|Royal Philharmonic Orchestra|||||C
 팝송|감성 팝|Never Gonna Let You Go|Sergio Mendes|||||C
-R&B|해외 R&B|Joanna|Kool & The Gang|||||C
 R&B|해외 R&B|If Ever You're In My Arms Again|Peabo Bryson|||||C
-R&B|해외 R&B|Naughty Girls (Need Love Too)|Samantha Fox|||||U
-팝송|감성 팝|Hands To Heaven|Breathe|||||C
 팝송|감성 팝|Love Song|Tesla|||||C
-팝송|감성 팝|Just Like Jesse James|Cher|||||C
-R&B|해외 R&B|I Like The Way (The Kissing Game)|Hi-Five|||||C
-팝송|감성 팝|I'm Gonna Be (500 Miles)|The Proclaimers|||||C
-힙합|해외 힙합|Just Kickin' It|Xscape|||||C
 팝송|감성 팝|Let Her Cry|Hootie & The Blowfish|||||C
 팝송|신나는 팝|I Can Only Imagine|David Guetta & Chris Brown & Lil Wayne|||||U
 팝송|감성 팝|Human|Christina Perri|||||C
 팝송|신나는 팝|Mr. Perfectly Fine (Taylor's Version) (From The Vault)|Taylor Swift|||||U
-팝송|신나는 팝|Let The Music Play|Shannon|||||U
 R&B|해외 R&B|Living In America|James Brown|||||U
-팝송|신나는 팝|Heart And Soul|T'Pau|||||U
-팝송|신나는 팝|I Hate Myself For Loving You|Joan Jett & the Blackhearts|||||U
-팝송|신나는 팝|Move This|Technotronic & Ya Kid K|||||U
-R&B|해외 R&B|Knockin' Da Boots|H-Town|||||C
-팝송|감성 팝|Mmm Mmm Mmm Mmm|Crash Test Dummies|||||C
 팝송|신나는 팝|I Will Love Again|Lara Fabian|||||U
-힙합|해외 힙합|Lean Wit It, Rock Wit It|Dem Franchize Boyz & Lil Peanut & Charlay|||||U
 힙합|해외 힙합|Lay It Down|Lloyd|||||U
 힙합|해외 힙합|Na Na|Trey Songz|||||C
 힙합|해외 힙합|Magnolia|Playboi Carti|||||U
-팝송|신나는 팝|I Can't Wait|Nu Shooz|||||U
-팝송|감성 팝|My Heart Can't Tell You No|Rod Stewart|||||C
-R&B|해외 R&B|Everything|Jody Watley|||||U
-R&B|해외 R&B|No More Lies|Michel'le|||||U
-R&B|해외 R&B|Don't Want To Be A Fool|Luther Vandross|||||C
 팝송|감성 팝|Just Take My Heart|Mr. Big|||||C
-팝송|감성 팝|I'll Never Get Over You (Getting Over Me)|Expose|||||C
-힙합|해외 힙합|Get It On Tonite|Montell Jordan|||||C
-힙합|해외 힙합|Missing You|Case|||||U
-힙합|해외 힙합|Grind With Me|Pretty Ricky|||||C
-팝송|감성 팝|I Told You So|Carrie Underwood & Randy Travis|||||C
 팝송|감성 팝|Just Can't Get Enough|The Black Eyed Peas|||||C
 팝송|신나는 팝|Don't Wanna Go Home|Jason Derulo|||||U
 팝송|신나는 팝|In The Dark|Dev|||||U
@@ -8392,84 +7024,43 @@ R&B|해외 R&B|Don't Want To Be A Fool|Luther Vandross|||||C
 팝송|감성 팝|Fetish|Selena Gomez & Gucci Mane|||||C
 팝송|신나는 팝|I'm A Mess|Bebe Rexha|||||U
 팝송|감성 팝|Goodbye Girl|David Gates|||||C
-R&B|해외 R&B|Ladies Night|Kool & The Gang|||||U
 팝송|신나는 팝|Luka|Suzanne Vega|||||U
 R&B|해외 R&B|Need You Tonight|INXS|||||U
-R&B|해외 R&B|If It Isn't Love|New Edition|||||U
-팝송|신나는 팝|I Wanna Be Rich|Calloway|||||U
-R&B|해외 R&B|I Love Your Smile|Shanice|||||U
-R&B|해외 R&B|He's Mine|MoKenStef|||||C
 팝송|신나는 팝|Heaven|DJ Sammy & Yanou & Do|||||U
-힙합|해외 힙합|Luv U Better|LL Cool J|||||U
 R&B|해외 R&B|Karma|Alicia Keys|||||U
 힙합|해외 힙합|How Could You|Mario|||||C
-힙합|해외 힙합|Let Me Hold You|Bow Wow & Omarion|||||U
 팝송|신나는 팝|Face Down|The Red Jumpsuit Apparatus|||||U
 힙합|해외 힙합|Get Up|Ciara & Chamillionaire|||||U
 팝송|신나는 팝|I Got It From My Mama|will.i.am|||||U
 R&B|해외 R&B|Halo|Beyonce|||||U
 팝송|신나는 팝|Lips Are Movin|Meghan Trainor|||||U
 팝송|감성 팝|I Hate U I Love U|gnash & Olivia O'Brien|||||C
-R&B|해외 R&B|Get Down Tonight|KC And The Sunshine Band|||||U
-R&B|해외 R&B|Gypsy Woman (She's Homeless)|Crystal Waters|||||U
-R&B|해외 R&B|Finally|CeCe Peniston|||||U
-힙합|해외 힙합|I'm So Into You|SWV|||||C
-팝송|감성 팝|Missing|Everything But The Girl|||||C
-힙합|해외 힙합|Love Of My Life (An Ode To Hip Hop)|Erykah Badu & Common|||||C
 힙합|해외 힙합|Goodies|Ciara & Petey Pablo|||||U
-R&B|해외 R&B|Me & U|Cassie|||||C
-힙합|해외 힙합|Last Night|Diddy & Keyshia Cole|||||U
 R&B|해외 R&B|IfULeave|Musiq Soulchild & Mary J. Blige|||||U
 힙합|해외 힙합|Hey Daddy (Daddy's Home)|Usher & Plies|||||U
 팝송|신나는 팝|If I Had You|Adam Lambert|||||U
-R&B|해외 R&B|Get Down, Get Down (Get On The Floor)|Joe Simon|||||C
 팝송|감성 팝|Love Hurts|Nazareth|||||C
 팝송|감성 팝|Home Sweet Home|Motley Crue|||||C
 팝송|감성 팝|Meet Me Half Way|Kenny Loggins|||||C
-R&B|해외 R&B|Giving Him Something He Can Feel|En Vogue|||||C
 팝송|감성 팝|I Can See Clearly Now (From "Cool Runnings")|Jimmy Cliff|||||C
-팝송|신나는 팝|Hold My Hand|Hootie & The Blowfish|||||U
-팝송|감성 팝|I Love You Always Forever|Donna Lewis|||||C
 R&B|해외 R&B|Milkshake|Kelis|||||U
 힙합|해외 힙합|The Night Is Still Young|Nicki Minaj|||||U
-팝송|신나는 팝|The Night Owls|Little River Band|||||U
-팝송|신나는 팝|The One And Only|Chesney Hawkes|||||U
-힙합|해외 힙합|The One I Gave My Heart To|Aaliyah|||||C
-팝송|신나는 팝|The One I Love|R.E.M.|||||U
 팝송|감성 팝|The One That You Love|Air Supply|||||C
 팝송|감성 팝|The One You Love|Glenn Frey|||||C
 팝송|신나는 팝|The One|Backstreet Boys|||||U
-팝송|신나는 팝|The One|Elton John|||||U
 R&B|해외 R&B|The Other Side|Jason Derulo|||||U
-R&B|해외 R&B|The Other Woman|Ray Parker Jr.|||||C
 팝송|신나는 팝|The Power Of Love|Huey Lewis & The News|||||U
-팝송|신나는 팝|The Power|Snap!|||||U
 팝송|감성 팝|The Pretender|Foo Fighters|||||C
-R&B|해외 R&B|The Promise Of A New Day|Paula Abdul|||||U
 R&B|해외 R&B|The Reason|Hoobastank|||||C
 팝송|신나는 팝|The Reflex|Duran Duran|||||U
-힙합|해외 힙합|The Ringer|Eminem|||||U
-팝송|신나는 팝|The River Of Dreams|Billy Joel|||||U
-팝송|감성 팝|The Rockford Files|Mike Post|||||C
 팝송|감성 팝|The Rose|Bette Midler|||||C
-R&B|해외 R&B|The Rubberband Man|The Spinners|||||C
-팝송|신나는 팝|The Safety Dance|Men Without Hats|||||U
 팝송|감성 팝|The Search Is Over|Survivor|||||C
-R&B|해외 R&B|The Second Time Around|Shalamar|||||C
 힙합|해외 힙합|The Show Goes On|Lupe Fiasco|||||U
 팝송|신나는 팝|The Sign|Ace Of Base|||||U
 R&B|해외 R&B|The Star Spangled Banner|Whitney Houston|||||U
 팝송|신나는 팝|The Sweet Escape|Gwen Stefani & Akon|||||U
-R&B|해외 R&B|The Sweetest Taboo|Sade|||||U
-팝송|감성 팝|The Sweetest Thing (I've Ever Known)|Juice Newton|||||C
-팝송|감성 팝|The Theme From Hill Street Blues|Mike Post & Larry Carlton|||||C
-팝송|감성 팝|The Things We Do For Love|10cc|||||C
-팝송|신나는 팝|Time, Love And Tenderness|Michael Bolton|||||U
 힙합|해외 힙합|Time|NF|||||U
-팝송|감성 팝|Times Of Your Life|Paul Anka|||||C
 팝송|감성 팝|Time|The Alan Parsons Project|||||C
-힙합|해외 힙합|Tipsy|J-Kwon|||||U
-팝송|신나는 팝|To Be A Lover|Billy Idol|||||U
 팝송|감성 팝|To Love Somebody|Michael Bolton|||||C
 팝송|감성 팝|Today Was A Fairytale|Taylor Swift|||||C
 R&B|해외 R&B|Together Again|Janet|||||C
@@ -8479,109 +7070,52 @@ R&B|해외 R&B|Together Again|Janet|||||C
 R&B|해외 R&B|Tonight (Best You Ever Had)|John Legend & Ludacris|||||U
 팝송|신나는 팝|Tonight She Comes|The Cars|||||U
 팝송|신나는 팝|Tonight Tonight|Hot Chelle Rae|||||U
-팝송|감성 팝|Tonight, Tonight, Tonight|Genesis|||||C
 팝송|감성 팝|Tonight, Tonight|The Smashing Pumpkins|||||C
-팝송|감성 팝|Tonight's The Night (Gonna Be Alright)|Rod Stewart|||||C
-힙합|해외 힙합|There It Go! (The Whistle Song)|Juelz Santana|||||U
 R&B|해외 R&B|There She Goes|Babyface|||||U
 팝송|신나는 팝|There She Goes|Sixpence None The Richer|||||U
-팝송|신나는 팝|There You Go|P!nk|||||U
 팝송|감성 팝|There You'll Be|Faith Hill|||||C
-R&B|해외 R&B|There'll Be Sad Songs (To Make You Cry)|Billy Ocean|||||C
 팝송|감성 팝|There's A Kind Of Hush (All Over The World)|Carpenters|||||C
-힙합|해외 힙합|They Don't Know|Jon B|||||C
-팝송|신나는 팝|They Don't Know|Tracey Ullman|||||U
-R&B|해외 R&B|They Just Can't Stop It the (Games People Play)|The Spinners|||||C
-팝송|신나는 팝|Things Can Only Get Better|Howard Jones|||||U
 R&B|해외 R&B|Think Of Laura|Christopher Cross|||||C
 팝송|신나는 팝|This Afternoon|Nickelback|||||U
 팝송|감성 팝|This Ain't A Love Song|Bon Jovi|||||C
 팝송|신나는 팝|This Ain't A Scene, It's An Arms Race|Fall Out Boy|||||U
 팝송|캐롤|This Christmas|Donny Hathaway|||||U
-팝송|감성 팝|This Could Be The Night|Loverboy|||||C
-힙합|해외 힙합|This D.J.|Warren G|||||U
-R&B|해외 R&B|This House|Tracie Spencer|||||U
-R&B|해외 R&B|This Is For The Lover In You|Babyface & LL Cool J, Howard Hewett, Jody Watley & Jeffrey Daniels|||||C
 힙합|해외 힙합|This Is How We Do It|Montell Jordan|||||U
-팝송|신나는 팝|This Is Me|Demi Lovato & Joe Jonas|||||U
 R&B|해외 R&B|This Is My Now|Jordin Sparks|||||C
 팝송|감성 팝|This Is The Night|Clay Aiken|||||C
-팝송|감성 팝|This Is Why I'm Hot|Mims|||||C
-팝송|신나는 팝|This Kiss|Faith Hill|||||U
-R&B|해외 R&B|This Masquerade|George Benson|||||C
-팝송|감성 팝|This One's For The Children|New Kids On The Block|||||C
 팝송|감성 팝|This Time Around|Hanson|||||C
-R&B|해외 R&B|This Time I Know It's For Real|Donna Summer|||||U
-팝송|감성 팝|This Used To Be My Playground|Madonna|||||C
-R&B|해외 R&B|This Will Be|Natalie Cole|||||U
 팝송|신나는 팝|Thnks Fr Th Mmrs|Fall Out Boy|||||U
 R&B|해외 R&B|Thong Song|Sisqo|||||U
-힙합|해외 힙합|Thotiana|Blueface|||||C
-R&B|해외 R&B|Three Times A Lady|Commodores|||||C
 힙합|해외 힙합|Through The Wire|Kanye West|||||U
 팝송|감성 팝|Through The Years|Kenny Rogers|||||C
-힙합|해외 힙합|Throw Some D's|Rich Boy & Polow Da Don|||||U
-팝송|감성 팝|Throwing It All Away|Genesis|||||C
-팝송|신나는 팝|Thunder Island|Jay Ferguson|||||U
 팝송|신나는 팝|Till The World Ends|Britney Spears & Nicki Minaj & Ke$ha|||||U
-R&B|해외 R&B|Time (Clock Of The Heart)|Culture Club|||||U
-팝송|감성 팝|Time After Time|Inoj|||||C
-팝송|신나는 팝|Time Passages|Al Stewart|||||U
 힙합|해외 힙합|Trap Queen|Fetty Wap|||||U
-힙합|해외 힙합|Trippin'|Total & Missy Elliott|||||U
-팝송|감성 팝|Trouble|Lindsey Buckingham|||||C
 팝송|신나는 팝|Troublemaker|Olly Murs & Flo Rida|||||U
 팝송|신나는 팝|True Blue|Madonna|||||U
 팝송|감성 팝|True Colors|Cyndi Lauper|||||C
 팝송|신나는 팝|True Love|P!nk & Lily Allen|||||U
 R&B|해외 R&B|True|Spandau Ballet|||||C
-R&B|해외 R&B|Truly|Lionel Richie|||||C
 R&B|해외 R&B|Trumpets|Jason Derulo|||||U
 R&B|해외 R&B|Try Sleeping With A Broken Heart|Alicia Keys|||||U
 팝송|감성 팝|Try|Colbie Caillat|||||C
-R&B|해외 R&B|Tryin' To Get The Feeling Again|Barry Manilow|||||C
-팝송|신나는 팝|Tryin' To Live My Life Without You|Bob Seger|||||U
-R&B|해외 R&B|Tryin' To Love Two|William Bell|||||C
 팝송|신나는 팝|Tubthumping|Chumbawamba|||||U
-팝송|신나는 팝|Tunnel Of Love|Bruce Springsteen|||||U
-힙합|해외 힙합|Tunnel Vision|Kodak Black|||||C
-팝송|신나는 팝|Turn Down For What|DJ Snake & Lil Jon|||||U
-힙합|해외 힙합|Turn It Up [Remix]/Fire It Up|Busta Rhymes|||||U
 팝송|신나는 팝|Turn Me On|David Guetta & Nicki Minaj|||||U
 팝송|신나는 팝|Turn Me On|Kevin Lyttle & Spragga Benz|||||U
 힙합|해외 힙합|Turn On The Lights|Future|||||U
-R&B|해외 R&B|Turn The Beat Around|Vicki Sue Robinson|||||U
 힙합|해외 힙합|Turn Up The Music|Chris Brown|||||U
-R&B|해외 R&B|Turn Your Love Around|George Benson|||||C
 팝송|신나는 팝|Turning Japanese|The Vapors|||||U
-팝송|신나는 팝|TUSK|Fleetwood Mac|||||U
-팝송|신나는 팝|Twilight Zone|Golden Earring|||||U
-R&B|해외 R&B|Twist Of Fate|Olivia Newton-John|||||U
-R&B|해외 R&B|Twisted|Keith Sweat|||||C
-팝송|신나는 팝|Two Hearts|Phil Collins|||||U
 팝송|감성 팝|Two Is Better Than One|Boys Like Girls & Taylor Swift|||||C
 팝송|감성 팝|Two Less Lonely People In The World|Air Supply|||||C
-R&B|해외 R&B|Two Occasions|The Deele|||||U
-팝송|감성 팝|Two Of Hearts|Stacey Q|||||C
 팝송|신나는 팝|Two Princes|Spin Doctors|||||U
 팝송|감성 팝|Two Steps Behind (From "Last Action Hero")|Def Leppard|||||C
-팝송|감성 팝|Two To Make It Right|Seduction|||||C
-R&B|해외 R&B|Typical Male|Tina Turner|||||U
-팝송|신나는 팝|U + Ur Hand|P!nk|||||U
 힙합|해외 힙합|U Don't Have To Call|Usher|||||U
-힙합|해외 힙합|U Know What's Up|Donell Jones|||||C
 팝송|신나는 팝|Uma Thurman|Fall Out Boy|||||U
 R&B|해외 R&B|Un-Thinkable (I'm Ready)|Alicia Keys|||||C
-팝송|신나는 팝|Unbelievable|EMF|||||U
 힙합|해외 힙합|Undecided|Chris Brown|||||C
 R&B|해외 R&B|Under The Bridge|Red Hot Chili Peppers|||||C
-팝송|감성 팝|Undercover Of The Night|The Rolling Stones|||||C
 팝송|신나는 팝|Underneath It All|No Doubt & Lady Saw|||||U
-힙합|해외 힙합|Understanding|Xscape|||||C
-힙합|해외 힙합|It's Goin' Down|Yung Joc|||||U
 팝송|감성 팝|I Wanna Love You|Akon & Snoop Dogg|||||C
 R&B|해외 R&B|Listen|Beyonce|||||C
-힙합|해외 힙합|Lip Gloss|Lil Mama|||||U
 팝송|신나는 팝|Kiss You|One Direction|||||U
 팝송|감성 팝|Like I'm Gonna Lose You|Meghan Trainor & John Legend|||||C
 R&B|해외 R&B|Here|Alessia Cara|||||C
@@ -8589,67 +7123,34 @@ R&B|해외 R&B|Here|Alessia Cara|||||C
 힙합|해외 힙합|Look At Me!|XXXTentacion|||||U
 팝송|감성 팝|Lights Down Low|MAX & gnash|||||C
 힙합|해외 힙합|Look Back At It|A Boogie Wit da Hoodie|||||U
-R&B|해외 R&B|Just Got Paid|Johnny Kemp|||||U
 팝송|감성 팝|Kokomo (From"Cocktail" )|The Beach Boys|||||C
-팝송|신나는 팝|Don't Tell Me Lies|Breathe|||||U
-팝송|신나는 팝|Enjoy The Silence|Depeche Mode|||||U
-팝송|신나는 팝|King Of Wishful Thinking (From "Pretty Woman")|Go West|||||U
-팝송|신나는 팝|Groove Is In The Heart|Deee-Lite|||||U
-팝송|감성 팝|I'm The Only One|Melissa Etheridge|||||C
-힙합|해외 힙합|Keep Their Heads Ringin' (From "Friday")|Dr. Dre|||||U
-힙합|해외 힙합|Money Maker|Ludacris & Pharrell|||||U
-힙합|해외 힙합|Make Me Better|Fabolous & Ne-Yo|||||U
 팝송|신나는 팝|LoveGame|Lady Gaga|||||U
-힙합|해외 힙합|Every Girl|Young Money|||||U
 팝송|캐롤|It's Beginning To Look A Lot Like Christmas|Michael Buble|||||C
 팝송|신나는 팝|Get Your Shine On|Florida Georgia Line|||||U
 힙합|해외 힙합|Kisses Down Low|Kelly Rowland|||||U
 팝송|신나는 팝|Neon Lights|Demi Lovato|||||U
-힙합|해외 힙합|Hot Boy|Bobby Shmurda|||||C
-팝송|신나는 팝|Honey, I'm Good.|Andy Grammer|||||U
-힙합|해외 힙합|My House|Flo Rida|||||U
-팝송|신나는 팝|Here I Am (Come And Take Me)|UB40|||||U
-팝송|감성 팝|I Wonder Why|Curtis Stigers|||||C
-힙합|해외 힙합|Dre Day|Dr. Dre|||||U
-팝송|감성 팝|Here Comes The Hotstepper (From "Ready To Wear")|Ini Kamoze|||||C
 팝송|신나는 팝|Gimme The Light|Sean Paul|||||U
-팝송|감성 팝|Locked Up|Akon & Styles P.|||||C
 힙합|해외 힙합|Let Me Love You|Mario|||||U
 팝송|감성 팝|Lips Of An Angel|Hinder|||||C
-팝송|감성 팝|It Ends Tonight|The All-American Rejects|||||C
 R&B|해외 R&B|Mad|Ne-Yo|||||U
 팝송|신나는 팝|My Life Would Suck Without You|Kelly Clarkson|||||U
 팝송|감성 팝|For The First Time|The Script|||||C
 힙합|해외 힙합|Make Me Proud|Drake & Nicki Minaj|||||C
 팝송|감성 팝|L.A.LOVE (la la)|Fergie|||||C
-R&B|해외 R&B|Lady Marmalade|Labelle|||||U
-팝송|신나는 팝|Love Will Keep Us Together|Captain & Tennille|||||U
-R&B|해외 R&B|More, More, More Pt. 1|Andrea True Connection|||||U
-팝송|감성 팝|Let Her In|John Travolta|||||C
 팝송|감성 팝|I've Never Been To Me|Charlene|||||C
-R&B|해외 R&B|Dreamin'|Vanessa Williams|||||C
-힙합|해외 힙합|Get Low|Lil Jon & The East Side Boyz & Ying Yang Twins|||||U
 R&B|해외 R&B|F**k It (I Don't Want You Back)|Eamon|||||C
 팝송|감성 팝|Home|Michael Buble|||||C
 팝송|감성 팝|Helena (So Long & Goodnight)|My Chemical Romance|||||C
-힙합|해외 힙합|Laffy Taffy|D4L|||||C
 팝송|신나는 팝|I Write Sins Not Tragedies|Panic! At The Disco|||||U
-팝송|신나는 팝|Glamorous|Fergie & Ludacris|||||U
 R&B|해외 R&B|Hate That I Love You|Rihanna & Ne-Yo|||||U
 힙합|해외 힙합|If We Ever Meet Again|Timbaland & Katy Perry|||||U
 힙합|해외 힙합|Lemme See|Usher & Rick Ross|||||U
 힙합|해외 힙합|My Way|Fetty Wap & Monty|||||U
 R&B|해외 R&B|Kiss And Say Goodbye|The Manhattans|||||C
-팝송|신나는 팝|Just Another Day|Jon Secada|||||U
-힙합|해외 힙합|He Loves U Not|Dream|||||U
-힙합|해외 힙합|Freek-A-Leek|Petey Pablo|||||U
 R&B|해외 R&B|Leave (Get Out)|JoJo|||||U
-힙합|해외 힙합|Independent|Webbie & Lil' Phat & Lil' Boosie|||||C
-팝송|신나는 팝|Don't Trust Me|3OH!3|||||U
 팝송|신나는 팝|Halfway Gone|Lifehouse|||||U
 R&B|해외 R&B|Let Me Love You (Until You Learn To Love Yourself)|Ne-Yo|||||U
 팝송|감성 팝|Down|Marian Hill|||||C
-힙합|해외 힙합|I'm Sprung|T-Pain|||||C
 팝송|신나는 팝|Move Along|The All-American Rejects|||||U
 힙합|해외 힙합|Kiss Kiss|Chris Brown & T-Pain|||||U
 팝송|신나는 팝|Love Song|Sara Bareilles|||||U
@@ -8658,29 +7159,15 @@ R&B|해외 R&B|If I Were A Boy|Beyonce|||||C
 R&B|해외 R&B|Get Ugly|Jason Derulo|||||U
 팝송|감성 팝|Green Light|Lorde|||||C
 팝송|감성 팝|Heat Waves|Glass Animals|||||C
-팝송|신나는 팝|Tonight|Jonas Brothers|||||U
 팝송|감성 팝|Tonight|New Kids On The Block|||||C
 팝송|감성 팝|Too Bad|Nickelback|||||C
 팝송|감성 팝|Too Close|Alex Clare|||||C
-힙합|해외 힙합|Too Close|Next|||||C
-팝송|신나는 팝|Too Funky|George Michael|||||U
 힙합|해외 힙합|Too Good|Drake & Rihanna|||||U
-R&B|해외 R&B|Too Hot|Kool & The Gang|||||C
-팝송|신나는 팝|Too Late For Goodbyes|Julian Lennon|||||U
 R&B|해외 R&B|Too Little Too Late|JoJo|||||U
-팝송|감성 팝|Too Many Walls|Cathy Dennis|||||C
 R&B|해외 R&B|Too Much Heaven|Bee Gees|||||C
-팝송|감성 팝|Too Much Time On My Hands|Styx|||||C
 팝송|감성 팝|Too Much|Spice Girls|||||C
 팝송|신나는 팝|Too Shy|Kajagoogoo|||||U
-힙합|해외 힙합|Tootsee Roll|69 Boyz|||||U
-팝송|감성 팝|Torn Between Two Lovers|Mary Macgregor|||||C
 팝송|감성 팝|Total Eclipse Of The Heart|Bonnie Tyler|||||C
-팝송|신나는 팝|Total Eclipse Of The Heart|Nicki French|||||U
-R&B|해외 R&B|Touch It|Monifah|||||C
-팝송|신나는 팝|Touch Me (All Night Long)|Cathy Dennis|||||U
-R&B|해외 R&B|Touch Me (I Want Your Body)|Samantha Fox|||||U
-팝송|신나는 팝|Touch Of Grey|Grateful Dead|||||U
 팝송|신나는 팝|Toxicity|System Of A Down|||||U
 팝송|감성 팝|Toy Soldiers|Martika|||||C
 R&B|해외 R&B|Tragedy|Bee Gees|||||C
@@ -8688,282 +7175,142 @@ R&B|해외 R&B|Tragedy|Bee Gees|||||C
 팝송|신나는 팝|Wake Up Call|Maroon 5|||||U
 팝송|신나는 팝|Wake Up|Hilary Duff|||||U
 팝송|신나는 팝|Waking Up In Vegas|Katy Perry|||||U
-R&B|해외 R&B|Walk Away From Love|David Ruffin|||||U
 팝송|신나는 팝|Walk Away|Kelly Clarkson|||||U
-힙합|해외 힙합|Walk It Out|Unk|||||U
-힙합|해외 힙합|Walk It Talk It|Migos & Drake|||||U
 팝송|신나는 팝|Walk Like An Egyptian|The Bangles|||||U
-팝송|신나는 팝|Walk Of Life|Dire Straits|||||U
-팝송|신나는 팝|Walk On Water|Eddie Money|||||U
 팝송|신나는 팝|Walk This Way|Aerosmith|||||U
-힙합|해외 힙합|Walk This Way|Run-D.M.C.|||||U
-힙합|해외 힙합|Walked Outta Heaven|Jagged Edge|||||U
-팝송|신나는 팝|Walking Away|Information Society|||||U
-R&B|해외 R&B|Walking In Rhythm|The Blackbyrds|||||U
 팝송|감성 팝|Walking On Broken Glass|Annie Lennox|||||C
-팝송|신나는 팝|Walking On Sunshine|Katrina And The Waves|||||U
-R&B|해외 R&B|Wanna Be Startin' Somethin'|Michael Jackson|||||U
 R&B|해외 R&B|Want To Want Me|Jason Derulo|||||U
 팝송|신나는 팝|Want U Back|Cher Lloyd|||||U
 팝송|감성 팝|Wanted You More|Lady Antebellum|||||C
 팝송|감성 팝|Wanted|Hunter Hayes|||||C
-팝송|신나는 팝|War|Bruce Springsteen|||||U
-팝송|감성 팝|Wasted Days And Wasted Nights|Freddy Fender|||||C
-팝송|감성 팝|Wasted On The Way|Crosby, Stills & Nash|||||C
 힙합|해외 힙합|Watch Me|Silento|||||U
-팝송|감성 팝|Watching The Wheels|John Lennon|||||C
 R&B|해외 R&B|Water Runs Dry|Boyz II Men|||||C
-R&B|해외 R&B|We Are Family|Sister Sledge|||||U
 팝송|신나는 팝|We Be Burnin'|Sean Paul|||||U
-팝송|감성 팝|We Belong|Pat Benatar|||||C
 팝송|신나는 팝|We Built This City|Starship|||||U
-팝송|감성 팝|We Can't Go Wrong|The Cover Girls|||||C
 팝송|신나는 팝|We Can't Stop|Miley Cyrus|||||U
 팝송|신나는 팝|We Didn't Start The Fire|Billy Joel|||||U
-R&B|해외 R&B|We Don't Need Another Hero (Thunderdome)|Tina Turner|||||U
 팝송|신나는 팝|We Don't Talk Anymore|Cliff Richard|||||U
-힙합|해외 힙합|We Fly High|Jim Jones|||||U
 팝송|신나는 팝|We Got The Beat|Go-Go's|||||U
 힙합|해외 힙합|We Made You|Eminem|||||U
 팝송|신나는 팝|We No Speak Americano|Yolanda Be Cool & Dcup|||||U
 힙합|해외 힙합|We Own It (Fast & Furious)|2 Chainz & Wiz Khalifa|||||U
-팝송|감성 팝|We Will Rock You/We Are The Champions|Queen|||||C
-팝송|신나는 팝|We'll Be Together|Sting|||||U
-팝송|감성 팝|We're All Alone|Rita Coolidge|||||C
 팝송|신나는 팝|We're All In This Together|High School Musical Cast|||||U
-팝송|감성 팝|We're Ready|Boston|||||C
-힙합|해외 힙합|Weak|SWV|||||C
-R&B|해외 R&B|Weekend In New England|Barry Manilow|||||C
-팝송|감성 팝|Welcome Back|John Sebastian|||||C
 팝송|신나는 팝|West End Girls|Pet Shop Boys|||||U
 R&B|해외 R&B|What A Girl Wants|Christina Aguilera|||||U
 팝송|신나는 팝|What A Man Gotta Do|Jonas Brothers|||||U
-힙합|해외 힙합|What About Us?|Brandy|||||U
-힙합|해외 힙합|What About Your Friends|TLC|||||U
-R&B|해외 R&B|What Am I Gonna Do With You|Barry White|||||U
-팝송|감성 팝|What Goes Around...Comes Around|Justin Timberlake|||||C
-팝송|신나는 팝|What Have I Done To Deserve This?|Pet Shop Boys & Dusty Springfield|||||U
-R&B|해외 R&B|What Have You Done For Me Lately|Janet Jackson|||||C
-팝송|신나는 팝|What I Am|Edie Brickell & New Bohemians|||||U
 R&B|해외 R&B|What If|Babyface|||||C
 팝송|신나는 팝|What Is Love|Haddaway|||||U
 팝송|신나는 팝|What It Takes|Aerosmith|||||U
-팝송|감성 팝|What Kind Of Fool|Barbra Streisand & Barry Gibb|||||C
-팝송|감성 팝|What Kind Of Man Would I Be?|Chicago|||||C
 팝송|감성 팝|What Lovers Do|Maroon 5 & SZA|||||C
-팝송|신나는 팝|What Would You Do?|City High|||||U
-팝송|신나는 팝|What You Don't Know|Expose|||||U
 팝송|감성 팝|What You Know Bout Love|Pop Smoke|||||C
-힙합|해외 힙합|What You Know|T.I.|||||U
-R&B|해외 R&B|What You Need|INXS|||||U
 팝송|신나는 팝|What You Waiting For?|Gwen Stefani|||||U
-힙합|해외 힙합|What You Want|Mase & Total|||||U
 팝송|감성 팝|What You Won't Do For Love|Bobby Caldwell|||||C
-힙합|해외 힙합|Unforgettable|French Montana & Swae Lee|||||U
 R&B|해외 R&B|Unforgettable|Natalie Cole|||||C
-팝송|신나는 팝|Union Of The Snake|Duran Duran|||||U
-힙합|해외 힙합|Unpredictable|Jamie Foxx & Ludacris|||||U
 힙합|해외 힙합|Unpretty|TLC|||||U
-팝송|신나는 팝|Unskinny Bop|Poison|||||U
 팝송|신나는 팝|Until It Sleeps|Metallica|||||U
 팝송|감성 팝|Untitled (How Can This Happen To Me?)|Simple Plan|||||C
 팝송|신나는 팝|Unwell|matchbox twenty|||||U
 팝송|신나는 팝|Unwritten|Natasha Bedingfield|||||U
 힙합|해외 힙합|Up|Cardi B|||||U
 팝송|신나는 팝|Uprising|Muse|||||U
-힙합|해외 힙합|Uproar|Lil Wayne|||||U
-R&B|해외 R&B|Upside Down|Diana Ross|||||U
 팝송|신나는 팝|Uptown Girl|Billy Joel|||||U
-팝송|신나는 팝|Urgent|Foreigner|||||U
-R&B|해외 R&B|Use Ta Be My Girl|The O'Jays|||||C
-팝송|신나는 팝|Vacation|Go-Go's|||||U
-팝송|감성 팝|Valerie|Steve Winwood|||||C
-팝송|감성 팝|Valotte|Julian Lennon|||||C
 팝송|신나는 팝|Venus|Lady Gaga|||||U
 팝송|신나는 팝|Vertigo|U2|||||U
-R&B|해외 R&B|Victory|Kool & The Gang|||||U
 팝송|감성 팝|Video Killed The Radio Star|The Buggles|||||C
 R&B|해외 R&B|Video|India.Arie|||||U
 팝송|감성 팝|Violet Hill|Coldplay|||||C
-팝송|감성 팝|Voices Carry|'Til Tuesday|||||C
 팝송|감성 팝|Waiting For A Girl Like You|Foreigner|||||C
-팝송|신나는 팝|Waiting For A Star To Fall|Boy Meets Girl|||||U
 팝송|감성 팝|Waiting For The End|Linkin Park|||||C
 R&B|해외 R&B|Waiting For Tonight|Jennifer Lopez|||||U
 팝송|신나는 팝|Waiting On The World To Change|John Mayer|||||U
 팝송|감성 팝|Wait|Maroon 5|||||C
-팝송|감성 팝|Wait|White Lion|||||C
 팝송|감성 팝|What's Left Of Me|Nick Lachey|||||C
 R&B|해외 R&B|What's Love Got To Do With It|Tina Turner|||||C
-힙합|해외 힙합|What's Luv?|Fat Joe & Ashanti|||||U
 R&B|해외 R&B|What's My Name?|Rihanna & Drake|||||U
-힙합|해외 힙합|What's My Name?|Snoop Dogg|||||U
 힙합|해외 힙합|What's Next|Drake|||||U
-팝송|신나는 팝|What's On Your Mind (Pure Energy)|Information Society|||||U
 팝송|감성 팝|What's Up|4 Non Blondes|||||C
 팝송|신나는 팝|Whataya Want From Me|Adam Lambert|||||U
-힙합|해외 힙합|Whatta Man|Salt-N-Pepa & En Vogue|||||C
 R&B|해외 R&B|When I Grow Up|The Pussycat Dolls|||||U
 팝송|감성 팝|When I Look Into Your Eyes|Firehouse|||||C
-팝송|신나는 팝|When I Looked At Him|Expose|||||U
 R&B|해외 R&B|When I Need You|Leo Sayer|||||C
 팝송|감성 팝|When I See You Smile|Bad English|||||C
-R&B|해외 R&B|When I Think Of You|Janet Jackson|||||U
-팝송|감성 팝|When I'm Back On My Feet Again|Michael Bolton|||||C
 팝송|감성 팝|When I'm Gone|3 Doors Down|||||C
-팝송|감성 팝|When I'm With You|Sheriff|||||C
-팝송|감성 팝|When It's Love|Van Halen|||||C
 팝송|감성 팝|When The Children Cry|White Lion|||||C
-R&B|해외 R&B|When The Going Gets Tough, The Tough Get Going|Billy Ocean|||||U
-팝송|신나는 팝|When The Lights Go Out|Five|||||U
 팝송|감성 팝|When You Love A Woman|Journey|||||C
-팝송|신나는 팝|When You're In Love With A Beautiful Woman|Dr. Hook|||||U
-팝송|감성 팝|Whenever I Call You "Friend"|Kenny Loggins|||||C
-팝송|감성 팝|Where Are U Now|Skrillex & Diplo & Justin Bieber|||||C
 R&B|해외 R&B|Where Do Broken Hearts Go|Whitney Houston|||||C
-팝송|신나는 팝|Where Do You Go|No Mercy|||||U
 팝송|감성 팝|Where Does My Heart Beat Now|Celine Dion|||||C
-팝송|신나는 팝|Where Have All The Cowboys Gone?|Paula Cole|||||U
 R&B|해외 R&B|Where Have You Been|Rihanna|||||U
 팝송|신나는 팝|Where Is The Love?|The Black Eyed Peas|||||U
-R&B|해외 R&B|Where My Girls At?|702|||||U
 팝송|감성 팝|Where The Streets Have No Name|U2|||||C
 팝송|신나는 팝|Where Them Girls At|David Guetta & Flo Rida & Nicki Minaj|||||U
-팝송|신나는 팝|Where'd You Go|Fort Minor & Holly Brook|||||U
 팝송|감성 팝|Wherever I Go|OneRepublic|||||C
 팝송|감성 팝|Wherever You Will Go|The Calling|||||C
-팝송|신나는 팝|While You See A Chance|Steve Winwood|||||U
-R&B|해외 R&B|Whip Appeal|Babyface|||||C
 팝송|신나는 팝|Whip It|Devo|||||U
-팝송|감성 팝|White & Nerdy|"Weird Al" Yankovic|||||C
 팝송|감성 팝|White Flag|Dido|||||C
-힙합|해외 힙합|Who Can I Run To|Xscape|||||C
-팝송|감성 팝|Who Can It Be Now?|Men At Work|||||C
-힙합|해외 힙합|Who Dat|JT Money & Sole|||||U
-팝송|신나는 팝|Who Knew|P!nk|||||U
 팝송|신나는 팝|Who Let The Dogs Out|Baha Men|||||U
-R&B|해외 R&B|Who Loves You|The 4 Seasons|||||C
 팝송|신나는 팝|Who Says You Can't Go Home|Bon Jovi|||||U
 팝송|신나는 팝|Who Says|Selena Gomez & The Scene|||||U
 팝송|감성 팝|Who's Crying Now|Journey|||||C
-R&B|해외 R&B|Who's Holding Donna Now|Debarge|||||C
-R&B|해외 R&B|Who's Johnny ("Short Circuit" Theme)|El DeBarge|||||C
 팝송|신나는 팝|Who's That Girl|Madonna|||||U
-R&B|해외 R&B|Who's Zoomin' Who|Aretha Franklin|||||C
-힙합|해외 힙합|Whoomp! (There It Is)|Tag Team|||||U
 힙합|해외 힙합|Whoopty|CJ|||||U
 팝송|신나는 팝|Why Can't This Be Love|Van Halen|||||U
-팝송|신나는 팝|Why Can't We Be Friends?|War|||||U
-R&B|해외 R&B|Why Do Fools Fall In Love|Diana Ross|||||U
 팝송|신나는 팝|Why Don't You & I|Santana & Alex Band Or Chad Kroeger|||||U
-힙합|해외 힙합|Why I Love You So Much/Ain't Nobody|Monica|||||U
-힙합|해외 힙합|What's It Gonna Be?!|Busta Rhymes & Janet|||||U
 R&B|해외 R&B|Will You Be There|Michael Jackson|||||C
 팝송|감성 팝|Will You Still Love Me?|Chicago|||||C
 팝송|감성 팝|Wind Beneath My Wings (From "Beaches")|Bette Midler|||||C
 팝송|신나는 팝|Wind It Up|Gwen Stefani|||||U
 팝송|감성 팝|Wish You Were Gay|Billie Eilish|||||C
 R&B|해외 R&B|Wish You Were Here|Incubus|||||C
-팝송|감성 팝|Wishing On A Star|The Cover Girls|||||C
 힙합|해외 힙합|Wishing Well|Juice WRLD|||||U
-팝송|감성 팝|Wishing Well|Terence Trent D'Arby|||||C
-팝송|감성 팝|With A Little Luck|Wings|||||C
 팝송|감성 팝|With Arms Wide Open|Creed|||||C
-팝송|신나는 팝|With Every Beat Of My Heart|Taylor Dayne|||||U
 팝송|신나는 팝|With Love|Hilary Duff|||||U
 팝송|감성 팝|With or Without You|U2|||||C
-R&B|해외 R&B|With You I'm Born Again|Billy Preston & Syreeta|||||C
-R&B|해외 R&B|Without You/Never Forget You|Mariah Carey|||||C
 팝송|감성 팝|Without You|David Guetta & Usher|||||C
-팝송|감성 팝|Without You|Motley Crue|||||C
 힙합|해외 힙합|Without You|The Kid LAROI|||||C
 팝송|감성 팝|Woman In Love|Barbra Streisand|||||C
 팝송|신나는 팝|Woman|John Lennon|||||U
-힙합|해외 힙합|Wonderful|Ja Rule & R. Kelly & Ashanti|||||U
-힙합|해외 힙합|Woo-Hah!! Got You All In Check/Everything Remains Raw|Busta Rhymes|||||U
-R&B|해외 R&B|Word Up|Cameo|||||U
-팝송|감성 팝|Words Get In The Way|Miami Sound Machine|||||C
 팝송|감성 팝|Work B**ch!|Britney Spears|||||C
 힙합|해외 힙합|Work Hard, Play Hard|Wiz Khalifa|||||U
 팝송|신나는 팝|Working For The Weekend|Loverboy|||||U
-R&B|해외 R&B|Working My Way Back To You/Forgive Me, Girl|The Spinners|||||C
 팝송|신나는 팝|Worth It|Fifth Harmony & Kid Ink|||||U
-팝송|신나는 팝|Wot's It To Ya|Robbie Nevil|||||U
-팝송|신나는 팝|Would I Lie To You?|Eurythmics|||||U
-팝송|감성 팝|Wrapped Around Your Finger|The Police|||||C
 팝송|감성 팝|You Light Up My Life|Debby Boone|||||C
-팝송|신나는 팝|You Made Me Believe In Magic|Bay City Rollers|||||U
-팝송|감성 팝|You Make Loving Fun|Fleetwood Mac|||||C
-R&B|해외 R&B|You Make Me Feel Like Dancing|Leo Sayer|||||U
 팝송|신나는 팝|You Make Me Feel...|Cobra Starship & Sabi|||||U
-힙합|해외 힙합|You Make Me Wanna...|Usher|||||U
-팝송|감성 팝|You Make My Dreams|Daryl Hall John Oates|||||C
-팝송|신나는 팝|You May Be Right|Billy Joel|||||U
 R&B|해외 R&B|You Mean The World To Me|Toni Braxton|||||U
 팝송|신나는 팝|You Might Think|The Cars|||||U
 팝송|신나는 팝|You Need To Calm Down|Taylor Swift|||||U
 팝송|감성 팝|You Needed Me|Anne Murray|||||C
-팝송|신나는 팝|You Never Done It Like That|Captain & Tennille|||||U
 팝송|감성 팝|You Raise Me Up|Josh Groban|||||C
 R&B|해외 R&B|You Rock My World|Michael Jackson|||||U
-R&B|해외 R&B|You Sexy Thing|Hot Chocolate|||||U
 R&B|해외 R&B|You Should Be Dancing|Bee Gees|||||U
 팝송|감성 팝|You Should Be Sad|Halsey|||||C
-팝송|신나는 팝|You Should Hear How She Talks About You|Melissa Manchester|||||U
 팝송|신나는 팝|You Spin Me Round (Like A Record)|Dead Or Alive|||||U
-팝송|감성 팝|You Take My Breath Away|Rex Smith|||||C
-R&B|해외 R&B|You Want This/70's Love Groove|Janet Jackson|||||C
-R&B|해외 R&B|You'll Never Find Another Love Like Mine|Lou Rawls|||||U
 팝송|감성 팝|You'll See|Madonna|||||C
-팝송|신나는 팝|You're In Love|Wilson Phillips|||||U
-팝송|감성 팝|You're In My Heart (The Final Acclaim)|Rod Stewart|||||C
-R&B|해외 R&B|You're Makin' Me High/Let It Flow|Toni Braxton|||||C
 팝송|신나는 팝|You're My Best Friend|Queen|||||U
 팝송|감성 팝|You're My World|Helen Reddy|||||C
-팝송|감성 팝|You're Not Alone|Chicago|||||C
-팝송|신나는 팝|You're Only Human (Second Wind)|Billy Joel|||||U
-팝송|감성 팝|You're The Inspiration|Chicago|||||C
 팝송|감성 팝|You're The One That I Want|John Travolta & Olivia Newton-John|||||C
-힙합|해외 힙합|You're The One|SWV|||||U
-R&B|해외 R&B|You|Jesse Powell|||||C
 힙합|해외 힙합|You|Lloyd & Lil Wayne|||||U
 팝송|신나는 팝|Young Turks|Rod Stewart|||||U
 팝송|신나는 팝|Your Body Is A Wonderland|John Mayer|||||U
 R&B|해외 R&B|Your Body|Christina Aguilera|||||U
 힙합|해외 힙합|Your Love|Nicki Minaj|||||C
 팝송|신나는 팝|Your Love|The Outfield|||||U
-팝송|신나는 팝|Your Mama Don't Dance|Poison|||||U
 팝송|감성 팝|Your Power|Billie Eilish|||||C
 팝송|감성 팝|Your Wildest Dreams|The Moody Blues|||||C
 R&B|해외 R&B|Youth Of The Nation|P.O.D.|||||U
 팝송|신나는 팝|Youth|Troye Sivan|||||U
-힙합|해외 힙합|ZEZE|Kodak Black & Travis Scott & Offset|||||U
-팝송|감성 팝|Wicked Game|Chris Isaak|||||C
-힙합|해외 힙합|Wifey|Next|||||U
 R&B|해외 R&B|Wiggle|Jason Derulo & Snoop Dogg|||||U
 힙합|해외 힙합|Wild For The Night|A$AP Rocky & Skrillex|||||U
 힙합|해외 힙합|Wild Ones|Flo Rida & Sia|||||U
-힙합|해외 힙합|Wild Thing|Tone-Loc|||||U
 힙합|해외 힙합|Wild Thoughts|DJ Khaled & Rihanna & Bryson Tiller|||||U
 R&B|해외 R&B|Wild Wild Life|Talking Heads|||||U
 힙합|해외 힙합|Wild Wild West|Will Smith & Dru Hill & Kool Mo Dee|||||U
 팝송|신나는 팝|Wild World|Mr. Big|||||U
 팝송|감성 팝|Xanny|Billie Eilish|||||C
 힙합|해외 힙합|Yeah 3X|Chris Brown|||||U
-팝송|신나는 팝|Year Of The Cat|Al Stewart|||||U
-힙합|해외 힙합|Yes Indeed|Lil Baby & Drake|||||C
-힙합|해외 힙합|Yikes|Kanye West|||||U
-힙합|해외 힙합|Yo (Excuse Me Miss)|Chris Brown|||||U
 팝송|신나는 팝|You And I|Lady Gaga|||||U
 팝송|감성 팝|You And Me|Alice Cooper|||||C
 팝송|감성 팝|You And Your Heart|Jack Johnson|||||C
-팝송|감성 팝|You Are So Beautiful/It's A Sin When You Love Somebody|Joe Cocker|||||C
-팝송|감성 팝|You Are The Woman|Firefall|||||C
-R&B|해외 R&B|You Are|Lionel Richie|||||C
-팝송|신나는 팝|You Belong To Me|Carly Simon|||||U
-팝송|신나는 팝|You Belong To The City|Glenn Frey|||||U
 팝송|신나는 팝|You Can Call Me Al|Paul Simon|||||U
-팝송|신나는 팝|You Can't Change That|Raydio|||||U
 팝송|신나는 팝|You Can't Hurry Love|Phil Collins|||||U
 팝송|감성 팝|You Could Be Mine|Guns N' Roses|||||C
 R&B|해외 R&B|You Da One|Rihanna|||||U
@@ -8971,16 +7318,13 @@ R&B|해외 R&B|You Da One|Rihanna|||||U
 팝송|감성 팝|You Don't Bring Me Flowers|Barbra Streisand & Neil Diamond|||||C
 R&B|해외 R&B|You Don't Know My Name|Alicia Keys|||||C
 힙합|해외 힙합|You Don't Know|Eminem, 50 Cent, Lloyd Banks & Ca$his|||||U
-R&B|해외 R&B|You Give Good Love|Whitney Houston|||||C
 팝송|감성 팝|You Got It (The Right Stuff)|New Kids On The Block|||||C
 R&B|해외 R&B|You Got It All|The Jets|||||C
 팝송|감성 팝|You Got It|Roy Orbison|||||C
 R&B|해외 R&B|You Got It|VEDO|||||C
 팝송|신나는 팝|You Gotta Be|Des'ree|||||U
-팝송|신나는 팝|You Keep Me Hangin' On|Kim Wilde|||||U
 R&B|해외 R&B|You Know I'm No Good|Amy Winehouse|||||U
 팝송|감성 팝|You Know You're Right|Nirvana|||||C
-팝송|감성 팝|You Learn/You Oughta Know|Alanis Morissette|||||C
 K-POP|걸그룹|거짓말|티아라|||||U
 K-POP|걸그룹|TTL (Time to Love)|티아라|||||U
 K-POP|걸그룹|Bo Peep Bo Peep|티아라|||||U
