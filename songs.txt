@@ -433,11 +433,9 @@ J-POP|J-POP|白日|King Gnu||68031
 J-POP|J-POP|踊り子|Vaundy||68807
 J-POP|J-POP|死ぬのがいいわ|藤井風||68803
 J-POP|J-POP|負けないで|ZARD||6632
-J-POP|J-POP|チェリー|スピッツ||25008
 J-POP|J-POP|ベテルギウス|優里||68553
 J-POP|J-POP|馬と鹿|米津玄師||68094
 J-POP|J-POP|恋|星野源||27982
-J-POP|J-POP|猫|DISH//||52454
 발라드|남자 발라드|넌 감동이었어|성시경|||||C
 발라드|남자 발라드|내게 오는 길|성시경||62074|||C
 발라드|남자 발라드|좋을텐데|성시경|||||C
@@ -1042,7 +1040,6 @@ J-POP|애니 OST|地球儀 (그대들은 어떻게 살 것인가)|米津玄師|N
 J-POP|애니 OST|オトノケ (단다단)|Creepy Nuts|N
 J-POP|애니 OST|ライラック (망각 배터리)|Mrs. GREEN APPLE|N|68461
 J-POP|J-POP|感電|米津玄師||68300
-J-POP|J-POP|さよーならまたいつか!|米津玄師
 J-POP|J-POP|灰色と青|米津玄師||28789
 J-POP|J-POP|ハルジオン|YOASOBI||68402
 J-POP|J-POP|もう少しだけ|YOASOBI||68411
@@ -1055,32 +1052,20 @@ J-POP|J-POP|水平線|back number||68446
 J-POP|J-POP|花束|back number||68719
 J-POP|J-POP|ハッピーエンド|back number||28675
 J-POP|J-POP|不可幸力|Vaundy||52455
-J-POP|J-POP|きらり|藤井風||68841
-J-POP|J-POP|何なんw|藤井風||52819
 J-POP|J-POP|唱|Ado|N|68883
 J-POP|J-POP|ダンスホール|Mrs. GREEN APPLE||68620
 J-POP|J-POP|Magic|Mrs. GREEN APPLE|N|68835
 J-POP|J-POP|シンデレラボーイ|Saucy Dog||52464
 J-POP|J-POP|いつか|Saucy Dog||52423
-J-POP|J-POP|なんでもないよ、|マカロニえんぴつ||90262
-J-POP|J-POP|のびしろ|Creepy Nuts||52472
-J-POP|J-POP|W/X/Y|Tani Yuuki||52444
 J-POP|J-POP|CHE.R.RY|YUI||26413
 J-POP|J-POP|Good-bye days|YUI||26209
 J-POP|J-POP|ありがとう|いきものがかり||27148
 J-POP|J-POP|YELL|いきものがかり||27082
 J-POP|J-POP|キセキ|GReeeeN||26785
 J-POP|J-POP|雪の華|中島美嘉||25627
-J-POP|J-POP|Automatic|宇多田ヒカル||6341
 J-POP|J-POP|花束を君に|宇多田ヒカル||28669
-J-POP|J-POP|丸の内サディスティック|椎名林檎||25837
 J-POP|J-POP|カブトムシ|aiko||6960
 J-POP|J-POP|RPG|SEKAI NO OWARI||27434
-J-POP|J-POP|Forever Love|X JAPAN||6428
-J-POP|J-POP|ultra soul|B'z||25079
-J-POP|J-POP|Tomorrow never knows|Mr.Children||25243
-J-POP|J-POP|Love so sweet|嵐||26380
-J-POP|J-POP|ただ君に晴れ|ヨルシカ||68061
 J-POP|J-POP|秒針を噛む|ずっと真夜中でいいのに。||28942
 힙합|신나는 힙합|서커스|MC몽|||||U
 힙합|신나는 힙합|아이스크림|MC몽|||||U
@@ -1296,25 +1281,15 @@ R&B|국내 R&B|기억의 빈자리|나얼|||||C
 힙합|해외 힙합|Super Bass|Nicki Minaj|||||U
 힙합|해외 힙합|One Dance|Drake|||||U
 힙합|해외 힙합|Till I Collapse|Eminem|||||U
-J-POP|J-POP|アイネクライネ|米津玄師||28607
 J-POP|J-POP|あの夢をなぞって|YOASOBI||68398
-J-POP|J-POP|踊|Ado||52522
-J-POP|J-POP|阿修羅ちゃん|Ado||68538
-J-POP|J-POP|だから僕は音楽を辞めた|ヨルシカ||68049
 J-POP|J-POP|ノーダウト|Official髭男dism||68087
 J-POP|J-POP|瞬き|back number||28816
-J-POP|J-POP|カタオモイ|Aimer||28886
 J-POP|J-POP|蝶々結び|Aimer||28770
-J-POP|J-POP|点描の唄|Mrs. GREEN APPLE||68141
 J-POP|J-POP|東京フラッシュ|Vaundy||52407
-J-POP|J-POP|シャッター|優里||52485
 J-POP|J-POP|飛行艇|King Gnu||68135
 J-POP|J-POP|Wherever you are|ONE OK ROCK||27675
-J-POP|J-POP|紅|X JAPAN||6512
 J-POP|J-POP|瞳をとじて|平井堅||25765
 J-POP|J-POP|LOVE LOVE LOVE|DREAMS COME TRUE||25794
-J-POP|J-POP|CAN YOU CELEBRATE?|安室奈美恵
-J-POP|J-POP|SEASONS|浜崎あゆみ||6938
 J-POP|J-POP|さくらんぼ|大塚愛||25752
 J-POP|J-POP|ポリリズム|Perfume||27207
 J-POP|J-POP|恋するフォーチュンクッキー|AKB48||27465
@@ -1429,14 +1404,9 @@ R&B|국내 R&B|Nothing Better|정엽|||||C
 팝송|신나는 팝|Sweet but Psycho|Ava Max|||||U
 팝송|감성 팝|Ordinary|Alex Warren|N||||C
 J-POP|J-POP|Flamingo|米津玄師||28983
-J-POP|J-POP|まつり|藤井風||68956
 J-POP|J-POP|ヒロイン|back number||27762
 J-POP|J-POP|ドラマツルギー|Eve||28805
-J-POP|J-POP|Laughter|Official髭男dism||68261
 J-POP|J-POP|僕のこと|Mrs. GREEN APPLE||68248
-J-POP|J-POP|ロビンソン|スピッツ||25401
-J-POP|J-POP|Plastic Love|竹内まりや
-J-POP|J-POP|クリスマス・イブ|山下達郎||6675
 J-POP|J-POP|群青日和|東京事変||25899
 발라드|여자 발라드|해바라기|가비엔제이|||||C
 발라드|여자 발라드|그러고도 남자야|가비엔제이|||||C
@@ -2080,8 +2050,6 @@ K-POP|보이그룹|We Up|비스트||38644|||U
 K-POP|보이그룹|History|비스트||38751|||C
 K-POP|보이그룹|넌 감동이야|BTOB||39125|||U
 K-POP|보이그룹|WELCOME BACK|iKON(아이콘)||46781|||U
-J-POP|J-POP|夏の影(キリン '午後の紅茶' CM)|Mrs. GREEN APPLE||52544
-J-POP|J-POP|光の街|back number||52545
 발라드|남자 발라드|그러나|10CM||53608|||C
 발라드|남자 발라드|당신과는 천천히|장범준||53704|||C
 발라드|여자 발라드|진심이 담긴 노래 (True Song)|케이시||53735|||C
@@ -2351,305 +2319,152 @@ K-POP|솔로|앨리샤(ALICIA)|IU||80973
 발라드|남자 발라드|그럴까(Can it be)(뮤지컬'웃는남자'OST)|박효신||82053|||C
 발라드|듀엣·혼성|사랑이란(뮤지컬'어쩌면해피엔딩'OST)|정문성,전미도||82211|||C
 발라드|남자 발라드|Raise You Up(뮤지컬'킹키부츠'OST)|이석훈,김성규,박은태,최재림,강홍석||82429|||C
-J-POP|J-POP|スパイダ－|スピッツ||25006|스파이더|스핏츠 Spitz
-J-POP|J-POP|空も飛べるはず|スピッツ||25009|하늘도 날 수 있을 거야|스핏츠 Spitz
-J-POP|J-POP|愛が見えない|ZARD||25011|사랑이 보이지 않아
-J-POP|J-POP|JUICE|B'z||25012
 J-POP|애니 OST|Diary(未来日記 OST)|SEKAI NO OWARI||25014|(미래일기 OST)|세카이노 오와리
-J-POP|J-POP|もう探さない|ZARD||25015|이제 찾지 않을게
 J-POP|J-POP|Body Feels Exit|安室奈美恵||25023||아무로 나미에
-J-POP|J-POP|ひとひらの自由|GLAY||25024|한 조각의 자유
-J-POP|J-POP|眞夜中は純潔|椎名林檎||25025|한밤중은 순결|시이나 링고
-J-POP|J-POP|君のために僕がいる|嵐||25029|너를 위해 내가 있어|아라시
-J-POP|J-POP|MERMAID|GLAY||25030
 J-POP|애니 OST|六幻(東京リベンジャーズ OST)|林勇||25031|육환|하야시 유우 도쿄리벤저스 OST
-J-POP|J-POP|Endless sorrow|浜崎あゆみ||25036||하마사키 아유미
-J-POP|J-POP|LOVE 2000|安室奈美惠||25041||아무로 나미에
-J-POP|J-POP|初 戀|aiko||25043|첫사랑|아이코
 J-POP|J-POP|ロージー|aiko||25045|로지|아이코
-J-POP|J-POP|M|浜崎あゆみ||25047||하마사키 아유미
 J-POP|J-POP|I love you|尾崎豊||25049||오자키 유타카
 J-POP|J-POP|心を開いて|ZARD||25071|마음을 열고
-J-POP|J-POP|In my arms tonight|ZARD||25075
-J-POP|J-POP|Evolution|浜崎あゆみ||25081||하마사키 아유미
 J-POP|J-POP|恋愛レボリューション21|モーニング娘。||25086|연애 레볼루션 21|모닝구 무스메
 J-POP|J-POP|Please smile again|安室奈美恵||25097||아무로 나미에
-J-POP|J-POP|HORIZON|嵐||25099||아라시
-J-POP|J-POP|Fighting spirit|GLAY||25104
-J-POP|J-POP|Special thanks|GLAY||25110
 J-POP|애니 OST|この世界のどこかで(スレイヤーズ TRY OST)|桑島法子||25111|이 세상 어딘가에서|쿠와시마 호우코 슬레이어즈 TRY OST
-J-POP|J-POP|sunrise日本|嵐||25117|sunrise 일본|아라시
 J-POP|애니 OST|深い森(犬夜叉 ED)|Do As Infinity||25122|깊은 숲|이누야샤 ED
 J-POP|J-POP|Surreal|浜崎あゆみ||25123||하마사키 아유미
-J-POP|J-POP|戀のダンスサイト|モーニング娘。||25125|사랑의 댄스 사이트|모닝구 무스메
-J-POP|J-POP|Traveling|宇多田ヒカル||25127||우타다 히카루
-J-POP|J-POP|I wish|モーニング娘。||25130||모-닝구 무스메
 J-POP|J-POP|天体観測|BUMP OF CHICKEN||25138|천체관측|범프 오브 치킨 Bump of Chicken
-J-POP|애니 OST|DAN DAN 心魅かれてく(ドラゴンボールGT OP)|FIELD OF VIEW||25139|DAN DAN 마음에 끌려가|드래곤볼GT OP
-J-POP|J-POP|Blowin'|B'z||25145
-J-POP|J-POP|遠い星を數えて|ZARD||25150|머나먼 별을 헤아리며
 J-POP|J-POP|Ｎever ever|浜崎あゆみ||25151||하마사키 아유미
-J-POP|J-POP|Forget me not|尾崎豊||25161||오자키 유타카
-J-POP|J-POP|I WILL|安室奈美惠||25169||아무로 나미에
-J-POP|J-POP|そうだ！We're ALIVE|モーニング娘。||25180|그래! We're ALIVE|모-닝구 무스메
 J-POP|애니 OST|Heart of sword∼夜明け前∼(るろうに剣心 ED)|T.M.Revolution||25187|Heart of sword ~동트기 전~|바람의검심 3기 ED
-J-POP|J-POP|Wait & See∼リスク∼|宇多田ヒカル||25188|Wait & See ～리스크～|우타다 히카루
-J-POP|J-POP|光|宇多田ヒカル||25191|빛|우타다 히카루
-J-POP|J-POP|とまどい|GLAY||25201|망설임
-J-POP|J-POP|Think of me|安室奈美惠||25203||아무로 나미에
-J-POP|J-POP|HAPPINESS|GLAY||25204
-J-POP|J-POP|ギブス|椎名林檎||25207|깁스|시이나 링고
-J-POP|J-POP|Way of Difference|GLAY||25210
-J-POP|J-POP|For you|宇多田ヒカル||25217||우타다 히카루
 J-POP|J-POP|Get U're Dream|ZARD||25218
-J-POP|J-POP|花 火|aiko||25220|불꽃놀이|아이코
-J-POP|J-POP|Love Phantom|B'z||25222
 J-POP|애니 OST|ギリギリ chop(名探偵コナン OP)|B'z||25235|아슬아슬 chop|명탐정코난 6기 OP
-J-POP|J-POP|Pure Soul|GLAY||25237
 J-POP|애니 OST|鋼の救世主(スーパーロボット大戦α外伝OST)|JAM Project||25238|강철의 구세주|슈퍼로봇대전알파외전OST
 J-POP|J-POP|Good Day|ZARD||25241
-J-POP|J-POP|あなたを感じていたい|ZARD||25244|너를 느끼고 싶어
 J-POP|애니 OST|指輪(エスカフローネOST)|坂本真綾||25245|반지|사카모토 마아야
-J-POP|J-POP|Daybreak|浜崎あゆみ||25250||하마사키 아유미
 J-POP|애니 OST|勇者王誕生(勇者王ガオガイガー OP)|遠藤正明||25255|용자왕 탄생|엔도오 마사아키 용자왕 가오가이거 OP
 J-POP|J-POP|プラチナ(カードキャプターさくら OP)|坂本真綾||25256|플라티나|사카모토 마아야
-J-POP|J-POP|Free and easy|浜崎あゆみ||25260||하마사키 아유미
-J-POP|애니 OST|誓いのエスペロス(Apocripha/0 OP)|河合英里||25264|맹세의 에스페로스|카와이 에이리 아포크리파 제로 OP
 J-POP|애니 OST|嵐の中で輝いて(機動戦士ガンダム第08MS小隊 OP)|米倉千尋||25265|폭풍 속에서 빛나며|요네쿠라 치히로 기동전사건담 제08MS소대 OP
-J-POP|J-POP|Mr. Moonlight ~愛のビックバンド~|モーニング娘。||25270|Mr. Moonlight ~사랑의 빅 밴드~|모닝구 무스메
 J-POP|J-POP|ボーイフレンド|aiko||25271|보이프렌드|아이코
-J-POP|J-POP|好きなように踊りたいの|ZARD||25272|좋을 대로 춤추고 싶어
 J-POP|J-POP|a walk in the park|安室奈美恵||25279||아무로 나미에
-J-POP|J-POP|愛のままにわがままに 僕は君だけを傷つけない|B'z||25286|사랑하는 그대로 제멋대로 나는 너만은 상처입히지 않아
 J-POP|J-POP|Don't wanna cry|安室奈美恵||25292||아무로 나미에
-J-POP|J-POP|SAKURA ドロップス|宇多田ヒカル||25294|SAKURA 드롭스|우타다 히카루
 J-POP|J-POP|ヘミソフィア(ラーゼフォン OP)|坂本真綾||25297|헤미스피어|사카모토 마아야
-J-POP|J-POP|嫉妬 KURID/PHANTOM　mix|GLAY||25300|질투 KURID/PHANTOM mix
 J-POP|애니 OST|しずく(GTO ED)|奥田美和子||25305|물방울|오쿠다 미와코 GTO 2기 ED
-J-POP|J-POP|熱き鼓動の果て|B'z||25306|뜨거운 고동의 끝
-J-POP|J-POP|夢遊病|GLAY||25307|몽유병
-J-POP|애니 OST|Soul Of Rebirth ~時代の鼓動になれ~(新世紀GPXサイバーフォーミュラSIN OST)|影山ヒロノブ||25313|Soul Of Rebirth ~시대의 고동이 되어라~|카게야마 히로노부 신세기GPX사이버포뮬러SIN OST
-J-POP|J-POP|Ready, Go!|ZARD||25316
 J-POP|애니 OST|夕空の紙飛行機(はじめの一歩 ED)|モリナオヤ||25317|저녁하늘의 종이비행기|모리나오야 더파이팅 ED
-J-POP|애니 OST|にんじんとグリグリ(魔動王グランゾートOST)|林原めぐみ||25318|당근과 구리구리|하야시바라 메구미
-J-POP|J-POP|SWEET 19 BLUES|安室奈美惠||25321||아무로 나미에
-J-POP|J-POP|K|BUMP OF CHICKEN||25322||범프 오브 치킨 Bump of Chicken
 J-POP|애니 OST|遠くまで(バンパイアハンターD ED)|Do As Infinity||25323|멀리까지|뱀파이어헌터D ED
-J-POP|J-POP|ビリビリクラッシュメン|GLAY||25325|삐리삐리 크래시 맨
 J-POP|J-POP|I am...|浜崎あゆみ||25329||하마사키 아유미
-J-POP|J-POP|Do it! Now|モーニング娘。||25341||모-닝구 무스메
-J-POP|J-POP|さわやかな君の気持ち|ZARD||25345|상쾌한 너의 기분
 J-POP|보컬로이드·버튜버|眠れぬ夜は君のせい|MISIA||25351|잠 못 드는 밤은 너 때문
-J-POP|J-POP|歌舞伎町の女王|椎名林檎||25357|카부키쵸의 여왕|시이나 링고
-J-POP|J-POP|太陽のSEASON|安室奈美惠||25358|태양의 SEASON|아무로 나미에
-J-POP|J-POP|台風ジェネレーション|嵐||25359|태풍 제너레이션|아라시
-J-POP|애니 OST|まほろDEまんぼー(まほろまてぃっく ED)|Trio matic||25364|마호로데만보|마호로매틱 ED
-J-POP|애니 OST|情熱(東京アンダーグラウンド OP)|[iksi:d]||25370|정열|도쿄언더그라운드 OP
-J-POP|애니 OST|天使のゆびきり(彼氏彼女の事情 OP)|福田舞||25371|천사의 약속|후쿠다 마이 그남자그여자의사정 OP
-J-POP|애니 OST|御旗のもとに(サクラ大戦3 OP)|巴里華撃団||25372|깃발 아래에|파리 카게키단 사쿠라대전3 OP
-J-POP|애니 OST|ガッチャマンの歌(科学忍者隊ガッチャマン ED)|子門真人||25373|갓챠맨의 노래|시몬 마사토 독수리오형제 ED
-J-POP|애니 OST|BEYOND THE TIME ~メビウスの宇宙を越えて~(新機動戦士ガンダム逆襲のシャア ED)|T. M Network||25374|BEYOND THE TIME ~뫼비우스의 우주를 넘어서~|신기동전사건담 역습의샤아 ED
 J-POP|J-POP|Independent|浜崎あゆみ||25376||하마사키 아유미
 J-POP|J-POP|またここであいましょう|GLAY||25377|또 여기서 만나요
 J-POP|J-POP|WILL|中島美嘉||25379||나카시마 미카
-J-POP|J-POP|Did U|安室奈美惠||25381||아무로 나미에
-J-POP|애니 OST|少女の頃に戻ったみたいに(劇場版名探偵コナン OST)|ZARD||25382|소녀였을 적으로 돌아간 듯이|극장판 명탐정코난 2기 OST
 J-POP|J-POP|天使のため息|竹内まりや||25383|천사의 한숨|타케우치 마리야
 J-POP|J-POP|ここにいるぜぇ!|モーニング娘。||25384|여기 있어!|모-닝구 무스메
 J-POP|J-POP|Voyage|浜崎あゆみ||25385||하마사키 아유미
-J-POP|J-POP|あした|aiko||25386|내일|아이코
-J-POP|애니 OST|ゲッターロボ!(ゲッターロボG OP)|ささきいさお||25395|겟타로보!|사사키 이사오 겟타로보G OP
-J-POP|J-POP|クリスマス タイム|ZARD||25398|크리스마스 타임
 J-POP|애니 OST|真実の詩(犬夜叉 ED)|Do As Infinity||25412|진실의 시|이누야샤 5기 ED
-J-POP|애니 OST|あの日に...(電影少女 ED)|木村真紀||25413|그날에…|키무라 마키 전영소녀 ED
-J-POP|J-POP|PIKA☆NCHI|嵐||25417||아라시
-J-POP|J-POP|Just believe in love|ZARD||25419
-J-POP|J-POP|BAD COMMUNICATION|B'z||25421
-J-POP|애니 OST|光の中へ(天空のエスカフローネOST)|坂本真綾||25426|빛 속으로|사카모토 마아야
-J-POP|J-POP|Chase the Chance|安室奈美惠||25427||아무로 나미에
 J-POP|J-POP|おやすみなさい|aiko||25429|안녕히 주무세요|아이코
-J-POP|J-POP|Monochrome|浜崎あゆみ||25431||하마사키 아유미
-J-POP|애니 OST|マクロス(超時空要塞マクロス OP)|藤原誠||25436|마크로스|후지와라마코토 초시공요새 마크로스 OP
 J-POP|애니 OST|あんなに一緒だったのに(機動戦士ガンダムSEED ED)|see-saw||25437|그토록 함께였는데|기동전사건담SEED ED
 J-POP|J-POP|Wishing on the same star|安室奈美恵||25439||아무로 나미에
 J-POP|J-POP|COLORS|宇多田ヒカル||25453||우타다 히카루
 J-POP|J-POP|スノースマイル|BUMP OF CHICKEN||25461|스노우 스마일|범프 오브 치킨 Bump of Chicken
-J-POP|애니 OST|もっと!モット!ときめき(ときめきメモリアル OP)|金月真美||25468|더! 모토! 두근거림|킨게츠 마미 토키메키메모리얼 OP
-J-POP|J-POP|とまどいながら|嵐||25474|망설이면서|아라시
-J-POP|애니 OST|サヨナラ(最終兵器彼女 ED)|谷戸由李亜||25477|사요나라|야토 유리아 최종병기그녀 ED
 J-POP|J-POP|モーニング娘。の ひょっこりひょうたん島|モーニング娘。||25480||모닝구 무스메
-J-POP|J-POP|いつか|GLAY||25483|언젠가
 J-POP|애니 OST|嘆きのロザリオ(超重神グラヴィオン OP)|JAM Project||25485|한탄의 로자리오|초중신그라비온 OP
 J-POP|J-POP|約束はいらない(天空のエスカフローネ OP)|坂本真綾||25494|약속은 필요 없어|사카모토 마아야
 J-POP|J-POP|罪と罰|椎名林檎||25497|죄와 벌|시이나 링고
-J-POP|J-POP|Real me|浜崎あゆみ||25501||하마사키 아유미
 J-POP|J-POP|いつかの メリークリスマス|B'z||25503|언젠가의 메리 크리스마스
 J-POP|애니 OST|sailing day(ワンピース OST)|BUMP OF CHICKEN||25504|(원피스OST)|범프 오브 치킨 Bump of Chicken
 J-POP|J-POP|gravity(WOLF'S RAIN ED)|坂本真綾||25507||사카모토 마아야
 J-POP|애니 OST|Time after time ~花舞う街で~(名探偵コナンOST)|倉木麻衣||25509|Time after time ~꽃이 흩날리는 거리에서~|쿠라키 마이 명탐정코난 OST
-J-POP|J-POP|shine more|安室奈美惠||25515||아무로 나미에
 J-POP|J-POP|As for one day|モーニング娘。||25516||모-닝구 무스메
-J-POP|애니 OST|Hey You!! ~失ってはならないもの~(東京アンダーグラウンド OP)|[iksi:d]||25535|Hey You!! ~잃어서는 안 될 것~|도쿄언더그라운드 OP
 J-POP|애니 OST|卒業~さよならは 明日のために~!(犬夜叉 OST)|タッキー＆翼||25537|졸업 ~사요나라는 내일을 위해~!|탁키&츠바사 タッキー&翼 이누야샤 OST
-J-POP|J-POP|IT'S SHOWTIME|B'z||25538
 J-POP|애니 OST|風のららら(名探偵コナンOST)|倉木麻衣||25539|바람의 라라라|쿠라키 마이 명탐정코난OST
 J-POP|J-POP|ふるさと|モーニング娘。||25547|고향|모-닝구 무스메
 J-POP|애니 OST|まぼろし(シスタープリンセス Re Pure OP)|can/goo||25550|환영|시스터프린세스Re Pure OP
 J-POP|J-POP|End roll|浜崎あゆみ||25551||하마사키 아유미
-J-POP|J-POP|感謝カンゲキ雨嵐|嵐||25553|감사 감격 비바람|아라시
 J-POP|J-POP|DISTANCE|宇多田ヒカル||25563||우타다 히카루
-J-POP|애니 OST|熱風！疾風！サイバスター(スーパーロボット大戦α外伝 OST)|水木一郎,MIO,影山ヒロノブ||25567|열풍! 질풍! 사이바스터|미즈키 이치로,MIO,카게야마 히로노부 슈퍼로봇대전 알파외전OST
-J-POP|애니 OST|青い瞳(天空のエスカフローネOST)|坂本真綾||25573|푸른 눈동자|사카모토 마아야
 J-POP|J-POP|STARS|中島美嘉||25575||나카시마 미카
-J-POP|J-POP|Greatful days|浜崎あゆみ||25579||하마사키 아유미
 J-POP|J-POP|シャボン玉|モーニング娘。||25582|비눗방울|모닝구 무스메
 J-POP|J-POP|茎 STEM|椎名林檎||25583|줄기|시이나 링고
 J-POP|J-POP|FIND THE WAY(機動戦士ガンダムSEED ED)|中島美嘉||25593|(기동전사건담SEED DESTINY ED)|나카시마 미카
 J-POP|J-POP|奇跡の海(ロードス島戦記 OP)|坂本真綾||25595|기적의 바다|사카모토 마아야
-J-POP|J-POP|野性のENERGY|B'z||25596|야성의 ENERGY
 J-POP|애니 OST|風になる(猫の恩返し OST)|つじあやの||25603|바람이 되어|츠지 아야노 고양이의 보은 OST
-J-POP|애니 OST|言葉より大切なもの(ドラマ'Stand Up!' OST)|嵐||25604|말보다 소중한 것|아라시 드라마'스탠드업!' OST
 J-POP|J-POP|tune the rainbow(ラーゼフォン多元変奏曲 主題歌)|坂本真綾||25605|(라제폰 교향변주곡 주제가)|사카모토 마아야
-J-POP|J-POP|蝶々結び|aiko||25609|나비 매듭|아이코
-J-POP|보컬로이드·버튜버|果てなく続くストーリー|MISIA||25621|끝없이 이어지는 스토리
-J-POP|애니 OST|愛,おぼえていますか(マクロス OST)|飯島真理||25633|사랑, 기억하고 있나요|이이지마 마리 마크로스OST
-J-POP|J-POP|SO CRAZY|安室奈美惠||25637||아무로 나미에
 J-POP|J-POP|A Song for XX|浜崎あゆみ||25638||하마사키 아유미
 J-POP|J-POP|BEAUTIFUL DREAMER|GLAY||25639
 J-POP|애니 OST|ひとりぼっちのハブラシ(ムコ殿 OST)|桜庭裕一郎 TOKIO||25640|혼자만의 칫솔|사쿠라바 유우이치로오 TOKIO 무코도노 OST
 J-POP|애니 OST|枯れない花(フルメタル・パニック ED)|下川みくに||25642|시들지 않는 꽃|시모카와 미쿠니 풀메탈패닉 ED
 J-POP|J-POP|GO Girl ~恋のヴィクトリー~|モーニング娘。||25651|GO Girl ~사랑의 빅토리~|모닝구 무스메
-J-POP|애니 OST|不思議の国の スィートミント(魔法のエンジェルスイートミントOP)|笠原弘子||25664|이상한 나라의 스위트민트|카사하라 히로코 뾰로롱 꼬마마녀 OP
-J-POP|J-POP|ハダシの未来|嵐||25667|맨발의 미래|아라시
 J-POP|J-POP|No way to say|浜崎あゆみ||25670||하마사키 아유미
-J-POP|애니 OST|純(魁!! クロマティ高校 OP)|吉田拓郎||25673|쥰|요시다 타쿠로오 사키가케!! 크로마티 고교 OP
 J-POP|애니 OST|それが, 愛でしょう(フルメタルパニック ふもっふ OP)|下川みくに||25676|그것이, 사랑이지|시모카와 미쿠니 풀메탈패닉 후못후 OP
-J-POP|애니 OST|永遠の扉(機動戦士ガンダム第08MS小隊 OST)|米倉千尋||25677|영원의 문|요네쿠라 치히로 기동전사 건담 제MS08소대OST
-J-POP|J-POP|Never Forget|モーニング娘。||25679||모-닝구 무스메
 J-POP|J-POP|ラフ・メイカー|BUMP OF CHICKEN||25682|러프 메이커|범프 오브 치킨 Bump of Chicken
-J-POP|J-POP|17|椎名林檎||25686||시이나 링고
-J-POP|J-POP|PIKA☆☆NCHI DOUBLE|嵐||25693||아라시
-J-POP|보컬로이드·버튜버|飛び方を忘れた小さな鳥|MISIA||25705|날아가는 법을 잊은 작은 새
 J-POP|J-POP|Four Seasons(犬夜叉 主題歌)|安室奈美恵||25709||아무로 나미에
 J-POP|애니 OST|翼はPleasure Line(クロノクルセイド OP)|栗林みな実||25710|날개는 Pleasure Line|쿠리바야시 미나미 크루노 크루세이드 OP
 J-POP|애니 OST|瞳の中の迷宮(ヤミと帽子と本の旅人 OP)|嘉陽愛子||25711|눈동자 속의 미궁|카요우 아이코 야미와모자와책의여행자 OP
 J-POP|애니 OST|扉の向こうへ(鋼の錬金術師 ED)|YeLLOW Generation||25712|문 너머로|강철의연금술사 ED
 J-POP|J-POP|愛あらば IT'S ALL RIGHT|モーニング娘。||25713|사랑이 있다면 IT'S ALL RIGHT|모-닝구 무스메
 J-POP|애니 OST|コンディション グリーン(機動警察パトレイバー OP)|笠原弘子||25717|컨디션 그린|카사하라 히로코 기동경찰패트레이버 2기 OP
-J-POP|애니 OST|恋のマホウ(まぶらほ OP)|ICHIKO||25719|사랑의 마법|마부라호 OP
 J-POP|J-POP|ハルジオン|BUMP OF CHICKEN||25723|봄망초|범프 오브 치킨 Bump of Chicken
-J-POP|보컬로이드·버튜버|心ひとつ|MISIA||25726|마음 하나
 J-POP|J-POP|Moments(AYU READY ED)|浜崎あゆみ||25734||하마사키 아유미
 J-POP|J-POP|えりあし|aiko||25738|목덜미|아이코
 J-POP|애니 OST|心晴れて夜も明けて(十兵衛ちゃん2~シベリア柳生の逆襲 OST)|堀江由衣||25755|마음 개고 밤도 밝아서|호리에 유이 쥬베짱2~시베리아야규의역습OST
 J-POP|애니 OST|おジャ魔女カーニバル!!(おジャ魔女どれみ OP)|MAHO堂||25756|오자마녀 카니발!!|마호도우 꼬마마법사도레미 1기 OP
-J-POP|애니 OST|ハッスルマッスル (HUTLE MUSCLE)(キン肉マンII世 OP)|河野陽吾||25761|허슬 머슬|코노 요고 근육맨 2세 OP
-J-POP|J-POP|BANZAI|B'z||25762
-J-POP|J-POP|かばん|aiko||25764|가방|아이코
-J-POP|J-POP|ALARM|安室奈美惠||25772||아무로 나미에
 J-POP|J-POP|りんごのうた|椎名林檎||25781|사과의 노래|시이나 링고
-J-POP|보컬로이드·버튜버|天使|KOKIA||25782|천사
 J-POP|J-POP|愛してる|中島美嘉||25793|사랑해|나카시마 미카
 J-POP|J-POP|時の雫|GLAY||25799|시간의 물방울
 J-POP|J-POP|Because of You|浜崎あゆみ||25807||하마사키 아유미
-J-POP|애니 OST|いくつかの空(着信アリ OST)|柴咲コウ||25811|몇 개의 하늘|시바사키 코우 착신아리 OST
 J-POP|애니 OST|カサブタ(金色のガッシュベル!! OP)|千綿ヒデノリ||25812|딱지|치와타 히데노리 금색의갓슈벨!! 1기 OP
-J-POP|J-POP|リプレイマシン-CUSTOM-(Memories off~想い出にかわる君 OP)|水樹奈々||25814|리플레이 머신 -custom-|미즈키 나나
-J-POP|애니 OST|四季ノ唄(サムライチャンプルー ED)|MINMI||25815|사계의 노래|사무라이 참프루 ED
 J-POP|J-POP|女子かしまし物語|モーニング娘。||25816|여자 시끌시끌 이야기|모-닝구 무스메
-J-POP|보컬로이드·버튜버|夢がチカラ|KOKIA||25818|꿈이 힘
-J-POP|J-POP|Happy Days|大塚愛||25820||오오츠카 아이
-J-POP|J-POP|ALL FOR YOU|安室奈美惠||25828||아무로 나미에
 J-POP|J-POP|INSPIRE|浜崎あゆみ||25829||하마사키 아유미
-J-POP|J-POP|Say Yeah! ～もっとミラクルナイト～|モーニング娘。||25831|Say Yeah! ~더욱 미라클 나이트~|모닝구 무스메
-J-POP|J-POP|瞳の中のGalaxy|嵐||25840|눈동자 속의 Galaxy|아라시
 J-POP|애니 OST|果てしなく遠い空に(今日からマ王！OP)|THE STAND UP||25841|끝없이 먼 하늘에|오늘부터 마왕! OP
 J-POP|애니 OST|キューティーハニー(キューティーハニ OP)|倖田來未||25843|큐티 하니|코우다 쿠미 큐티하니 OP
 J-POP|J-POP|モーニングコーヒー|モーニング娘。||25846|모닝 커피|모-닝구 무스메
-J-POP|J-POP|ARIGATO|B'z||25848
-J-POP|J-POP|Runaway Runaway|GLAY||25853
 J-POP|J-POP|オンリーロンリー グローリー|BUMP OF CHICKEN||25855|온리 론리 글로리|범프 오브 치킨 Bump of Chicken
 J-POP|J-POP|CAROLS|浜崎あゆみ||25860||하마사키 아유미
-J-POP|J-POP|Blue Jean|GLAY||25861
 J-POP|J-POP|花風|aiko||25862|꽃바람|아이코
 J-POP|애니 OST|冷たい海(名探偵コナン ED)|倉木麻衣||25863|차가운 바다|쿠라키 마이 명탐정코난 ED
 J-POP|J-POP|浪漫～MY DEAR BOY～|モーニング娘。||25867|낭만 ~MY DEAR BOY~|모닝구 무스메
 J-POP|J-POP|Calling|B'z||25870
 J-POP|J-POP|甘えんぼ|大塚愛||25873|응석꾸러기|오오츠카 아이
-J-POP|J-POP|LEGEND|中島美嘉||25883||나카시마 미카
-J-POP|J-POP|GIRL TALK|安室奈美惠||25886||아무로 나미에
 J-POP|애니 OST|Ignited-イグナイテッド-(機動戦士ガンダムSEED OP)|T.M.Revolution||25887|Ignited -이그나이티드-|건담 SEED DESTINY OP
 J-POP|애니 OST|約束(Beautiful Days OST)|Zero||25889|약속
 J-POP|J-POP|火の鳥(火の鳥 ED)|中島美嘉||25891|불새|나카시마 미카
 J-POP|J-POP|涙が止まらない放課後|モーニング娘。||25895|눈물이 멈추지 않는 방과후|모-닝구 무스메
 J-POP|애니 OST|ゆずれない願い(魔法騎士レイアース OP)|田村直美||25902|양보할 수 없는 소원|타무라 나오미 마법기사 레이어스 OP
-J-POP|애니 OST|ギャラクシー★Bang! Bang!(ギャラクシーエンジェルX OP)|エンジェル隊||25905|갤럭시★Bang! Bang!|엔졔루타이 갤럭시 엔젤 1기 OP
 J-POP|애니 OST|哀戦士(機動戦士ガンダムⅡ OST)|井上大輔||25909|슬픈 전사|이노우에 다이스케 기동전사건담Ⅱ OST
-J-POP|J-POP|遥か|スピッツ||25912|아득히|스핏츠 Spitz
 J-POP|J-POP|大好きだよ。|大塚愛||25922|정말 좋아해.|오오츠카 아이
 J-POP|J-POP|遭難|東京事変||25923|조난|도쿄지헨
-J-POP|J-POP|ガラスのブルース|BUMP OF CHICKEN||25926|유리의 블루스|범프 오브 치킨 Bump of Chicken
-J-POP|애니 OST|ふられ気分でRock'n Roll(せんせいのお時間 ED)|DROPS||25932|차인 기분으로 Rock'n Roll|선생님의시간 ED
 J-POP|애니 OST|ココロオドル(SDガンダムフォース ED)|nobodyknows+||25933|코코로 오도루|SD건담포스 ED
-J-POP|애니 OST|合神！ゴッドグラヴィオン(超重神グラヴィオンOST)|JAM Project(Feat.遠藤正明)||25937|합신! 갓 그라비온|(Feat.엔도 마사아키) 초중신 그라비온OST
-J-POP|애니 OST|時を越えて(スーパーロボット大戦 OST)|水木一郎,MIO,影山ヒロノブ||25938|시간을 넘어서|미즈키 이치로,MIO,카게야마 히로노부 슈퍼로봇대전OST
 J-POP|애니 OST|月迷風影(十二国記 ED)|有坂美香||25939|월미풍영|아리사카 미카 십이국기 ED
 J-POP|J-POP|THE マンパワー!!!|モーニング娘。||25940|THE 맨파워!!!|모-닝구 무스메
-J-POP|J-POP|三国駅|aiko||25943|미쿠니역|아이코
 J-POP|J-POP|innocent starter(魔法少女リリカルなのは OP)|水樹奈々||25944|(마법소녀리리칼나노하 OP)|미즈키 나나
 J-POP|J-POP|愛のバクダン|B'z||25950|사랑의 폭탄
-J-POP|애니 OST|アイスクリイム(成恵の世界 ED)|千葉紗子||25951|아이스크림|치바 사에코 나루에의세계 ED
-J-POP|J-POP|入水願い|東京事変||25955|입수 소망|도쿄지헨
-J-POP|J-POP|独占欲|モーニング娘。||25960|독점욕|모-닝구 무스메
 J-POP|애니 OST|オンナのコ オトコのコ(スクールランブル ED)|小倉優子||25962|여자아이 남자아이|오구라 유코 스쿨럼블 ED
-J-POP|J-POP|サクラ咲ケ|嵐||25964|벚꽃 피어라|아라시
-J-POP|애니 OST|遙か, 君のもとへ...(遙かなる時空の中で～八葉抄～OP)|関智一,高橋直純,宮田幸孝||25966|아득히, 그대의 곁으로...|세키토모카즈,타카하시나오즈미,미야타코우키 머나먼 시공 속에서~팔엽초~ OP
 J-POP|J-POP|STEP you|浜崎あゆみ||25974||하마사키 아유미
 J-POP|J-POP|大阪恋の歌|モーニング娘。||25976|오사카 사랑의 노래|모닝구 무스메
 J-POP|애니 OST|センチメンタル(美鳥の日々 OP)|CooRie||25979|센티멘탈|미도리의나날 OP
-J-POP|J-POP|Want me, want me|安室奈美惠||25983||아무로 나미에
-J-POP|애니 OST|さよならソリティア(クロノクルセイド ED)|千葉紗子||25987|안녕 솔리테어|치바 사에코 크로노 크루세이드 ED
-J-POP|J-POP|STOP THE MUSIC|安室奈美惠||26002||아무로 나미에
 J-POP|J-POP|ループ(ツバサ・クロニクル ED)|坂本真綾||26006|루프|사카모토 마아야
 J-POP|애니 OST|チチをもげ!(金色のガッシュベル!! OST)|パルコ・フォルゴレ(高橋広樹)||26007|젖꼭지를 비틀어!|파루코 포루고레(다카하시 히로키) 금색의갓슈벨OST
 J-POP|J-POP|SMILY|大塚愛||26010||오오츠카 아이
-J-POP|J-POP|Blue|嵐||26016||아라시
 J-POP|J-POP|キラキラ|aiko||26018|반짝반짝|아이코
 J-POP|J-POP|OCEAN|B'z||26021
-J-POP|J-POP|愛妻家の朝食|椎名林檎||26023|애처가의 아침식사|시이나 링고
 J-POP|애니 OST|恋せよ女の子(極上生徒会 OP)|田村ゆかり||26025|사랑하라 여자아이|타무라유카리 극상생도회 OP
 J-POP|J-POP|アルエ|BUMP OF CHICKEN||26028|아루에|범프 오브 치킨 Bump of Chicken
 J-POP|J-POP|HEAVEN|浜崎あゆみ||26036||하마사키 아유미
 J-POP|애니 OST|創聖のアクエリオン(創聖のアクエリオン OP)|AKINO||26050|창성의 아쿠에리온|창성의아쿠에리온 OP
 J-POP|J-POP|プラネタリウム|大塚愛||26062|플라네타리움|오오츠카 아이
-J-POP|J-POP|ジュブナイル(月姫 OP)|ReoNa||26064|쥬브나일|레오나
 J-POP|J-POP|Missing|ELLEGARDEN||26068
 J-POP|J-POP|袖のキルト|ずっと真夜中でいいのに。||26094|소매의 퀼트|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
 J-POP|J-POP|修羅場|東京事変||26100|수라장|도쿄지헨
-J-POP|J-POP|直感2～逃した魚は大きいぞ！～|モーニング娘。||26101|직감 2 ~놓친 물고기는 크다고!~|모-닝구 무스메
-J-POP|J-POP|WISH|嵐||26109||아라시
 J-POP|애니 OST|南風(フルメタル・パニック!The Second Raid OP)|下川みくに||26111|남풍|시모카와 미쿠니 풀 메탈 패닉! 더 세컨드 레이드 OP
 J-POP|애니 OST|Meteor―ミーティア―(機動戦士ガンダムSEED)|T.M.Revolution||26113|Meteor -미티아-|기동전사건담SEED 삽입곡
-J-POP|J-POP|Supernova|BUMP OF CHICKEN||26116|supernova(슈퍼노바)|범프 오브 치킨 Bump of Chicken
 J-POP|J-POP|ETERNAL BLAZE(魔法少女リリカルなのはA's OP)|水樹奈々||26119||미즈키 나나
 J-POP|애니 OST|ハッピー☆マテリアル(魔法先生 ネギま! OP)|麻帆良学園中等部2-A||26121|해피☆머티리얼|마호라가쿠엔 중등부 2-A 마법선생네기마! OP
-J-POP|J-POP|White Light|安室奈美惠||26124||아무로 나미에
 J-POP|애니 OST|緋色の空(灼眼のシャナ OP)|川田まみ||26128|진홍의 하늘|카와다마미 작안의샤나 OP
 J-POP|애니 OST|桜(ドラマ'Ns'あおい' OST)|コブクロ||26129|벚꽃|코부쿠로 드라마'간호사 아오이' OST
 J-POP|애니 OST|ドラマチック(ハチミツとクローバー OP)|YUKI||26137|드라마틱|허니와클로버 OP
-J-POP|애니 OST|迷宮のプリズナー(スーパーロボット大戦OP)|JAM Project||26168|미궁의 프리즈너|슈퍼로봇대전 OP
 J-POP|J-POP|Keep Tryin'|宇多田ヒカル||26175||우타다 히카루
 J-POP|애니 OST|めざせポケモンマスター(ポケットモンスター OP)|Whiteberry||26178|포켓몬 마스터를 향해|포켓몬스터 OP
 J-POP|J-POP|SEXY BOY～そよ風に寄り添って～|モーニング娘。||26180|SEXY BOY ~산들바람에 다가서서~|모-닝구 무스메
 J-POP|애니 OST|静かな夜に(機動戦士ガンダムSEED OST)|田中理恵||26190|고요한 밤에|다나카 리에 기동전사건담SEED OST
 J-POP|J-POP|フレンジャー|大塚愛||26192|프렌저|오오츠카 아이
 J-POP|애니 OST|ふたりの場所(神無ノ鳥OP)|片霧烈火||26194|두 사람의 장소|카타키리 렛카 신무의새 OP
-J-POP|J-POP|きっと大丈夫|嵐||26198|분명 괜찮아|아라시
-J-POP|J-POP|CAN'T SLEEP, CAN'T EAT, I'M SICK|安室奈美恵||26201||아무로 나미에
 J-POP|J-POP|Ambitious!野心的でいいじゃん|モーニング娘。||26205|Ambitious! 야심적이어도 좋잖아|모-닝구 무스메
-J-POP|J-POP|BLUE BIRD|浜崎あゆみ||26206||하마사키 아유미
 J-POP|J-POP|HANABI(BLEACH ED)|いきものがかり||26208||이키모노가카리
-J-POP|J-POP|雲は白リンゴは赤|aiko||26214|구름은 흰색 사과는 빨간색|아이코
 J-POP|애니 OST|桜キッス(桜蘭高校ホスト部 OP)|河辺千恵子||26230|벚꽃 키스|카와베 치에코 오란고교호스트부 OP
 J-POP|J-POP|I remember you|YUI||26231||유이
 J-POP|J-POP|三日月|絢香||26233|초승달|아야카
@@ -2657,77 +2472,46 @@ J-POP|애니 OST|疾走(桜蘭高校ホスト部 ED)|LAST ALLIANCE||26238|질주
 J-POP|애니 OST|Lost My Music(涼宮ハルヒの憂鬱 OST)|涼宮ハルヒ(平野綾)||26241|(스즈미야하루히의우울OST)|히라노 아야
 J-POP|J-POP|恋愛写真|大塚愛||26250|연애사진|오오츠카 아이
 J-POP|J-POP|歩いてる|モーニング娘。||26251|걷고 있어|모-닝구 무스메
-J-POP|J-POP|君の好きなうた|UVERworld||26256|네가 좋아하는 노래
 J-POP|애니 OST|限界バトル(遊戯王デュエルモンスターズGX ED)|JAM Project||26257|한계 배틀|유희왕 듀얼몬스터즈GX ED
 J-POP|J-POP|涙のふるさと|BUMP OF CHICKEN||26259|눈물의 고향|범프 오브 치킨 Bump of Chicken
-J-POP|보컬로이드·버튜버|ヒトリジメ|GUMI||26265|독차지|구미 papiyon
-J-POP|J-POP|INDIGO BLUE LOVE|モーニング娘。||26284||모-닝구 무스메
 J-POP|애니 OST|夢想歌(うたわれるもの OP)|SUARA||26287|몽상가|우타와레루모노 OP
-J-POP|애니 OST|やさしさに包まれたなら(魔女の宅急便OST)|植村花菜||26288|부드러움에 감싸인다면|우에무라 카나 마녀배달부키키OST
 J-POP|애니 OST|しあわせの魔法(カードキャプターさくら OST)|丹下桜||26293|행복의 마법|탄게 사쿠라 카드캡터체리OST
 J-POP|애니 OST|最高の片想い(彩雲国物語 ED)|タイナカサチ||26294|최고의 짝사랑|타이나카사치 채운국이야기 ED
-J-POP|J-POP|もしも雪なら|DREAMS COME TRUE||26296|만약 눈이라면|드림스 컴 트루 Dreams Come True
-J-POP|J-POP|愛撫|中森明菜||26300|애무|나카모리 아키나
 J-POP|J-POP|ぼくはくま|宇多田ヒカル||26304|나는 곰|우타다 히카루
 J-POP|애니 OST|真っ赤な誓い(武装錬金 OP)|福山芳樹||26306|새빨간 맹세|후쿠야마 요시키 무장연금OP
 J-POP|애니 OST|この世の限り(錯乱 OST)|椎名林檎,椎名純平||26310|이 세상의 끝|시이나 링고
 J-POP|J-POP|Make A Wish|ELLEGARDEN||26316
 J-POP|J-POP|Rolling star(BLEACH OP)|YUI||26317||유이
-J-POP|J-POP|SUPER GENERATION|水樹奈々||26322||미즈키 나나
 J-POP|J-POP|D-tecno Life (BLEACH 2nd OP)|UVERworld||26327
-J-POP|J-POP|制服が邪魔をする|AKB48||26328|교복이 방해를 해|에케비포티에이
 J-POP|애니 OST|ありがとう(今日からマ王 ED)|BON'Z||26331|고마워|오늘부터마왕 ED
 J-POP|애니 OST|君にジュースを 買ってあげる(ケロロ軍曹乙 OP)|グループ魂||26332|너에게 주스를 사줄게|그룹 타마시이 케로로 중사 3기 OP
-J-POP|J-POP|恋ing|モーニング娘。||26333|사랑하는 중|모-닝구 무스메
 J-POP|애니 OST|手をつないで(獣王星 ED)|ユンナ||26335|손을 잡고|윤하 수왕성 ED
 J-POP|애니 OST|アタック! ギャグマンガ日和(ギャグマンガ日和 OP)|うえだゆうじ||26336|어택! 개그만화 보기 좋은 날|우에다 유우지 개그만화 보기 좋은날 OP
 J-POP|애니 OST|コッペリアの柩(NOIR OP)|ALI PROJECT||26340|코펠리아의 관|느와르 OP
 J-POP|애니 OST|あなたがいた森(Fate/stay night ED)|樹海||26348|당신이 있던 숲|쥬카이 Fate/stay night 1기 ED
-J-POP|J-POP|笑顔YESヌ-ド|モーニング娘。||26355|미소 YES 누드|모닝구 무스메
-J-POP|애니 OST|スケッチスイッチ(ひだまりスケッチ OP)|阿澄佳奈,水橋かおり,新谷良子,後藤邑子||26356|스케치 스위치|아스미 카나,미즈바시 카오리,신타니 료오코,고토우 유우코 히다마리 스케치 OP
-J-POP|애니 OST|アニメじゃない ~夢を忘れた古い地球人よ~(機動戦士ガンダムΖΖ OP)|新井正人||26358|애니메이션이 아니야 ~꿈을 잊은 옛 지구인이여~|기동전사 ZZ건담 OP
 J-POP|J-POP|何度でも|DREAMS COME TRUE||26360|몇 번이고|드림스 컴 트루 Dreams Come True
-J-POP|애니 OST|ヒカリへ(ワンピース OP)|The Baby Stars||26376|빛으로|원피스3기OP
 J-POP|애니 OST|モザイクカケラ(コードギアス 反逆のルルーシュ ED)|SunSet Swish||26377|모자이크 카케라|코드기어스반역의를르슈 2기 ED
-J-POP|애니 OST|ユーフォリア(ARIA The NATURAL OP)|牧野由依||26387|유포리아|마키노 유이 아리아 더 내츄럴 OP
 J-POP|J-POP|見えない星|中島美嘉||26388|보이지 않는 별|나카시마 미카
-J-POP|애니 OST|秘密基地(交響詩篇エウレカセブン ED)|高田梢枝||26392|비밀 기지|타카다 코즈에 교향시편 유레카 세븐 1기 ED
 J-POP|J-POP|JUSTICE TO BELIEVE(WILD ARMS the Vth Vanguard OP)|水樹奈々||26396||미즈키 나나
 J-POP|J-POP|カルマ(テイルズオブジアビズ 主題歌)|BUMP OF CHICKEN||26402|카르마|범프 오브 치킨 Bump of Chicken
 J-POP|J-POP|CHU-LIP|大塚愛||26412||오오츠카 아이
-J-POP|J-POP|Flavor Of Life|宇多田ヒカル||26417||우타다 히카루
-J-POP|애니 OST|メロスのように -LONELY WAY-(蒼き流星 STP レイズナ OP)|AIR MAIL from NAGASAKI||26421|메로스처럼 -LONELY WAY-|푸른유성 레이즈나 STP OP
-J-POP|J-POP|スカート,ひらり|AKB48||26434|스커트, 살랑|에케비포티에이
 J-POP|J-POP|素直なまま|中島美嘉||26435|순수한 그대로|나카시마 미카
 J-POP|애니 OST|蕾(ドラマ'東京タワー 〜オカンとボクと、時々、オトン〜'OST)|コブクロ||26436|꽃봉오리|코부쿠로 드라마'도쿄타워-엄마와 나, 때때로 아빠' OST
-J-POP|J-POP|FUNKY TOWN|安室奈美惠||26439||아무로 나미에
 J-POP|애니 OST|鏡の中(ウルトラマニアック OP)|can/goo||26445|거울 속|울트라매니악 OP
-J-POP|J-POP|高架線|ELLEGARDEN||26446|고가선
-J-POP|애니 OST|アフロ軍曹(ケロロ軍曹 ED)|ダンス☆マン||26447|아프로 군조|단스☆망 케로로 중사 ED
-J-POP|애니 OST|恋のミクル伝説(涼宮ハルヒの憂鬱 OST)|伴都美子||26452|사랑의 미쿠루 전설|반 토미코 스즈미야하루히의우울OST
-J-POP|애니 OST|ボクらの冒険(ヒカルの碁 ED)|Kids Alive||26453|우리들의 모험|히카루의바둑 ED
 J-POP|애니 OST|透明シェルター(ローゼンメイデン ED)|refio+霜月はるか||26454|투명 셸터|refio+시모츠키 하루카 로젠메이든 ED
 J-POP|애니 OST|こんなに近くで(のだめカンタビレ ED)|Crystal Kay||26458|이렇게 가까이서|노다메 칸타빌레 ED
-J-POP|J-POP|part of me|浜崎あゆみ||26464||하마사키 아유미
 J-POP|J-POP|SECRET AMBITION(魔法少女リリカルなのは StrikerS OP)|水樹奈々||26466|(마법소녀 리리컬 나노하 StrikerS OP)|미즈키 나나
-J-POP|애니 OST|第2ボタンの誓い(D.C.S.G.～ダ・カーポ セカンドグラデュエーション~ OP)|yozuca*||26471|두 번째 단추의 맹세|다카포 세컨드그레듀에이션 OP
-J-POP|J-POP|マメシバ(地球少女アルジュナ ED)|坂本真綾||26473|마메시바|사카모토 마아야
 J-POP|애니 OST|未来への咆哮(マブラヴ オルタネイティヴ トータル・イクリプス OP)|JAM Project(Feat.male 影山ヒロノブ 外)||26474|미래로의 포효|(Feat.male 카게야마 히로노부 외) 마브라브 얼터너티브 토탈 이클립스 OP
 J-POP|J-POP|悲しみトワイライト|モーニング娘。||26477|슬픔의 트와일라잇|모-닝구 무스메
-J-POP|애니 OST|THE GARDEN OF EVERYTHING(ラーゼフォン OST)|坂本真綾||26491|THE GARDEN OF EVERYTHING ～전기 로봇에 너를 데리고～|사카모토 마아야
-J-POP|J-POP|We can make it(バンビ～ノ! 主題歌)|嵐||26492||아라시
 J-POP|애니 OST|ドラマチック(おおきく振りかぶって OP)|Base Ball Bear||26495|드라마틱|크게 휘두르며 OP
 J-POP|애니 OST|明日晴れるかな(プロポーズ大作戦 OST)|桑田佳祐||26496|내일은 맑으려나|쿠와타 케이스케
-J-POP|애니 OST|星の在り処(英雄伝説6 OST)|う～み||26505|별의 소재지|우~미 영웅전설6 OST
 J-POP|애니 OST|修羅(銀魂 ED)|DOES||26507|수라|은혼5기 ED
 J-POP|J-POP|愛唄|GReeeeN||26508|사랑 노래|그린
 J-POP|J-POP|永遠の翼|B'z||26510|영원의 날개
-J-POP|J-POP|ALL HANDS TOGETHER|中島美嘉||26511||나카시마 미카
 J-POP|J-POP|Marry Me|ELLEGARDEN||26514
 J-POP|J-POP|This Is Love|宇多田ヒカル||26518||우타다 히카루
 J-POP|J-POP|LIFE(BLEACH ED)|YUI||26522||유이
 J-POP|애니 OST|ハヤテのごとく!(ハヤテのごとく! OP)|KOTOKO||26527|하야테처럼!|하야테처럼! OP
-J-POP|J-POP|雪,無音,窓邊にて(涼宮ハルヒの憂鬱 Character Song Vol.2)|茅原実里||26529|눈, 무음, 창가에서|치하라 미노리
 J-POP|J-POP|シアワセ|aiko||26532|행복|아이코
 J-POP|애니 OST|暗黒天国(かみちゃまかりん OP)|ALI PROJECT||26539|암흑천국|꼬마여신 카린 OP
 J-POP|애니 OST|星空のSpica(魔法少女リリカルなのはStrikerS ED)|田村ゆかり||26541|별이 빛나는 하늘의 Spica|타무라유카리 마법소녀 리리컬나노하 StrikerS ED
@@ -2735,53 +2519,28 @@ J-POP|애니 OST|レゾンデートル(CLAYMORE OP)|ナイトメア||26543|레�
 J-POP|J-POP|桜色舞うころ|中島美嘉||26546|연분홍빛 흩날릴 무렵|나카시마 미카
 J-POP|애니 OST|3月9日(1リットルの涙 OST)|レミオロメン||26547|3월 9일|레미오로멘
 J-POP|애니 OST|楽園(犬夜叉 劇場編 ED)|Do As Infinity||26549|낙원|이누야샤 극장판4기 ED
-J-POP|애니 OST|ピカピカの太陽(学園アリス OP)|植田佳奈||26550|반짝반짝 태양|우에다 카나 학원 앨리스 OP
-J-POP|J-POP|DESIRE -情熱-|中森明菜||26551|DESIRE -정열-|나카모리 아키나
-J-POP|J-POP|北ウイング|中森明菜||26552|북쪽 윙|나카모리 아키나
-J-POP|애니 OST|Flavor Of Life(花より男子2 OST)|宇多田ヒカル||26555|(꽃보다남자2 OST)|우타다 히카루
-J-POP|애니 OST|少女Q(ぱにぽにだっしゅ! OP)|桃月学園1年C組||26556|소녀Q|모모츠키가쿠엔이치넨씨구미 파니포니대쉬!3기 OP
-J-POP|애니 OST|ウンディーネ(ARIA The ANIMATION OP)|牧野由依||26557|운디네|마키노 유이 Aria The ANIMATION 1기 OP
 J-POP|애니 OST|今が大好き(少女チャングムの夢 OST)|ユンナ||26559|지금이 너무 좋아|윤하 장금이의 꿈 OST
-J-POP|J-POP|suddenly～巡り合えて～|水樹奈々||26562|suddenly ～만나서～|미즈키 나나
 J-POP|애니 OST|童話迷宮(おとぎ銃士 赤ずきん OP)|田村ゆかり||26564|동화 미궁|타무라유카리 전설의총사 아카즈킨 OP
-J-POP|애니 OST|荒野流転(幕末機 いろはにほへと OP)|Fiction Junction YUUKA||26565|황야유전|막말기관설 OP
-J-POP|애니 OST|明日の記憶(ブラック･ブラッド･ブラザーズ OP)|高橋直純||26567|내일의 기억|타카하시나오즈미 블랙 블러스 브라더스 OP
 J-POP|J-POP|My Generation(生徒諸君! 主題歌)|YUI||26572|(학생제군! 주제가)|유이
 J-POP|J-POP|きみにしか聞こえない|DREAMS COME TRUE||26574|너에게밖에 들리지 않아|드림스 컴 트루 Dreams Come True
 J-POP|애니 OST|ホウキ雲(焼きたて!!ジャぱん OP)|RYTHEM||26578|빗자루 구름|따끈따끈 베이커리1기 OP
-J-POP|애니 OST|風の辿り着く場所(大魔神カノン ED)|彩菜||26579|바람이 닿는 곳|아야나 카논 리메이크 ED
-J-POP|J-POP|a Day in Our Life|嵐||26581||아라시
 J-POP|J-POP|世界はきっと未来の中|ZARD||26582|세상은 분명 미래 속
-J-POP|J-POP|セシルの週末|aiko||26584|세실의 주말|아이코
-J-POP|J-POP|Nocturne -revision-(メモリーズオフOVA OP)|水樹奈々||26585||미즈키 나나
-J-POP|애니 OST|一秒のリフレイン(げっとばっかーず ED)|乙葉||26589|1초의 리프레인|오토하 겟백커스 ED
-J-POP|애니 OST|いちごcomplete(いちごましまろOP)|千葉紗子, 折笠 富美子, 川澄綾子, 能登麻美子||26600|딸기 complete|치바 사에코, 카와스미 아야코, 오리카사 후미코, 노토 마미코 딸기 마시마로 OP
-J-POP|애니 OST|明日は明日の 君が生まれる(スカルマン ED)|AKB48||26601|내일은 내일의 네가 태어나|에케비포티에이 스컬맨 ED
-J-POP|J-POP|正夢|スピッツ||26604|정몽|스핏츠 Spitz
 J-POP|J-POP|遠い日のNostalgia|ZARD||26605|먼 날의 Nostalgia
 J-POP|J-POP|glitter|浜崎あゆみ||26609||하마사키 아유미
-J-POP|J-POP|Oh Yeah!|嵐||26611||아라시
 J-POP|애니 OST|ひぐらしのなく頃に(ひぐらしのなく頃に OP)|島みやえい子||26617|쓰르라미 울 적에|시마미야 에이코 쓰르라미울적에 OP
 J-POP|애니 OST|雪のツバサ(銀魂 ED)|redballoon||26618|눈의 날개|은혼3기 ED
-J-POP|J-POP|WILD EYES(バジリスク 〜甲賀忍法帖〜 ED)|水樹奈々||26621|(바질리스크~코우가인법첩~ ED)|미즈키 나나
 J-POP|애니 OST|イケナイ太陽(花ざかりの君たちへ OP)|ORANGE RANGE||26631|위험한 태양|아름다운 그대에게 OP
 J-POP|J-POP|女に 幸あれ|モーニング娘。||26632|여자에게 행복 있어라|모-닝구 무스메
-J-POP|애니 OST|愛しいかけら(円盤皇女ワるきゅーレ OP)|メロキュア||26633|사랑스런 조각|메로큐아 원반황녀 왈큐레 OP
 J-POP|J-POP|PEACH|大塚愛||26638||오오츠카 아이
-J-POP|J-POP|星のない世界|aiko||26641|별이 없는 세계|아이코
 J-POP|J-POP|LIFE|中島美嘉||26643||나카시마 미카
-J-POP|J-POP|シャカビーチ ～Laka Laka La～|UVERworld||26645|샤카 비치 ~Laka Laka La~
-J-POP|J-POP|Happiness(山田太郎ものがたり 主題歌)|嵐||26648||아라시
 J-POP|J-POP|LOVE & TRUTH|YUI||26651||유이
 J-POP|애니 OST|Beautiful world(新世紀エヴァンゲリオン劇場版 OST)|宇多田ヒカル||26652|(에반게리온 극장판OST)|우타다 히카루
 J-POP|애니 OST|奇跡(銀魂 6th ED)|シュノーケル||26661|기적|슈노켈 은혼6기 ED
 J-POP|J-POP|MASSIVE WONDERS(魔法少女リリカルなのはStrikerS OP)|水樹奈々||26663|(마법소녀리리컬나노하 StrikerS 2기 OP)|미즈키 나나
 J-POP|애니 OST|はじまりの風(彩雲国物語 OST)|平原綾香||26664|시작의 바람|히라하라 아야카 채운국이야기OST
 J-POP|J-POP|ポンポン|大塚愛||26667|퐁퐁|오오츠카 아이
-J-POP|J-POP|SUPER LOVE SONG|B'z||26669
 J-POP|애니 OST|七転八起☆至上主義(ハヤテのごとくOP)|KOTOKO||26673|칠전팔기☆지상주의|하야테처럼 2기 OP
 J-POP|J-POP|永遠の詩|中島美嘉||26679|영원의 시|나카시마 미카
-J-POP|J-POP|浮世CROSSING|UVERworld||26688|덧없는 세상 Crossing
 J-POP|보컬로이드·버튜버|みくみくにしてあげる|初音ミク||26689|미쿠미쿠하게 해줄게|하츠네 미쿠 ryo
 J-POP|애니 OST|祈り~You Raise Me Up~(ロミオ×ジュリエットOP)|Lena Park||26693|기도 ~You Raise Me Up~|로미오X줄리엣 OP
 J-POP|J-POP|ポケット|大塚愛||26695|포켓|오오츠카 아이
@@ -2792,28 +2551,19 @@ J-POP|애니 OST|みんなのピース(天元突破グレンラガン 2nd ED)|�
 J-POP|애니 OST|Pray(魔法少女リリカルなのは OST)|水樹奈々||26704|(마법소녀리리칼나노하 OST)|미즈키 나나
 J-POP|애니 OST|青春ライン(おおきく振りかぶって OP)|いきものがかり||26711|청춘 라인|이키모노가카리 크게 휘두르며 2nd OP
 J-POP|애니 OST|キッス~帰り道の ラブソング~(ラブ★コン ED)|テゴマス||26713|키스 ~귀갓길의 러브송~|테고마스 러브콤 ED
-J-POP|애니 OST|Beloved~櫻の彼方へ~(それは舞い散る桜のように ED)|Spanky||26724|Beloved~사쿠라의 저편으로~|그것은 흩날리는 벚꽃처럼 ED
 J-POP|애니 OST|FALCO~ファルコ~(うえきの法則 OP)|島谷ひとみ||26725|FALCO~팔코~|시마타니 히토미 우에키의 법칙 OP
 J-POP|애니 OST|人として軸がぶれている(さよなら絶望先生 OP)|大槻ケンヂと絶望少女達||26731|사람으로서 축이 흔들리고 있다|오오츠키 켄지와 절망소녀들 안녕절망선생 OP
 J-POP|애니 OST|Take a shot(魔法少女リリカルなのは OST)|水樹奈々||26734|(마법소녀 리리컬나노하 OST)|미즈키 나나
-J-POP|애니 OST|まっがーれ↓スペクタクル(涼宮ハルヒの憂鬱 古泉一 Character Song)|古泉一樹||26737|맛가-레↓스펙터클|코이즈미 이츠키 스즈미야 하루히의 우울 코이즈미 잇키 캐릭터송
-J-POP|J-POP|Step and Go|嵐||26741||아라시
-J-POP|J-POP|Astrogation|水樹奈々||26743||미즈키 나나
 J-POP|J-POP|Dancing in the velvet moon(ロザリオとバンパイア ED)|水樹奈々||26748|(로자리오와 뱀파이어 ED)|미즈키 나나
 J-POP|보컬로이드·버튜버|メルト|初音ミク||26749|멜트|슈퍼셀｜료 ryo
 J-POP|애니 OST|空想ルンバ(懺・さよなら絶望先生 OP)|大槻ケンヂと絶望少女達||26750|공상 룸바|오오츠키 켄지와 절망소녀들 참 안녕 절망선생 OP
-J-POP|애니 OST|ターゲット~赤い衝撃~(デジモンアドベンチャー02 OP)|和田光司||26752|타깃~붉은 충격~|와다 코지 디지몬 어드벤처 02 OP
-J-POP|J-POP|WHAT A FEELING|安室奈美惠||26755||아무로 나미에
 J-POP|J-POP|BURN-フメツノフェイス-|B'z||26757|BURN-불멸의 페이스-
 J-POP|J-POP|SAKURA～花霞～|中島美嘉||26761|SAKURA ～벚꽃 안개～|나카시마 미카
 J-POP|J-POP|トライアングラー(マクロスFRONTIER OP)|坂本真綾||26765|트라이앵글러|사카모토 마아야
 J-POP|애니 OST|キミの記憶(ペルソナ3 ED)|川村ゆみ||26766|그대의 기억|카와무라 유미 페르소나 3 ED
-J-POP|J-POP|Orchestral Fantasia|水樹奈々||26769||미즈키 나나
 J-POP|애니 OST|踊る赤ちゃん人間(NHKにようこそ! ED)|大槻ケンヂと橘高文彦||26772|춤추는 아기 인간|오오츠키 켄지와 키츠타카 후미히코 NHK에 어서오세요! 1기 ED
-J-POP|J-POP|手をつなごう(映画 ドラえもん のび太と緑の巨人伝 主題歌)|絢香||26779||아야카
 J-POP|J-POP|Mirrorcle World|浜崎あゆみ||26780||하마사키 아유미
 J-POP|애니 OST|だんご大家族(CLANNAD ED)|茶太||26783|당고 대가족|챠타 CLANNAD ED
-J-POP|J-POP|One Love|嵐||26784||아라시
 J-POP|J-POP|My Favorite Song|ELLEGARDEN||26787
 J-POP|J-POP|リゾナント ブルー|モーニング娘。||26788|리조넌트 블루|모-닝구 무스메
 J-POP|J-POP|SUMMER SONG|YUI||26791||유이
@@ -2822,134 +2572,84 @@ J-POP|애니 OST|少年ハート(交響詩篇エウレカセブン OP)|HOME MADE
 J-POP|애니 OST|星間飛行(マクロスF OST)|ランカ・リー＝中島愛||26805|성간비행|랑카 리,나카지마 메구미 마크로스F OST
 J-POP|애니 OST|曇天(銀魂 OP)|DOES||26809|흐린 하늘|은혼 5기 OP
 J-POP|애니 OST|ライオン(マクロスF OP)|May'n, 中島愛||26810|라이온|메인,나카지마 메구미 마크로스F OP
-J-POP|J-POP|Oh My God|YUI||26815||유이
-J-POP|애니 OST|Trickster(音楽戦士 MUSIC FIGHTER OST)|水樹奈々||26816|(음악전사 MUSIC FIGHTER OST)|미즈키 나나
 J-POP|J-POP|ペッパー警部|モーニング娘。||26823|페퍼 경부|모닝구 무스메
 J-POP|J-POP|大声ダイヤモンド|AKB48||26826|큰소리 다이아몬드|에케비포티에이
 J-POP|J-POP|ORION|中島美嘉||26831||나카시마 미카
-J-POP|J-POP|Beautiful days|嵐||26832||아라시
 J-POP|애니 OST|儚くも永久のカナシ(機動戦士ガンダムOO OP)|UVERworld||26833|덧없이 영원의 슬픔|기동전사건담 더블오 OP
 J-POP|애니 OST|ノーザンクロス(マクロスFRONTIER ED)|シェリル・ノーム starring May'n||26835|노던 크로스|Sheryl Nome Starring May'n 마크로스 프론티어 ED
 J-POP|J-POP|DISCOTHEQUE(ロザリオとバンパイア OP)|水樹奈々||26837|(로자리오와뱀파이어 OP)|미즈키 나나
 J-POP|애니 OST|薔薇は美しく散る(ベルサイユのばら OP)|鈴木宏子||26839|장미는 아름답게 진다|스즈키 히로코 베르사이유의장미 OP
-J-POP|애니 OST|戰士よ眠れ(マジンカイザー 死闘！暗黒大将軍 ED)|JAM Project(Feat. 福山芳樹)||26842|전사여 잠들라|(Feat.ふくやまよしき) 마징카이저 사투! 암흑대장군 ED
-J-POP|J-POP|New Sensation|水樹奈々||26843||미즈키 나나
 J-POP|J-POP|扉|GReeeeN||26846|문|그린
 J-POP|J-POP|Prisoner Of Love|宇多田ヒカル||26847||우타다 히카루
-J-POP|J-POP|GREEN|浜崎あゆみ||26849||하마사키 아유미
 J-POP|J-POP|Days|浜崎あゆみ||26851||하마사키 아유미
-J-POP|J-POP|Sexy Girl|安室奈美惠||26852||아무로 나미에
-J-POP|J-POP|風の向こうへ|嵐||26860|바람의 저편으로|아라시
-J-POP|J-POP|踊れ!モーニングカレー|モーニング娘。||26861|춤춰라! 모닝 카레|모닝구 무스메
-J-POP|보컬로이드·버튜버|夏影(AIR OST)|LIA||26862|여름 그림자|Lia AIR OST
 J-POP|애니 OST|カントリー ロード(耳をすませば OST)|本名陽子||26863|컨트리 로드|혼나 요우코 귀를기울이면OST
 J-POP|보컬로이드·버튜버|ブラック★ ロックシューター|初音ミク||26865|블랙★록 슈터|슈퍼셀｜료 ryo
 J-POP|J-POP|深愛(WHITE ALBUM OP)|水樹奈々||26869|심애|미즈키 나나
 J-POP|J-POP|歩み|GReeeeN||26873|발걸음|그린
 J-POP|J-POP|milk|aiko||26880||아이코
 J-POP|애니 OST|涙のムコウ(機動戦士ガンダム00 OP)|ステレオポニー||26881|눈물의 저편|스테레오 포니 기동전사건담 더블오 2기 OP
-J-POP|J-POP|Sparkle|浜崎あゆみ||26883||하마사키 아유미
-J-POP|J-POP|GOOD BYE MY SCHOOL DAYS|DREAMS COME TRUE||26884|GOOD BYE MY SCHOOL DAYS-도리계-|드림스 컴 트루 Dreams Come True
 J-POP|애니 OST|motto☆派手にね(TVA かんなぎ OP)|戸松遥||26887|motto☆화려하게|토마츠 하루카 TVA 칸나기 OP
-J-POP|J-POP|Believe|嵐||26888||아라시
-J-POP|J-POP|刹那|GReeeeN||26891|찰나|그린
-J-POP|J-POP|Dr.|安室奈美惠||26895||아무로 나미에
-J-POP|J-POP|WILD|安室奈美惠||26897||아무로 나미에
-J-POP|J-POP|SONGS|モーニング娘。||26898||모-닝구 무스메
-J-POP|J-POP|GAME|中島美嘉||26899||나카시마 미카
-J-POP|J-POP|Jamie|ELLEGARDEN||26900
 J-POP|J-POP|メーデー|BUMP OF CHICKEN||26902|메이데이|범프 오브 치킨 Bump of Chicken
 J-POP|보컬로이드·버튜버|炉心融解|鏡音リン||26903|노심융해|카가미네린
 J-POP|보컬로이드·버튜버|悪ノ娘|mothy_悪ノP(Feat.鏡音リン)||26906|악의 딸|mothy_악의P
 J-POP|애니 OST|嘘(鋼の錬金術師 ED)|シド||26912|거짓말|시드 강철의연금술사 ED
 J-POP|애니 OST|ふわふわ時間(けいおん! OST)|桜高軽音部||26916|푹신푹신 타임|사쿠라코우케이옴부 케이온OST
 J-POP|보컬로이드·버튜버|下剋上|鏡音リン&鏡音レン||26917|하극상|카가미네 린&카가미네 렌
-J-POP|J-POP|明日の記憶|嵐||26918|내일의 기억|아라시
-J-POP|J-POP|素直に言えなくて|ZARD||26919|솔직하게 말할 수 없어서
-J-POP|J-POP|Crazy Moon ～キミ・ハ・ムテキ～|嵐||26920|Crazy Moon ~너는 무적~|아라시
-J-POP|애니 OST|悲しみよこんにちは(めぞん一刻 OP)|斉藤由貴||26921|슬픔이여 안녕|사이토우 유키 메종일각 OP
 J-POP|보컬로이드·버튜버|ダブルラリアット|巡音ルカ||26923|더블 라리어트|메구리네 루카
-J-POP|J-POP|涙サプライズ！|AKB48||26932|눈물 서프라이즈!|에케비포티에이
 J-POP|보컬로이드·버튜버|リグレットメッセージ|鏡音リン||26939|리그렛 메시지|mothy_악의P
 J-POP|보컬로이드·버튜버|悪ノ召使|鏡音レン||26944|악의 하인|mothy_악의P
-J-POP|J-POP|Everything|嵐||26947||아라시
 J-POP|애니 OST|ホタルノヒカリ(NARUTO-ナルト-疾風伝 OP)|いきものがかり||26952|반딧불의 빛|이키모노가카리 나루토-질풍전 5기 OP
 J-POP|애니 OST|君の知らない物語(化物語 OST)|supercell||26959|네가 모르는 이야기|슈퍼셀｜료 ryo
 J-POP|애니 OST|ウォーアイニー(銀魂 ED)|高橋瞳×BEAT CRUSADERS||26967|워 아이 니|타카하시 히토미×BEAT CRUSADERS 은혼14기 ED
 J-POP|애니 OST|片翼の鳥(うみねこのなく頃に OP)|志方あきこ||26972|한쪽 날개의 새|시카타 아키코 괭이갈매기울적에 OP
-J-POP|J-POP|しょうがない 夢追い人|モーニング娘。||26973|어쩔 수 없는 꿈 좇는 사람|모닝구 무스메
 J-POP|J-POP|じょいふる|いきものがかり||26977|조이풀|이키모노가카리
 J-POP|J-POP|It's all too much(カイジ人生逆転ゲーム 主題歌)|YUI||26978|(카이지:인생역전게임 주제가)|유이
 J-POP|애니 OST|翼をください(けいおん! OST)|桜高軽音部||26984|날개를 주세요|사쿠라코우케이옴부 케이온 OST
-J-POP|J-POP|悦楽カメリア|水樹奈々||26985|열락 카메리아|미즈키 나나
 J-POP|애니 OST|ツキアカリのミチシルベ(DARKER THAN BLACK-流星の双子- OP)|ステレオポニー||26987|달빛의 이정표|스테레오 포니 DARKER THAN BLACK-유성의 제미니-OP
-J-POP|J-POP|マイガール|嵐||26988|마이걸|아라시
 J-POP|J-POP|才悩人応援歌|BUMP OF CHICKEN||26995|재뇌인 응원가|범프 오브 치킨 Bump of Chicken
 J-POP|보컬로이드·버튜버|愛し子よ|RURUTIA||26996|사랑하는 아이여
-J-POP|보컬로이드·버튜버|火葬曲|初音ミク||27004|화장곡|하츠네 미쿠 ryo
 J-POP|애니 OST|君がいない未来(犬夜叉 完結編 OP)|Do As Infinity||27007|네가 없는 미래|이누야샤완결편 OP
 J-POP|보컬로이드·버튜버|ぽっぴっぽー|ラマーズＰ(Feat.初音ミク)||27008|폿핏포|라마즈P
 J-POP|J-POP|ALWAYS|中島美嘉||27011||나카시마 미카
-J-POP|J-POP|You were...|浜崎あゆみ||27012||하마사키 아유미
 J-POP|J-POP|Fall in Love|青山テルマ×SOL From Big Bang||27013||아오야마 테루마×SOL From Big Bang|C
-J-POP|J-POP|哀しみはきっと|UVERworld||27023|슬픔은 분명
 J-POP|애니 OST|バカ・ゴー・ホーム(バカとテストと召喚獣 ED)|milktub||27026|바보·고·홈|바보와 시험과 소환수 ED
 J-POP|애니 OST|恋愛サーキュレーション(化物語 OP)|千石撫子(花澤香菜)||27027|연애 서큘레이션|센고쿠 나데코(하나자와 카나) 바케모노가타리 OP
 J-POP|보컬로이드·버튜버|ロミオとシンデレラ|初音ミク||27030|로미오와 신데렐라|도리코 ryo
 J-POP|보컬로이드·버튜버|ルカルカ★ナイトフィーバー|巡音ルカ||27031|루카루카★나이트 피버|샘프리
-J-POP|J-POP|元気ピカッピカッ!|モーニング娘。||27032|기운 반짝반짝!|모-닝구무스메
 J-POP|J-POP|Rain is Fallin'|w-inds.×G-DRAGON(BIG BANG)||27033|||U
 J-POP|보컬로이드·버튜버|天樂|鏡音リン||27035|천악|카가미네린
 J-POP|애니 OST|桜ロック(家庭教師ヒットマンREBORN! ED)|CHERRYBLOSSOM||27037|사쿠라 록|가정교사히트맨 REBORN! ED
 J-POP|보컬로이드·버튜버|右肩の蝶|鏡音リン||27038|오른쪽 어깨의 나비|카가미네린
 J-POP|보컬로이드·버튜버|パラジクロロベンゼン|鏡音レン||27039|파라지클로로벤젠|카가미네 렌
-J-POP|J-POP|Microphone|浜崎あゆみ||27044||하마사키 아유미
 J-POP|보컬로이드·버튜버|ペテン師が笑う頃に|初音ミク||27046|사기꾼이 웃을 무렵에|하츠네 미쿠 ryo
-J-POP|J-POP|Monster|嵐||27053||아라시
 J-POP|애니 OST|コンプリケイション(デュラララ!! OP)|ROOKiEZ is PUNK'D||27057|콤플리케이션|듀라라라 2기 OP
 J-POP|애니 OST|ぴゅあぴゅあはーと(けいおん!! OST)|放課後ティータイム||27058|퓨어퓨어 하트|방과후티타임 케이온 2기OST
 J-POP|J-POP|ポニーテールとシュシュ|AKB48||27059|포니테일과 슈슈|에케비포티에이
 J-POP|J-POP|to Mother|YUI||27061||유이
 J-POP|애니 OST|レイン(鋼の錬金術師 FULLMETAL ALCHEMIST OP)|シド||27062|레인|시드 강철의연금술사리메이크5기 OP
 J-POP|J-POP|女が目立って なぜイケナイ|モーニング娘。||27075|여자가 눈에 띄어서 왜 안되나|모닝구 무스메
-J-POP|J-POP|To be free|嵐||27081||아라시
-J-POP|J-POP|青春コレクション|モーニング娘。||27084|청춘 컬렉션|모닝구 무스메
 J-POP|J-POP|Get Myself Back|安室奈美恵||27086||아무로 나미에
 J-POP|J-POP|Please Stay With Me|YUI||27087||유이
-J-POP|J-POP|Break It|安室奈美恵||27090||아무로 나미에
 J-POP|J-POP|もっと...|西野カナ||27093|더...|니시노 카나
 J-POP|J-POP|一番綺麗な私を|中島美嘉||27099|가장 아름다운 나를|나카시마 미카
 J-POP|J-POP|イチブトゼンブ|B'z||27102|일부와 전부
 J-POP|J-POP|流れ星|中島美嘉||27103|별똥별|나카시마 미카
 J-POP|J-POP|遥か|GReeeeN||27105|아득히|그린
-J-POP|J-POP|Dear...|西野カナ||27106||니시노 카나
-J-POP|J-POP|Dear Snow|嵐||27116||아라시
 J-POP|J-POP|Beginner|AKB48||27118||에케비포티에이
-J-POP|J-POP|Love Rainbow|嵐||27124||아라시
-J-POP|J-POP|果てない空|嵐||27128|끝없는 하늘|아라시
 J-POP|J-POP|ヘビーローテーション|AKB48||27130|헤비 로테이션|에케비포티에이
 J-POP|J-POP|Best Friend|西野カナ||27137||니시노 카나
-J-POP|J-POP|Troublemaker|嵐||27140||아라시
-J-POP|J-POP|チャンスの順番|AKB48||27141|찬스의 순번|에케비포티에이
 J-POP|J-POP|Goodbye Happiness|宇多田ヒカル||27152||우타다 히카루
 J-POP|J-POP|DADA|RADWIMPS||27154||래드윔프스
 J-POP|J-POP|It's My Life|YUI||27156||유이
-J-POP|J-POP|Lotus|嵐||27157||아라시
 J-POP|J-POP|桜の木になろう|AKB48||27158|벚나무가 되자|에케비포티에이
-J-POP|J-POP|友達の唄|BUMP OF CHICKEN||27161|친구의 노래|범프 오브 치킨 Bump of Chicken
-J-POP|J-POP|桜の栞|AKB48||27167|벚꽃 책갈피|에케비포티에이
 J-POP|J-POP|Distance|西野カナ||27170||니시노 카나
 J-POP|J-POP|会いたくて会いたくて|西野カナ||27173|만나고 싶어서 만나고 싶어서|니시노 카나
-J-POP|J-POP|さよなら傷だらけの日々よ|B'z||27179|안녕 상처투성이의 나날들이여
 J-POP|J-POP|SCARLET KNIGHT(DOG DAYS OP)|水樹奈々||27181||미즈키 나나
 J-POP|J-POP|If(NARUTO-ナルト-疾風伝 ザ・ロストタワー主題歌)|西野カナ||27184||니시노 카나
 J-POP|애니 OST|カッコ悪い I love you!(SKET DANCE OP)|フレンチ・キス||27187|꼴사나운 I love you!|프렌치키스 스켓 댄스 OP
-J-POP|J-POP|Smile|BUMP OF CHICKEN||27188|스마일|범프 오브 치킨 Bump of Chicken
-J-POP|J-POP|恋のスーパーボール|aiko||27189|사랑의 슈퍼볼|아이코
 J-POP|J-POP|Everyday、カチューシャ|AKB48||27190|Everyday, 카츄샤|에케비포티에이
 J-POP|J-POP|レーザービーム|Perfume||27191|레이저 빔
 J-POP|애니 OST|マル・マル・モリ・モリ!(マルモのおきて 主題歌)|薫と友樹、たまにムック。||27203|마루·마루·모리·모리!|카오루토 토모키, 타마니묵크 마루모의 규칙 주제가
-J-POP|J-POP|空が鳴っている|東京事変||27208|하늘이 울고 있다|도쿄지헨
 J-POP|애니 OST|テルーの唄(ゲド戦記OST)|手嶌葵||27210|테루의 노래|테시마 아오이
 J-POP|J-POP|会いたかった|AKB48||27211|만나고 싶었어|에케비포티에이
 J-POP|J-POP|フライングゲット|AKB48||27218|플라잉 겟|에케비포티에이
@@ -2961,31 +2661,20 @@ J-POP|애니 OST|やさしいキスをして(砂の器OST)|DREAMS COME TRUE||272
 J-POP|보컬로이드·버튜버|ローリンガール|Wowaka(Feat.初音ミク)||27239|롤링 걸|오와카
 J-POP|애니 OST|ゼロ(FINAL FANTASY OST)|BUMP OF CHICKEN||27240|제로|범프 오브 치킨 Bump of Chicken
 J-POP|J-POP|風は吹いている|AKB48||27242|바람은 불고 있다|에케비포티에이
-J-POP|애니 OST|迷宮ラブソング(謎解きはディナーのあとでOST)|嵐||27244|미궁 러브송|아라시 수수께끼 풀이는 디너 후에 OST
-J-POP|애니 OST|スパイス(専業主婦探偵～私はシャドウOST)|Perfume||27245|스파이스|전업주부 탐정 ~나는 섀도우 OST
 J-POP|J-POP|上からマリコ|AKB48||27253|위에서 마리코|에케비포티에이
 J-POP|애니 OST|きみにとどけ(君に届けOP)|タニザワトモフミ||27255|너에게 닿기를|타니자와토모후미 너에게닿기를OP
-J-POP|애니 OST|希望山脈(クレヨンしんちゃん OP)|渡り廊下走り隊7||27265|희망 산맥|와타리로오카하시리타이세븐 짱구는못말려OP
 J-POP|보컬로이드·버튜버|二息歩行|DECO*27(Feat.初音ミク)||27267|이식보행|데코니나
 J-POP|J-POP|グッドラック|BUMP OF CHICKEN||27268|굿 럭|범프 오브 치킨 Bump of Chicken
 J-POP|애니 OST|イエローパンジー ストリート(劇場版 クレヨンしんちゃん 嵐を呼ぶ黄金のスパイ大作戦 OST)|関ジャニ∞||27274|옐로우 팬지 스트리트|칸쟈니에이토 극장판 짱구는못말려 : 태풍을부르는황금스파이대작전 OST
 J-POP|J-POP|GIVE ME FIVE!|AKB48||27277||에케비포티에이
-J-POP|J-POP|Sit! Stay! Wait! Down!|安室奈美恵||27278||아무로나미에
-J-POP|J-POP|フィルム|星野源||27282|필름|호시노 겐
-J-POP|J-POP|ぐるぐるカーテン|乃木坂46||27284|빙글빙글 커튼|노기자카46
 J-POP|애니 OST|ミセナイナミダハ, きっといつか(ストロベリーナイト OST)|GReeeeN||27286|보여주지 않은 눈물은、분명 언젠가|그린
 J-POP|보컬로이드·버튜버|ハッピーシンセサイザ|巡音ルカ,GUMI||27289|해피 신디사이저|메구리네루카,구미
-J-POP|J-POP|Wild At Heart|嵐||27292||아라시
-J-POP|애니 OST|生きてる生きてく(ドラえもん のび太と奇跡の島 OST)|福山雅治||27293|살아 있고 살아 간다|후쿠야마 마사하루
-J-POP|J-POP|Go Round|安室奈美恵||27295||아무로나미에
 J-POP|J-POP|7th Trigger|UVERworld||27296
-J-POP|J-POP|Go For It, Baby -キオクの山脈-|B'z||27301|Go For It, Baby -기억의 산맥-
 J-POP|애니 OST|君の神話 ~ アクエリオン第二章(アクエリオン EVOL OP)|AKINO With bless4||27302|그대의 신화 ~ 아쿠에리온 제2장|아쿠에리온 EVOL OP
 J-POP|J-POP|To The Beginning(Fate/Zero 2 OP)|Kalafina||27305
 J-POP|J-POP|Spring Of Life|Perfume||27306
 J-POP|보컬로이드·버튜버|カゲロウデイズ|じん(自然の敵P)(Feat.初音ミク)||27308|아지랑이 데이즈|진｜자연의 적P 自然の敵P
 J-POP|J-POP|おいでシャンプー|乃木坂46||27309|와봐 샴푸|노기자카46
-J-POP|J-POP|Face Down|嵐||27311||아라시
 J-POP|J-POP|私たち|西野カナ||27320|우리들|니시노카나
 J-POP|J-POP|PONPONPON|きゃりーぱみゅぱみゅ||27322||캬리-파뮤파뮤
 J-POP|애니 OST|愛でした。(パパドル! OST)|関ジャニ∞||27323|사랑이었습니다.|칸쟈니에이토 파파돌! OST
@@ -2994,18 +2683,14 @@ J-POP|J-POP|真夏のSounds Good!|AKB48||27327|한여름의 Sounds Good!|에케�
 J-POP|애니 OST|君は僕だ(LOVE まさお君が行く! OST)|前田敦子||27334|너는 나야|마에다 아츠코 LOVE 마사오군이 간다! OST
 J-POP|애니 OST|ハルウタ(名探偵コナン 11人目のストライカー OST)|いきものがかり||27335|봄노래|이키모노가카리 명탐정 코난 11번째 스트라이커 OST
 J-POP|J-POP|輝く月のように|Superfly||27342|빛나는 달처럼|슈퍼플라이
-J-POP|애니 OST|ヒカリヘ(リッチマン, プアウーマン OST)|miwa||27344|빛으로|리치맨푸어우먼OST
-J-POP|J-POP|Spending All My Time|Perfume||27346
 J-POP|애니 OST|0 Game(アメイジング・スパイダーマン OST)|SPYAIR||27347|0 GAME(러브게임)|스파이에어
 J-POP|J-POP|ギンガムチェック|AKB48||27348|깅엄체크|에케비포티에이
 J-POP|애니 OST|あおっぱな(ボーイズ・オン・ザ・ラン OST)|関ジャニ∞||27351|콧물|칸쟈니에이토 보이즈온더런OST
-J-POP|애니 OST|明日世界が終わるなら(バイオハザードV:リトリビューション OST)|中島美嘉||27354|내일 세상이 끝난다면|나카시마 미카
 J-POP|보컬로이드·버튜버|からくりピエロ|40mP(Feat.初音ミク)||27357|꼭두각시 피에로|40미터P 40meterP
 J-POP|J-POP|ファッションモンスター|きゃりーぱみゅぱみゅ||27361|패션 몬스터|캬리-파뮤파뮤
 J-POP|애니 OST|ルミナス(劇場版 魔法少女まどか☆マギカ OST)|ClariS||27362|루미너스|극장판 마법소녀 마도카 마기카 OST
 J-POP|J-POP|UZA|AKB48||27363||에케비포티에이
 J-POP|애니 OST|ひかりふる(劇場版 魔法少女まどか☆マギカ OST)|Kalafina||27366|빛이 내리다|극장판 마법소녀 마도카 마기카 OST
-J-POP|J-POP|風が吹いている|いきものがかり||27369|바람이 불고 있어|이키모노가카리
 J-POP|J-POP|Always|西野カナ||27371||니시노카나
 J-POP|애니 OST|桜流し(ヱヴァンゲリヲン新劇場版 : Q OST)|宇多田ヒカル||27374|벚꽃 흘려보내기|우타다 히카루
 J-POP|J-POP|たとえどんなに...|西野カナ||27375|비록 아무리...|니시노카나
@@ -3014,220 +2699,132 @@ J-POP|J-POP|永遠プレッシャー|AKB48||27379|영원 프레셔|에케비포�
 J-POP|J-POP|ハピネス|AI||27382|해피니스
 J-POP|J-POP|つけまつける|きゃりーぱみゅぱみゅ||27390|츠케마 츠케루|캬리 파뮤파뮤
 J-POP|J-POP|愛をこめて花束を|Superfly||27391|사랑을 담아 꽃다발을|슈퍼플라이
-J-POP|J-POP|初恋|中島美嘉||27394|첫사랑|나카시마 미카
 J-POP|J-POP|GO FOR IT!!|西野カナ||27401||니시노 카나
-J-POP|J-POP|はじまりのとき|絢香||27402|시작의 때|아야카
-J-POP|J-POP|くちびる|aiko||27405|입술|아이코
-J-POP|J-POP|制服のマネキン|乃木坂46||27409|교복의 마네킹|노기자카46
-J-POP|J-POP|雪の音|GReeeeN||27411|눈의 소리|그린
-J-POP|J-POP|Help me!!|モーニング娘。||27415||모닝구 무스메
 J-POP|보컬로이드·버튜버|パンダヒーロー|GUMI||27416|팬더 히어로|papiyon
-J-POP|J-POP|Letter|中島美嘉||27417||나카시마 미카
 J-POP|J-POP|So long!|AKB48||27420||에케비포티에이
 J-POP|애니 OST|未来のミュージアム(ドラえもんのび太のひみつ道具博物館 主題歌)|Perfume||27421|미래의 뮤지엄|도라에몽 진구의 비밀도구 박물관 주제가
-J-POP|J-POP|Calling|嵐||27424||아라시
 J-POP|J-POP|サクラミツツキ(銀魂 OP)|SPYAIR||27425|벚꽃만월|스파이에어
 J-POP|J-POP|にんじゃりばんばん|きゃりーぱみゅぱみゅ||27427|닌자리 반반|캬리 파뮤파뮤
 J-POP|J-POP|君の名は希望|乃木坂46||27428|너의 이름은 희망|노기자카46
-J-POP|J-POP|ミラクル|miwa||27433|미라클
 J-POP|J-POP|さよならクロール|AKB48||27437|안녕 크롤|에케비포티에이
 J-POP|애니 OST|虹(潜入探偵トカゲ OST)|SPYAIR||27443|무지개|스파이에어
-J-POP|J-POP|1 2 3~恋がはじまる~|いきものがかり||27444|1 2 3 ~사랑이 시작된다~|이키모노가카리
 J-POP|J-POP|Believe|西野カナ||27447||니시노카나
 J-POP|J-POP|インベーダーインベーダー|きゃりーぱみゅぱみゅ||27450|인베이더 인베이더|캬리 파뮤파뮤
-J-POP|J-POP|Magic of Love|Perfume||27451
-J-POP|J-POP|Big Boys Cry|安室奈美恵||27455||아무로나미에
 J-POP|J-POP|Traumerei(幻影ヲ駆ケル太陽 OP)|LiSA||27458|(환영을달리는태양OP)|리사 LISA
 J-POP|J-POP|Little Summer|SPYAIR||27460||스파이에어
-J-POP|애니 OST|ありがとう(たまゆら～もあぐれっしぶ～ED)|中島愛||27461|고마워|나카지마 메구미 타마유라~모어그레시브~ED
 J-POP|J-POP|Sakura|いきものがかり||27462||이키모노가카리
-J-POP|보컬로이드·버튜버|幸せをフォーエバー|MISIA||27467|행복을 포에버
 J-POP|J-POP|ガールズルール|乃木坂46||27470|걸즈 룰|노기자카46
-J-POP|애니 OST|みてみて☆こっちっち(ポケットモンスター ED)|ももいろクローバーZ||27478|봐줘봐줘☆이쪽이쪽|모모이로 클로버 Z 포켓몬스터 ED
 J-POP|J-POP|カラフル(魔法少女まどか☆マギカ 主題歌)|ClariS||27504
 J-POP|J-POP|涙色|西野カナ||27507|눈물색|니시노 카나
 J-POP|J-POP|ハート・エレキ|AKB48||27511|하트 일렉트로닉|에케비포티에이
-J-POP|J-POP|オレンジ|GReeeeN||27525|오렌지|그린
 J-POP|J-POP|大阪LOVER|DREAMS COME TRUE||27526|오사카 LOVER|드림스 컴 트루 Dreams Come True
 J-POP|J-POP|サムライハート (Some Like it Hot)(銀魂 ED)|SPYAIR||27527|사무라이 하트(Some Like It Hot!!)|스파이에어
-J-POP|J-POP|君の隣|aiko||27530|너의 곁|아이코
-J-POP|J-POP|Re:make|ONE OK ROCK||27535||원 오크 록
-J-POP|J-POP|革命デュアリズム|水樹奈々||27540|혁명 듀얼리즘|미즈키 나나
 J-POP|J-POP|チョコレイト・ディスコ|Perfume||27544|초콜릿 디스코
-J-POP|J-POP|me me she|RADWIMPS||27546||래드윔프스
-J-POP|J-POP|oath sign|LiSA||27548||리사 LISA
 J-POP|J-POP|前しか向かねえ|AKB48||27554|앞만 보고 간다|에케비포티에이
 J-POP|보컬로이드·버튜버|夜咄ディセイブ|じん(自然の敵P)(Feat.IA)||27557|야화 디세이브|진｜자연의 적P 自然の敵P
-J-POP|J-POP|BEAUTIFUL DAYS|SPYAIR||27559||스파이에어
 J-POP|J-POP|完全感覚Dreamer|ONE OK ROCK||27565|완전 감각 Dreamer|원 오크 록
-J-POP|애니 OST|サークルゲーム(あの日見た花の名前を僕たちはまだ知らない OP)|Galileo Galilei||27567|서클 게임|그날본꽃의이름을우리는아직모른다 OP
 J-POP|애니 OST|いとしき日々よ(JIN-仁- OST)|平井 堅||27571|사랑스러운 날들이여|히라이 켄
-J-POP|J-POP|気づいたら片想い|乃木坂46||27573|정신차려 보니 짝사랑|노기자카46
-J-POP|애니 OST|蛍(美丘-君がいた日々- OST)|福山雅治||27580|반딧불이|후쿠야마 마사하루
 J-POP|J-POP|Supernova|ELLEGARDEN||27583
 J-POP|애니 OST|白金ディスコ(偽物語 OP)|井口裕香||27589|백금 디스코|이구치 유카 니세모노가타리 OP
 J-POP|애니 OST|ずっと(蜜の味~A Taste Of Honey~ OST)|aiko||27591|줄곧|아이코
-J-POP|J-POP|7日目の決意|UVERworld||27595|7일째의 결의
 J-POP|애니 OST|現状ディストラクション(劇場版 銀魂 OST)|SPYAIR||27596|현상 파괴|스파이에어
 J-POP|J-POP|ラブラドール・レトリバー|AKB48||27597|래브라도 리트리버|에케비포티에이
 J-POP|J-POP|Rising Hope(魔法科高校の劣等生 OP)|LiSA||27600|(마법과고교의열등생OP)|리사 LISA
-J-POP|J-POP|夏のFree&Easy|乃木坂46||27606|여름의 Free&Easy|노기자카46
-J-POP|J-POP|ラブソングはとまらないよ|いきものがかり||27609|러브송은 멈추지 않아|이키모노가카리
-J-POP|J-POP|君に出会えたから|miwa||27613|너를 만날 수 있었으니까
 J-POP|애니 OST|ソラニン(ソラニン OST)|ASIAN KUNG-FU GENERATION||27615|소라닌|아시안 쿵푸 제너레이션
-J-POP|J-POP|Nothing Helps|ONE OK ROCK||27616||원 오크 록
 J-POP|J-POP|Cling Cling|Perfume||27618
 J-POP|J-POP|Darling|西野カナ||27619||니시노 카나
-J-POP|애니 OST|僕は君に恋をする(僕の初恋をキミに捧ぐ OST)|平井 堅||27620|나는 너를 사랑할 거야|히라이 켄
-J-POP|J-POP|輝く空の静寂には|Kalafina||27624|빛나는 하늘의 정적에는
 J-POP|J-POP|心のプラカード|AKB48||27627|마음의 플래카드|에케비포티에이
-J-POP|애니 OST|それは僕たちの奇跡(ラブライブ! OP)|μ's||27629|그건 우리들의 기적|뮤즈 러브라이브OP
 J-POP|J-POP|My Friend|SPYAIR||27631||스파이에어
-J-POP|애니 OST|僕らのLIVE 君とのLIFE(ラブライブ! OST)|μ's||27633|우리들의 LIVE 너와의 LIFE|뮤즈 러브라이브OST
-J-POP|J-POP|好き|西野カナ||27641|좋아|니시노 카나
-J-POP|J-POP|何度目の青空か?|乃木坂46||27642|몇 번째 푸른 하늘일까?|노기자카46
-J-POP|J-POP|涙がきえるなら|いきものがかり||27643|눈물이 사라진다면|이키모노가카리
-J-POP|애니 OST|真夜中のオーケストラ(NARUTO-ナルト-疾風伝 ED)|Aqua Timez||27644|한밤중의 오케스트라|나루토-질풍전 ED
 J-POP|J-POP|My World(機動戦士ガンダムAGE ED)|SPYAIR||27646|(기동전사건담AGE ED)|스파이에어
 J-POP|J-POP|Last Moment(BLEACH ED)|SPYAIR||27647||스파이에어
 J-POP|J-POP|未完成交響曲|ONE OK ROCK||27651|미완성 교향곡|원 오크 록
-J-POP|J-POP|Kiss You|miwa||27654
 J-POP|애니 OST|名前のない怪物(PSYCHO-PASS サイコパス ED)|EGOIST||27663|이름 없는 괴물|사이코패스 ED
-J-POP|애니 OST|あたしの向こう(素敵な選TAXI OST)|aiko||27664|나의 건너편|아이코
-J-POP|애니 OST|輝夜の城で踊りたい(ラブライブ! ED)|μ's||27669|카구야의 성에서 춤추고 싶어|뮤즈 러브라이브 ED
 J-POP|보컬로이드·버튜버|ロストワンの号哭|鏡音リン||27670|로스트원의 호곡|네루
-J-POP|애니 OST|がむしゃら行進曲(地獄先生ぬ~べ~ OST)|関ジャニ∞||27673|무모한 행진곡|칸쟈니에이토
 J-POP|J-POP|希望的リフレイン|AKB48||27676|희망적 리프레인|에케비포티에이
-J-POP|J-POP|禁断のレジスタンス(クロスアンジュ 天使と竜の輪舞 OP)|水樹奈々||27677|금단의 레지스탕스|미즈키 나나
 J-POP|J-POP|Glory|SPYAIR||27682||스파이에어
 J-POP|J-POP|Dragon Night|SEKAI NO OWARI||27684||세카이노 오와리
 J-POP|애니 OST|熱情のスペクトラム(七つの大罪 OP)|いきものがかり||27686|열정의 스펙트럼|이키모노가카리 일곱개의 대죄 OP
 J-POP|J-POP|シルシ(ソードアート・オンライン ED)|LiSA||27687|증표|리사 LISA
-J-POP|J-POP|Brighter Day|安室奈美恵||27688||아무로 나미에
 J-POP|애니 OST|生まれてはじめて(アナと雪の女王 OST)|神田沙也加,松たか子||27697|태어나서 처음으로|칸다 사야카,마츠 타카코 겨울왕국 OST
-J-POP|애니 OST|とびら開けて(アナと雪の女王 OST)|神田沙也加,津田英佑||27698|문을 열어줘|칸다 사야카,츠다 에이스케 겨울왕국 OST
-J-POP|애니 OST|雪だるまつくろう(アナと雪の女王 OST)|神田沙也加,稲葉菜月,諸星すみれ||27699|눈사람 만들래?|칸다 사야카,이나바 나츠키,모로호시 스미레 겨울왕국 OST
 J-POP|J-POP|虹色の戦争|SEKAI NO OWARI||27703|무지갯빛 전쟁|세카이노 오와리
 J-POP|애니 OST|アイのシナリオ(まじっく快斗1412 OP)|CHiCO with HoneyWorks||27705|사랑의 시나리오|매직 카이토 1412 OP
 J-POP|J-POP|Green Flash|AKB48||27709||에케비포티에이
-J-POP|J-POP|有頂天|B'z||27710|유정천
-J-POP|J-POP|ノエルの夜|AKB48||27714|노엘의 밤|에케비포티에이
-J-POP|J-POP|命は美しい|乃木坂46||27715|생명은 아름다워|노기자카46
 J-POP|애니 OST|もんだいガール(問題のあるレストラン OST)|きゃりーぱみゅぱみゅ||27716|문제 걸|캬리 파뮤파뮤 문제있는 레스토랑 OST
 J-POP|J-POP|Memoria(Fate/Zero ED)|藍井エイル||27717||아오이 에일
-J-POP|J-POP|Relax In The City|Perfume||27721
-J-POP|애니 OST|僕の言葉ではない これは僕達の言葉(アルスラーン戦記 OP)|UVERworld||27729|나의 말이 아닌 이것은 우리의 말|아르슬란 전기 OP
-J-POP|애니 OST|青空の下、キミのとなり(ようこそ、わが家へ OST)|嵐||27732|푸른 하늘 아래, 너의 곁에|아라시 어서오세요, 우리집에 OST
 J-POP|J-POP|Hello, World!(血界戦線 OP)|BUMP OF CHICKEN||27738|(혈계전선 OP)|범프 오브 치킨 Bump of Chicken
 J-POP|J-POP|星屑ビーナス|Aimer||27740|별무리 비너스|에메
 J-POP|J-POP|花鳥風月|SEKAI NO OWARI||27741|화조풍월|세카이노 오와리
 J-POP|애니 OST|光るなら(四月は君の嘘 OP)|Goose House||27743|빛난다면|4월은 너의 거짓말 OP
-J-POP|J-POP|太陽ノック|乃木坂46||27746|태양 노크|노기자카46
 J-POP|애니 OST|ファイアスターター(The Last Cop OST)|SPYAIR||27748|파이어스타터|스파이에어
 J-POP|J-POP|Cry Out|ONE OK ROCK||27749||원 오크 록
 J-POP|애니 OST|カタルリズム(黒子のバスケ ED)|OLDCODEX||27750|카타르 리듬|쿠로코의 농구 ED
 J-POP|J-POP|あなたに出会わなければ ~夏雪冬花~(夏雪ランデブー ED)|Aimer||27752|당신과 만나지 않았다면 ～여름 눈 겨울 꽃～|에메
-J-POP|애니 OST|ありがとうあなた(赤い疑惑 OST)|山口百恵||27754|고마워요 당신|야마구치 모모에 붉은 의혹 OST
 J-POP|애니 OST|天使と悪魔(霊能力者小田霧響子の嘘 OST)|SEKAI NO OWARI||27757|천사와 악마|세카이노 오와리
 J-POP|보컬로이드·버튜버|ココロ|トラボルタ(Feat.鏡音リン)||27759|코코로|트라볼타(Feat.카가미네린)
-J-POP|애니 OST|あこがれの夏(アナと雪の女王 OST)|ピエール瀧||27761|동경하던 여름|피에르 타키 겨울왕국 OST
 J-POP|J-POP|六等星の夜(NO.6 ED)|Aimer||27763|육등성의 밤|에메
-J-POP|J-POP|愛を叫べ|嵐||27764|사랑을 외쳐|아라시
 J-POP|보컬로이드·버튜버|いろは唄|銀サク(Feat.鏡音リン)||27766|이로하 노래|긴사쿠(Feat.카가미네린)
 J-POP|애니 OST|プライド革命(銀魂 OP)|CHiCO with HoneyWorks||27767|프라이드 혁명|은혼 OP
 J-POP|J-POP|幻の命|SEKAI NO OWARI||27768|환상의 생명|세카이노 오와리
-J-POP|J-POP|宇宙飛行士への手紙|BUMP OF CHICKEN||27769|우주비행사에게 보내는 편지|범프 오브 치킨 Bump of Chicken
 J-POP|J-POP|No Limit(DOG DAYS OP)|水樹奈々||27771||미즈키 나나
-J-POP|J-POP|Faith|miwa||27773
 J-POP|보컬로이드·버튜버|恋スルVOC@LOID|OSTER project(Feat.初音ミク)||27774|사랑하는 VOC@LOID|오스터 프로젝트
 J-POP|보컬로이드·버튜버|初めての恋が終わる時|supercell(Feat.初音ミク)||27775|첫사랑이 끝날 때|슈퍼셀｜료 ryo
 J-POP|보컬로이드·버튜버|アンハッピーリフレイン|Wowaka(Feat.初音ミク)||27777|언해피 리프레인|오와카
 J-POP|J-POP|炎と森のカーニバル|SEKAI NO OWARI||27779|불꽃과 숲의 카니발|세카이노 오와리
 J-POP|애니 OST|Liar(ハンマーセッション! OST)|SPYAIR||27781|(해머세션! OST)|스파이에어
-J-POP|J-POP|白昼の夢|SEKAI NO OWARI||27784|백일몽|세카이노 오와리
-J-POP|J-POP|Rojo-Tierra-|中森明菜||27786||나카모리 아키나
 J-POP|보컬로이드·버튜버|恋は戦争|supercell(Feat.初音ミク)||27787|사랑은 전쟁|슈퍼셀｜료 ryo
 J-POP|보컬로이드·버튜버|裏表ラバーズ|Wowaka(Feat.初音ミク)||27788|겉과 속의 러버즈|오와카
 J-POP|애니 OST|今、話したい誰かがいる(心が叫びたがってるんだ OST)|乃木坂46||27789|지금, 이야기하고 싶은 누군가가 있어|노기자카46 마음이 외치고 싶어해 OST
 J-POP|애니 OST|ヒャダインのカカカタ☆ カタオモイ-C(日常 OP)|ヒャダイン||27790|햐다인의 카카카타☆카타오모이-C|햐다인 일상 OP
 J-POP|보컬로이드·버튜버|ワールズエンド・ ダンスホール|Wowaka(Feat.初音ミク,巡音ルカ)||27793|월즈 엔드 댄스홀|오와카
-J-POP|J-POP|歩いていこう|いきものがかり||27794|걸어가자|이키모노가카리
 J-POP|보컬로이드·버튜버|サンドリヨン|シグナルP(Feat.初音ミク,KAITO)||27795|상드리용|시그널P(Feat.하츠네 미쿠,카이토)
 J-POP|보컬로이드·버튜버|え?あぁ、そう。|蝶々P(Feat.初音ミク)||27796|응? 아아、그래。|쵸쵸P papiyon
-J-POP|애니 OST|奇跡を望むなら...(クピドの悪戯 虹玉 ED)|JUJU||27797|기적을 바란다면...|큐피드의장난 홍옥 ED
 J-POP|J-POP|Cosmic Love(ロザリオとバンパイア OP)|水樹奈々||27799|(로자리오와뱀파이어 OP)|미즈키 나나
 J-POP|J-POP|Deeper Deeper|ONE OK ROCK||27801||원 오크 록
 J-POP|J-POP|chAngE(BLEACH OP)|miwa||27802
 J-POP|보컬로이드·버튜버|自傷無色|ねこぼーろ(Feat.初音ミク)||27803|자상 무색|네코보로(Feat.하츠네 미쿠)
 J-POP|J-POP|Naked|SPYAIR||27804||스파이에어
-J-POP|J-POP|唇にBe My Baby|AKB48||27808|입술에 Be My Baby|에케비포티에이
 J-POP|J-POP|StarRingChild(機動戦士ガンダムUC ED)|Aimer||27811|(기동전사건담UC ED)|에메
 J-POP|J-POP|Clock Strikes|ONE OK ROCK||27813||원 오크 록
 J-POP|J-POP|Wendy~It's You~|SPYAIR||27816||스파이에어
 J-POP|J-POP|有心論|RADWIMPS||27818|유심론|래드윔프스
 J-POP|애니 OST|The Hero!! ~怒れる拳に火をつけろ~(ワンパンマン OP)|JAM Project||27820|히어로!! ~분노한 주먹에 불을 붙여~|원펀맨 OP
-J-POP|애니 OST|はなまるぴっぴは よいこだけ(おそ松さん OP)|A応P||27821|하나마루핏피는 좋은 아이만|에이오피 오소마츠상 OP
-J-POP|애니 OST|海色(艦隊これくしょん-艦これ- OP)|AKINO With bless4||27823|바다색|함대 컬렉션-칸코레- OP
 J-POP|애니 OST|全力バタンキュー(おそ松さん 2nd OP)|A応P||27828|전력 쾅 큐~|에이오피 오소마츠상 2기 OP
-J-POP|J-POP|復活Love|嵐||27837|부활 Love|아라시
-J-POP|애니 OST|アクセンティア(デジモンワールド-next 0rder-OST)|藍井エイル||27838|악센티아|아오이 에일 디지몬월드 -next 0rder- OST
-J-POP|J-POP|誰か、海を。(残響のテロル ED)|Aimer||27841|누군가、바다를。|에메
-J-POP|애니 OST|君=花(純情ロマンチカ OP)|pigstar||27842|너=꽃|순정 로맨티카 OP
-J-POP|애니 OST|こだまことだま(のんのんびより りぴーと OP)|nano.RIPE||27843|메아리와 영혼|논논비요리 리피트 OP
-J-POP|애니 OST|不安定な神様(うたわれるもの~偽りの仮面~ OP)|SUARA||27846|불안정한 신|칭송받는 자 ~거짓의 가면~ OP
 J-POP|애니 OST|約束(THE iDOLM@STER OST)|今井麻美||27849|약속|이마이 아사미 아이돌마스터 OST
 J-POP|보컬로이드·버튜버|シリョクケンサ|40mP(Feat.GUMI)||27851|시력검사|40미터P 40meterP
 J-POP|애니 OST|ゆりゆらららら ゆるゆり大事件(ゆるゆり OP)|七森中☆ごらく部||27852|유리유라라라라 유루유리 대사건|나나모리중☆오락부 유루유리 OP
 J-POP|보컬로이드·버튜버|神のまにまに|れるりり(Feat.初音ミク,鏡音リン,GUMI)||27854|신의 뜻대로|레루리리 rerulili
-J-POP|J-POP|ハルジオンが咲く頃|乃木坂46||27855|하루지온이 필 무렵|노기자카46
 J-POP|애니 OST|瞬間センチメンタル(鋼の錬金術師 4th ED)|Scandal||27856|순간 센티멘털|강철의 연금술사 4기 ED
 J-POP|J-POP|君はメロディー|AKB48||27857|너는 멜로디|에케비포티에이
-J-POP|애니 OST|道(SKET DANCE 2nd OP)|The Sketchbook||27859|길|SKET DANCE 2기 OP
-J-POP|J-POP|Fairytale|Kalafina||27862
-J-POP|J-POP|Paradise Lost|茅原実里||27872||치하라미노리
 J-POP|애니 OST|I, 愛, 会い(銀魂 ED)|ghostnote||27885|아이, 사랑, 만남|은혼 ED
-J-POP|보컬로이드·버튜버|Trinity Cross(ロザリオとバンパイア 2nd ED)|水樹奈々(Feat.GUMI)||27886|(로자리오와뱀파이어2기 ED)|미즈키 나나
 J-POP|애니 OST|恋色に咲け(ずっと前から好きでした。~告白実行委員会~ OP)|CHiCO with HoneyWorks||27894|사랑색으로 피어라|예전부터 계속 좋아했어. ~고백실행위원회~ OP
 J-POP|보컬로이드·버튜버|独りんぼエンヴィー|電ポルP(Feat.初音ミク)||27896|히토림보 엔비|덴포루P(Feat.하츠네 미쿠)
 J-POP|애니 OST|もうそうえくすぷれす(囮物語 OP)|花澤香菜||27897|망상 익스프레스|하나자와 카나 오토리모노가타리 OP
 J-POP|애니 OST|一度だけの恋なら(マクロスΔ OP)|ワルキューレ||27898|단 한 번의 사랑이라면|발큐레 마크로스 Δ OP
 J-POP|애니 OST|ヒカリ(いぬかみっ! OP)|堀江由衣||27901|히카리|호리에 유이 이누카미! OP
 J-POP|보컬로이드·버튜버|心做し|蝶々P(Feat.GUMI)||27906|마음탓|쵸쵸P papiyon
-J-POP|애니 OST|君との明日(FATE/STAY NIGHT ED)|タイナカサチ||27908|너와의 내일|타이나카 사치 페이트 스테이 나이트 ED
-J-POP|애니 OST|元気全開 DAY!DAY!DAY!(ラブライブ! サンシャイン!! OST)|CYaRon!||27909|기운 전개 DAY!DAY!DAY!|러브라이브 선샤인 OST
 J-POP|보컬로이드·버튜버|それがあなたの 幸せとしても|HeavenZ(Feat.巡音ルカ)||27911|그것이 당신의 행복이라 할지라도|헤븐즈 ヘブンズP
-J-POP|보컬로이드·버튜버|たった１つの想い(GUNSLINGER GIRL-IL TEATRINO- OP)|KOKIA||27912|단 하나의 마음|건슬링거 걸 IL TEATRINO OP
 J-POP|애니 OST|ツキアカリ(DARKER THAN BLACK-黒の契約者- ED)|Rie fu||27913|달빛|다커 댄 블랙 -흑의 계약자- ED
 J-POP|J-POP|vivi|米津玄師||27915||요네즈 켄시
 J-POP|애니 OST|恋になりたい AQUARIUM(ラブライブ!サンシャイン!! OST)|Aqours||27918|사랑이 되고 싶어 AQUARIUM|러브라이브 선샤인 OST
-J-POP|J-POP|ninelie <cry-v>|澤野弘之||27922||사와노 히로유키 SawanoHiroyuki[nZk]
 J-POP|애니 OST|SUN(ドラマ心がポキッとね OST)|星野源||27924|(드라마 '마음이 부서지네요' OST)|호시노 겐
 J-POP|J-POP|365日の紙飛行機|AKB48||27925|365일의 종이비행기|에케비포티에이
 J-POP|J-POP|トリセツ|西野カナ||27927|취급설명서|니시노 카나
 J-POP|보컬로이드·버튜버|サリシノハラ|みきとP(Feat.初音ミク)||27933|사리시노하라|미키토P
 J-POP|J-POP|ハロウィン・ナイト|AKB48||27934|할로윈 나이트|에케비포티에이
-J-POP|애니 OST|明日への手紙(ドラマ'いつかこの恋を思い出してきっと泣いてしまう' OST)|手嶌葵||27935|내일로 보내는 편지|테시마 아오이
 J-POP|애니 OST|君がくれた夏(ドラマ'恋仲' OST)|家入レオ||27936|네가 준 여름|이에이리레오 드라마 '코이나카' OST
-J-POP|J-POP|Heartache|ONE OK ROCK||27939||원 오크 록
-J-POP|J-POP|ANTI-HERO|SEKAI NO OWARI||27940||세카이노 오와리
 J-POP|J-POP|ゴーゴー幽霊船|米津玄師||27941|고고 유령선|요네즈 켄시
 J-POP|보컬로이드·버튜버|ブリキノダンス|日向電工(Feat.初音ミク)||27942|브리키의 댄스|양지전공
 J-POP|J-POP|メトロノーム|米津玄師||27945|메트로놈|요네즈 켄시
 J-POP|애니 OST|破滅の純情(マクロスΔ ED)|ワルキューレ||27947|파멸의 순정|발큐레 마크로스 Δ ED
 J-POP|애니 OST|青空 Jumping Heart(ラブライブ!サンシャイン!! OP)|Aqours||27950|푸른 하늘 Jumping Heart|러브라이브 선샤인 OP
 J-POP|애니 OST|翼(アルスラーン戦記 OP)|藍井エイル||27951|날개|아오이 에일 아르슬란 전기 OP
-J-POP|J-POP|Brave Freak Out(クオリディアコード OP)|LiSA||27953|(퀄리디아코드 OP)|리사 LISA
 J-POP|애니 OST|君のこころは 輝いてるかい?(ラブライブ!サンシャイン!! OST)|Aqours||27955|너의 마음은 빛나고 있니?|러브라이브 선샤인 OST
 J-POP|보컬로이드·버튜버|アイロニ|すこっぷ(Feat.初音ミク)||27956|아이러니|스코프
-J-POP|보컬로이드·버튜버|ゴーストルール|DECO*27(Feat.初音ミク)||27958|고스트 룰|데코니나
 J-POP|보컬로이드·버튜버|エイリアンエイリアン|ナユタン星人(Feat.初音ミク)||27961|에일리언 에일리언|나유탄 성인
 J-POP|애니 OST|好きな人がいること(ドラマ'好きな人がいること' OST)|JY(知英)||27962|좋아하는 사람이 있다는 것|(지영) 드라마 '좋아하는 사람이 있다는 것' OST
 J-POP|보컬로이드·버튜버|ホシアイ|レフティーモンスターP(Feat.GUMI)||27964|별의 사랑|레프티몬스터P
 J-POP|보컬로이드·버튜버|今好きになる|HoneyWorks(Feat.初音ミク)||27967|지금 좋아하게 돼|(Feat.하츠네 미쿠)
-J-POP|애니 OST|風ノ唄(テイルズオブゼスティリアザクロス OP)|FLOW||27968|바람의 노래|테일즈 오브 제스티리아 더 크로스 OP
 J-POP|J-POP|Rage Of Dust(機動戦士ガンダム 鉄血のオルフェンズ OP)|SPYAIR||27969|(기동전사건담 철혈의오펀스 OP)|스파이에어
-J-POP|J-POP|夢灯籠|RADWIMPS||27972|꿈의 등불|래드윔프스
-J-POP|보컬로이드·버튜버|オルフェンズの涙|MISIA||27973|오펀스의 눈물
 J-POP|보컬로이드·버튜버|歌に形はないけれど|Doriko(Feat.初音ミク)||27977|노래에 형태는 없지만|도리코
 J-POP|보컬로이드·버튜버|テロル|Neru(Feat.鏡音リン)||27979|테러|네루
 J-POP|J-POP|茜さす(夏目友人帳 ED)|Aimer||27983|노을빛|에메
@@ -3237,138 +2834,23 @@ J-POP|보컬로이드·버튜버|世界を壊している|Neru(Feat.鏡音リン
 J-POP|보컬로이드·버튜버|このふざけた素晴らしき世界は、 僕の為にある|n.k(Feat.初音ミク)||27997|이 어처구니 없는 멋진 세계는, 나를 위해 있어|(Feat.하츠네 미쿠)
 J-POP|애니 OST|発熱(ハイキュー!! セカンドシーズン ED)|tacica||27998|발열|하이큐 세컨드 시즌 ED
 J-POP|보컬로이드·버튜버|夜明けと蛍|n-buna(Feat.初音ミク)||27999|새벽과 반딧불이|나부나
-J-POP|J-POP|Innocence|藍井エイル||28001||아오이 에일
-J-POP|J-POP|&Z|澤野弘之||28002||사와노 히로유키 SawanoHiroyuki[nZk]
-J-POP|J-POP|aLIEz|澤野弘之||28007||사와노 히로유키 SawanoHiroyuki[nZk]
 J-POP|보컬로이드·버튜버|告白予行練習|HoneyWorks(Feat.GUMI)||28009|고백 예행연습
-J-POP|J-POP|Brave Shine|Aimer||28020||에메
-J-POP|J-POP|Chance!|UVERworld||28025
-J-POP|J-POP|CRY NO MORE|中島美嘉||28032||나카시마 미카
-J-POP|J-POP|DAN DAN 心魅かれてく|ZARD||28034|DAN DAN 마음 끌려가
-J-POP|J-POP|daze|じん||28036||진｜자연의 적P 自然の敵P
-J-POP|J-POP|Fight For Liberty|UVERworld||28051
-J-POP|J-POP|future gazer|fripSide||28058
-J-POP|J-POP|Gift|坂本真綾||28060||사카모토 마아야
-J-POP|J-POP|Heart-shaped chant|水樹奈々||28068||미즈키 나나
-J-POP|J-POP|Heavenly Blue|Kalafina||28069
-J-POP|J-POP|JUST ONE LIFE|SPYAIR||28077||스파이에어
-J-POP|J-POP|Mrs.Pumpkinの滑稽な夢|ハチ||28090|Mrs.Pumpkin의 우스꽝스러운 꿈|하치
-J-POP|J-POP|NO SCARED|ONE OK ROCK||28096||원 오크 록
-J-POP|J-POP|PHANTOM MINDS|水樹奈々||28104||미즈키 나나
-J-POP|J-POP|ray|BUMP OF CHICKEN||28109||범프 오브 치킨 Bump of Chicken
-J-POP|J-POP|RE:I AM|Aimer||28110||에메
-J-POP|J-POP|Reunion|ClariS||28116
-J-POP|J-POP|Select?|茅原実里||28123||치하라 미노리
-J-POP|J-POP|Step|ClariS||28136
-J-POP|J-POP|Synchrogazer|水樹奈々||28139||미즈키 나나
-J-POP|J-POP|Under Mebius|茅原実里||28151||치하라 미노리
-J-POP|J-POP|Why|絢香||28156||아야카
-J-POP|J-POP|Zone//Alone|茅原実里||28162||치하라 미노리
-J-POP|J-POP|アウターサイエンス|じん||28164|아우터 사이언스|진｜자연의 적P 自然の敵P
-J-POP|J-POP|アヤノの幸福理論|じん||28169|아야노의 행복이론|진｜자연의 적P 自然の敵P
-J-POP|J-POP|インビジブル|kemu||28173|인비저블|케무｜호리에 쇼타 堀江晶太
 J-POP|애니 OST|夢をかなえてドラえもん(ドラえもん OP)|mao||28174|꿈을 이뤄줘 도라에몽|도라에몽 OP
-J-POP|J-POP|オツキミリサイタル|じん||28181|달맞이 리사이틀|진｜자연의 적P 自然の敵P
-J-POP|J-POP|グロリアスマインド|ZARD||28203|글로리어스 마인드
-J-POP|J-POP|コノハの世界事情|じん||28206|코노하의 세계사정|진｜자연의 적P 自然の敵P
-J-POP|J-POP|サマータイムレコード|じん||28208|서머타임 레코드|진｜자연의 적P 自然の敵P
-J-POP|J-POP|スター|aiko||28218|스타|아이코
-J-POP|J-POP|チルドレンレコード|じん||28224|칠드런 레코드|진｜자연의 적P 自然の敵P
-J-POP|J-POP|ドーナツホール(COVER)|ハチ||28229|도넛 홀(COVER)|하치
-J-POP|J-POP|ナイショの話|ClariS||28232|비밀 이야기
-J-POP|보컬로이드·버튜버|ハロ/ハワユ|ナノウ(Feat.初音ミク)||28246|하로/하와유|나노우(Feat.하츠네 미쿠)
-J-POP|J-POP|パンダヒーロー|ハチ||28247|판다 히어로|하치
-J-POP|J-POP|ひとり|中島美嘉||28249|혼자|나카시마 미카
-J-POP|J-POP|ファミリーパーティー|きゃりーぱみゅぱみゅ||28254|패밀리 파티|캬리 파뮤파뮤
-J-POP|J-POP|ヘッドフォンアクター|じん||28259|헤드폰 액터|진｜자연의 적P 自然の敵P
-J-POP|J-POP|マジックナンバー|坂本真綾||28265|매직 넘버|사카모토 마아야
-J-POP|보컬로이드·버튜버|マトリョシカ|ハチ(Feat.初音ミク,GUMI)||28269|마트료시카|하치
-J-POP|J-POP|メカクシコード|じん||28272|메카쿠시 코드|진｜자연의 적P 自然の敵P
-J-POP|보컬로이드·버튜버|メランコリック|Junky(Feat.鏡音リン)||28273|멜랑콜릭|(Feat.카가미네 린)
-J-POP|보컬로이드·버튜버|ヤキモチの答え|HoneyWorks(Feat.GUMI)||28275|질투의 답
-J-POP|J-POP|ラピスラズリ|藍井エイル||28280|라피스라줄리|아오이 에일
-J-POP|J-POP|リンネ|ハチ||28282|윤회|하치
-J-POP|J-POP|ロスタイムメモリー|じん||28283|로스타임 메모리|진｜자연의 적P 自然の敵P
-J-POP|J-POP|激動|UVERworld||28289|격동
-J-POP|J-POP|結ンデ開イテ羅刹ト骸|ハチ||28290|쥐었다가 펼쳐서 나찰과 송장|하치
-J-POP|J-POP|境界の彼方|茅原実里||28291|경계의 저편|치하라 미노리
-J-POP|J-POP|光の旋律|Kalafina||28296|빛의 선율
-J-POP|J-POP|六兆年と一夜物語|kemu||28318|육조 년과 하룻밤 이야기|케무｜호리에 쇼타 堀江晶太
-J-POP|J-POP|妄想税|DECO*27||28322|망상세|데코니나
-J-POP|J-POP|夢幻|水樹奈々||28326|몽환|미즈키 나나
-J-POP|J-POP|迷宮バタフライ -diverse-|水樹奈々||28329|미궁 버터플라이 -diverse-|미즈키 나나
-J-POP|J-POP|僕の太陽|AKB48||28335|나의 태양|에케비포티에이
-J-POP|J-POP|空想フォレスト|じん||28344|공상 포레스트|진｜자연의 적P 自然の敵P
-J-POP|J-POP|夕景イエスタデイ|じん||28345|해 질 녘 예스터데이|진｜자연의 적P 自然の敵P
-J-POP|J-POP|純潔パラドックス|水樹奈々||28359|순결 패러독스|미즈키 나나
-J-POP|J-POP|純白サンクチュアリィ|茅原実里||28360|순백 생추어리|치하라 미노리
-J-POP|J-POP|息もできない|ZARD||28362|숨조차 쉴 수 없어
-J-POP|보컬로이드·버튜버|深海少女|ゆうゆ(Feat.初音ミク)||28363|심해소녀|유우유(Feat.하츠네 미쿠)
-J-POP|J-POP|弱虫モンブラン|DECO*27||28370|겁쟁이 몽블랑|데코니나
-J-POP|J-POP|如月アテンション|じん||28372|키사라기 어텐션|진｜자연의 적P 自然の敵P
-J-POP|J-POP|雨が降る|坂本真綾||28374|비가 내려|사카모토 마아야
-J-POP|J-POP|翼を広げて|ZARD||28378|날개를 펼치고
-J-POP|J-POP|人生リセットボタン|kemu||28379|인생 리셋 버튼|케무｜호리에 쇼타 堀江晶太
-J-POP|J-POP|残り風|いきものがかり||28383|남은 바람|이키모노가카리
-J-POP|보컬로이드·버튜버|調和 oto~with reflection~|KOKIA||28392|조화 oto~with reflection~
-J-POP|J-POP|地球最後の告白を|kemu||28393|지구 최후의 고백을|케무｜호리에 쇼타 堀江晶太
-J-POP|J-POP|創傷イノセンス|内田真礼||28396|창상 이노센스|우치다 마야
-J-POP|보컬로이드·버튜버|初音ミクの消失 -Dead End-|暴走P(Feat.初音ミク)||28402|하츠네 미쿠의 소실|cosMo@폭주P
-J-POP|J-POP|夏を待つセイル(帆)のように|ZARD||28412|여름을 기다리는 세일(돛)처럼
-J-POP|보컬로이드·버튜버|絵本-人柱アリス-|歪P(Feat.KAITO,MEIKO,初音ミク,鏡音リン,鏡音レン)||28416|그림책-인주 앨리스-|유가미P(Feat.KAITO,MEIKO,하츠네미쿠
-J-POP|보컬로이드·버튜버|恋愛裁判|40mP(Feat.初音ミク)||28424|연애재판|40미터P 40meterP
-J-POP|J-POP|Come|安室奈美恵||28428||아무로 나미에
-J-POP|J-POP|No More Words|浜崎あゆみ||28437||하마사키 아유미
-J-POP|J-POP|Passion|宇多田ヒカル||28439||우타다 히카루
-J-POP|J-POP|Startin'|浜崎あゆみ||28441||하마사키 아유미
-J-POP|J-POP|ひこうき雲|松任谷由実||28455|비행운|마츠토야 유미
-J-POP|J-POP|やさしさに包まれたなら|松任谷由実||28463|다정함에 감싸인다면|마츠토야 유미
-J-POP|J-POP|モアザンワーズ|坂本真綾||28484|모어 댄 워즈|사카모토 마아야
-J-POP|J-POP|アイム・ア・ビリーバー|SPYAIR||28490|아임 어 빌리버|스파이에어
-J-POP|J-POP|僕らの夏の夢|山下達郎||28528|우리들의 여름 꿈|야마시타 타츠로
-J-POP|J-POP|UNISONIA|TRUE||28545
-J-POP|J-POP|ねぇ|Perfume||28551|있잖아
-J-POP|J-POP|Your Heaven|YUI||28555||유이
-J-POP|J-POP|Lock On|YUI||28563||유이
-J-POP|J-POP|CANDY CANDY|きゃりーぱみゅぱみゅ||28567||캬리 파뮤파뮤
 J-POP|J-POP|眠り姫|SEKAI NO OWARI||28570|잠자는 공주|세카이노 오와리
-J-POP|J-POP|firefly|BUMP OF CHICKEN||28571||범프 오브 치킨 Bump of Chicken
-J-POP|J-POP|Vitalization(戦姫絶唱シンフォギアＧ OP)|水樹奈々||28589|(전희절창심포기어 G OP)|미즈키 나나
 J-POP|J-POP|僕が死のうと思ったのは|中島美嘉||28591|내가 죽으려고 생각한 것은|나카시마 미카
-J-POP|J-POP|虹を待つ人|BUMP OF CHICKEN||28592|무지개를 기다리는 사람|범프 오브 치킨 Bump of Chicken
-J-POP|J-POP|アレルヤ|Kalafina||28595|알렐루야
 J-POP|J-POP|MAD HEAD LOVE|米津玄師||28596||요네즈 켄시
-J-POP|J-POP|スノーマジックファンタジー|SEKAI NO OWARI||28604|스노우 매직 판타지|세카이노 오와리
-J-POP|J-POP|ピエロ|SEKAI NO OWARI||28608|피에로|세카이노 오와리
-J-POP|J-POP|Mighty Long Fall|ONE OK ROCK||28609||원 오크 록
-J-POP|J-POP|Rain|YUI||28618||유이
-J-POP|J-POP|君と羊と青|RADWIMPS||28624|너와 양과 파랑|래드윔프스
-J-POP|J-POP|Blue Moon|水樹奈々||28640||미즈키 나나
-J-POP|J-POP|時ノ雨、最終戦争|Orangestar||28650|시간의 비、최종전쟁|오렌지스타
 J-POP|보컬로이드·버튜버|スキキライ|HoneyWorks(Feat.鏡音リン,鏡音レン)||28651|좋아 싫어|(Feat.카가미네린,카가미네렌)
 J-POP|애니 OST|太陽のFlare Sherbet(プリパラ OST)|久保田未夢||28652|태양의 Flare Sherbet|쿠보타 미유 프리파라 OST
 J-POP|보컬로이드·버튜버|脱法ロック|Neru(Feat.鏡音レン)||28654|탈법 록|네루
-J-POP|J-POP|みんながみんな英雄|AI||28655|모두가 모두 영웅
 J-POP|애니 OST|青空のラプソディ(小林さんちのメイドラゴン OP)|fhana||28658|푸른 하늘의 랩소디|고바야시네 메이드래곤 OP
 J-POP|애니 OST|嘘の火花(クズの本懐 OP)|96猫||28659|거짓말의 불꽃|쿠로네코 쓰레기의 본망 OP
 J-POP|보컬로이드·버튜버|アサガオの散る頃に|じっぷす(Feat.初音ミク)||28661|나팔꽃 질 무렵에|츠유
 J-POP|애니 OST|一滴の影響(青の祓魔師京都不浄王篇 OP)|UVERworld||28662|한 방울의 영향|청의 엑소시스트 교토부정왕편 OP
 J-POP|애니 OST|あの日タイムマシン(続夏目友人帳 OP)|LONG SHOT PARTY||28663|그 날 타임머신|나츠메 우인장 2기 OP
-J-POP|애니 OST|薔薇のように咲いて 桜のように散って(ドラマ'せいせいするほど、愛してる' OST)|松田聖子||28664|장미처럼 피어나 벚꽃처럼 지고|마츠다 세이코
-J-POP|J-POP|会心の一撃|RADWIMPS||28665|회심의 일격|래드윔프스
-J-POP|J-POP|We are|ONE OK ROCK||28668||원 오크 록
 J-POP|보컬로이드·버튜버|ケッペキショウ|すこっぷ(Feat.GUMI)||28673|결벽증|스코프
 J-POP|보컬로이드·버튜버|脱獄|Neru(Feat.鏡音リン)||28674|탈옥|네루
 J-POP|보컬로이드·버튜버|妄想感傷代償連盟|DECO*27(Feat.初音ミク)||28676|망상감상대상연맹|데코니나
-J-POP|애니 OST|ようこそジャパリパークへ(けものフレンズ OP)|どうぶつビスケッツxPPP||28677|어서오세요 자파리 파크로|도우부츠비스킷,페파푸 케모노 프렌즈 OP
-J-POP|J-POP|LOSER|米津玄師||28686||요네즈 켄시
 J-POP|보컬로이드·버튜버|金曜日のおはよう|HoneyWorks(Feat.GUMI)||28689|금요일의 좋은 아침
-J-POP|J-POP|Starting Now(この美術部には問題がある! OP)|水樹奈々||28690|(이 미술부에는 문제가 있다! OP)|미즈키 나나
-J-POP|J-POP|青春の瞬き(Le Moment)|椎名林檎||28692|청춘의 반짝임|시이나 링고
-J-POP|J-POP|サヨナラの意味|乃木坂46||28693|안녕의 의미|노기자카46
-J-POP|J-POP|SOS|SEKAI NO OWARI||28694||세카이노 오와리
-J-POP|보컬로이드·버튜버|白い雪のプリンセスは|のぼる↑Ｐ(Feat.初音ミク)||28695|하얀 눈의 프린세스는|노보루↑
-J-POP|J-POP|時よ|星野源||28698|시간이여|호시노 겐
 J-POP|애니 OST|恋をしたのは(映画'聲の形' OST)|aiko||28703|사랑을 한 것은|아이코
 J-POP|애니 OST|ヒトリゴト(エロマンガ先生 OP)|ClariS||28707|혼잣말|에로망가 선생 OP
 J-POP|애니 OST|今日もサクラ舞う暁に(銀魂 OP)|CHiCO with HoneyWorks||28708|오늘도 벚꽃 흩날리는 새벽에|은혼 OP
@@ -3377,16 +2859,12 @@ J-POP|애니 OST|ぼくのフレンド(けものフレンズ ED)|みゆはん||2
 J-POP|보컬로이드·버튜버|太陽系デスコ|ナユタン星人(Feat.初音ミク)||28717|태양계 디스코|나유탄 성인
 J-POP|보컬로이드·버튜버|雨き声残響|Orangestar(Feat.IA)||28718|빗소리 잔향|오렌지스타
 J-POP|애니 OST|背中越しのチャンス(ドラマ'ボク、運命の人です。' OST)|亀と山P||28719|등 너머의 찬스|카메토 야마P 드라마 '나, 운명의 사람입니다' OST
-J-POP|보컬로이드·버튜버|踊れオーケストラ|YASUHIRO(康寛)(Feat.IA)||28725|춤춰라 오케스트라|야스히로
 J-POP|보컬로이드·버튜버|ツギハギスタッカート|とあ(Feat.初音ミク)||28728|누덕누덕 스타카토|토아
-J-POP|보컬로이드·버튜버|Heart A La Mode|DECO*27(Feat.初音ミク)||28730|하트 아 라 모드|데코니나
 J-POP|애니 OST|渡月橋 ~君 想ふ~(劇場版'名探偵コナンから紅の恋歌' 主題歌)|倉木麻衣||28732|도게쓰쿄 ~너를 그리며~|쿠라키 마이 극장판 '명탐정 코난 진홍의 연가' 주제가
 J-POP|보컬로이드·버튜버|砂の惑星|ハチ(Feat.初音ミク)||28736|모래의 행성 ( + 하츠네 미쿠 )|요네즈 켄시
 J-POP|J-POP|だってアタシのヒーロー。(僕のヒーローアカデミア ED)|LiSA||28738|왜냐면 내 히어로니까。|리사 LISA
 J-POP|애니 OST|クライマー(ハイキュー!! セカンドシーズン ED)|Galileo Galilei||28739|클라이머|하이큐 세컨드 시즌 ED
 J-POP|애니 OST|英雄 運命の詩(Fate/Apocrypha OP)|EGOIST||28742|영웅 운명의 시|Fate/Apocrypha OP
-J-POP|보컬로이드·버튜버|黒猫|赤髪(Feat.GUMI)||28745|검은 고양이|아카가미
-J-POP|보컬로이드·버튜버|ヒバナ|DECO*27(Feat.初音ミク)||28747|히바나|데코니나
 J-POP|보컬로이드·버튜버|ストリーミングハート|DECO*27(Feat.初音ミク)||28753|스트리밍 하트|데코니나
 J-POP|보컬로이드·버튜버|愛言葉|DECO*27(Feat.初音ミク)||28756|사랑의 말|데코니나
 J-POP|J-POP|ナンセンス文学|Eve||28757|난센스 문학|이브
@@ -3394,77 +2872,43 @@ J-POP|애니 OST|全力☆Summer!(アホガール OP)|angela||28760|전력 ☆ S
 J-POP|애니 OST|くちづけDiamond(山田くんと7人の魔女 OP)|WEAVER||28762|입맞춤 Diamond|야마다군과 7인의 마녀 OP
 J-POP|애니 OST|自力本願レボリューション(暗殺教室 OP)|3年E組うた担||28763|자력 본원 레볼루션|3학년E반노래담당 암살교실 OP
 J-POP|보컬로이드·버튜버|拝啓ドッペルゲンガー|kemu(Feat.GUMI)||28764|친애하는 도플갱어에게|케무｜호리에 쇼타 堀江晶太
-J-POP|J-POP|Daylight|嵐||28768||아라시
-J-POP|애니 OST|明日はどこから(ドラマ'わろてんか' 主題歌)|松たか子||28771|내일은 어디부터|마츠 타카코 드라마 '와로텐카' 주제가
-J-POP|애니 OST|つなぐ(映画'忍びの国' OST)|嵐||28772|이어준다|아라시 영화 '시노비의 나라' OST
-J-POP|J-POP|Finally|安室奈美恵||28774||아무로 나미에
 J-POP|애니 OST|花の唄(Fate/stay night -Heaven's Feel- OST)|Aimer||28775|꽃의 노래|에메
 J-POP|보컬로이드·버튜버|ウミユリ海底譚|n-buna(Feat.初音ミク)||28777|갯나리 해저담|나부나
 J-POP|애니 OST|未来の僕らは知ってるよ(ラブライブ!サンシャイン!! OP)|Aqours||28778|미래의 우리는 알고 있어|러브라이브 선샤인 OP
-J-POP|J-POP|メリュー|n-buna||28781|메류|나부나
 J-POP|애니 OST|にめんせい☆ ウラオモテライフ!(干物妹!うまるちゃん OST)|田中あいみ||28786|양면성 ☆ 우라오모테 라이프!|다나카 아이미 말린생선 여동생 우마루짱 OST
-J-POP|애니 OST|マジLOVEレジェンドスター(うたの☆プリンスさまっ♪マジLOVEレジェンドスター OST)|ST☆RISH||28791|진심 LOVE 레전드 스타|노래의 왕자님 진심 LOVE 레전드 스타 OST
-J-POP|애니 OST|ノンファンタジー(いつだって僕らの恋は10センチだった。OP)|LIPxLIP||28792|논 판타지|언제나 우리의 사랑은 10cm였다. OP
-J-POP|J-POP|春雷|米津玄師||28795|춘뢰|요네즈 켄시
-J-POP|애니 OST|決めたよ Hand In Hand(ラブライブ!サンシャイン!! OST)|Aqours||28801|결정했어 Hand In Hand|러브라이브 선샤인 OST
 J-POP|애니 OST|旅立ちのうた(暗殺教室 OST)|3年E組うた担||28802|여행을 떠나는 노래|3학년E반노래담당 암살교실 OST
 J-POP|보컬로이드·버튜버|世界寿命と最後の一日|スズム(Feat.GUMI)||28806|세계 수명과 마지막 하루|스즈무
-J-POP|J-POP|長く短い祭|椎名林檎||28807|길고 짧은 축제|시이나 링고
 J-POP|J-POP|Ash(Fate/Apocrypha OP)|LiSA||28808||리사 LISA
 J-POP|J-POP|サザンカ|SEKAI NO OWARI||28810|산다화|세카이노 오와리
-J-POP|J-POP|空奏列車|Orangestar||28812|공주열차|오렌지스타
 J-POP|보컬로이드·버튜버|病名は愛だった|Neru(Feat.鏡音リン,鏡音レン)||28815|병명은 사랑이었다(feat.z'5)|네루
 J-POP|J-POP|CLEAR(カードキャプターさくら OP)|坂本真綾||28818|(카드캡터체리 클리어카드 OP)|사카모토 마아야
 J-POP|J-POP|お気に召すまま|Eve||28820|마음에 드시는 대로|이브
 J-POP|애니 OST|ルンがピカッと光ったら(マクロスΔ ED)|ワルキューレ||28821|룬이 반짝 빛나면|발큐레 마크로스 Δ ED
 J-POP|애니 OST|ドラえもん(映画'ドラえもんのび太の宝島' OST)|星野源||28823|도라에몽|호시노 겐
-J-POP|애니 OST|勇気はどこに? 君の胸に!(ラブライブ!サンシャイン!! ED)|Aqours||28827|용기는 어디에? 너의 가슴에!|러브라이브 선샤인 ED
-J-POP|보컬로이드·버튜버|大嫌いなはずだった。(ずっと前から好きでした。~告白実行委員会~ OST)|HoneyWorks(Feat.GUMI,初音ミク)||28828|엄청 싫어해야 했었어.|(Feat.GUMI,하츠네 미쿠) 예전부터 계속 좋아했어. ~고백실행위원회~ OST
 J-POP|J-POP|Ref:rain(恋は雨上がりのように ED)|Aimer||28832|(사랑은 비가 갠 뒤처럼 ED)|에메
 J-POP|보컬로이드·버튜버|イドラのサーカス|Neru(Feat.鏡音リン)||28833|이돌라의 서커스|네루
 J-POP|애니 OST|さよならエレジー(ドラマ'トドメの接吻' OST)|菅田将暉||28834|안녕 엘레지|스다 마사키
-J-POP|애니 OST|笑一笑~シャオイーシャオ!~(映画'クレヨンしんちゃん爆盛! カンフーボーイズ~拉麺大乱~' OST)|ももいろクローバーZ||28836|소일소 ~샤오이샤오~|모모이로 클로버 Z 영화 '짱구는 못말려 폭성! 쿵푸 보이즈 ~라면 대란~' OST
 J-POP|애니 OST|センパイ。(好きになるその瞬間を。~告白実行委員会~ OP)|HoneyWorks meets TrySail||28837|센빠이.|좋아하게 되는 그 순간을. ~고백실행위원회~ OP
-J-POP|애니 OST|Journey(映画'中二病でも恋がしたい!-Take On Me-' OST)|ZAQ||28840|(영화'중2병이라도사랑이하고싶어-Take On Me-' OST)|자쿠
-J-POP|애니 OST|オレンジ(四月は君の嘘 ED)|7!!||28841|오렌지|세븐웁스 4월은 너의 거짓말 ED
-J-POP|J-POP|Play A Love Song|宇多田ヒカル||28842||우타다 히카루
-J-POP|애니 OST|言わないけどね。(からかい上手の高木さん OP)|大原ゆい子||28844|말은 안 하지만.|오오하라 유이코 놀리고 싶은 타카기 양 OP
-J-POP|애니 OST|友よ~この先もずっと...(映画'クレヨンしんちゃん爆睡!ユメミーワールド大突撃' OST)|ケツメイシ||28855|친구여 ~앞으로도 쭉...~|케츠메이시 영화 '짱구는 못말려 폭쇄! 꿈꾸세요 월드 대돌격' OST
 J-POP|애니 OST|トリカゴ(ダーリンインザフランキス ED)|XX:me||28856|새장|키스미 달링 인 더 프랑키스 ED
-J-POP|애니 OST|アイラブユー(映画'となりの怪物くん' OST)|西野カナ||28857|아이 러브 유|니시노 카나 영화 '이웃집 괴물군' OST
-J-POP|J-POP|アップデート|miwa||28859|업데이트
-J-POP|J-POP|らしさ|SUPER BEAVER||28860|다움|슈퍼 비버
 J-POP|애니 OST|シンデレラガール(ドラマ'花のち晴れ~花男NEXT SEASON~' OST)|King & Prince||28870|신데렐라 걸|드라마 '꽃보다 맑음 ~꽃남 NEXT SEASON~' OST
-J-POP|J-POP|Teacher Teacher|AKB48||28872||에케비포티에이
 J-POP|보컬로이드·버튜버|ハローディストピア|まふまふ(Feat.鏡音リン,鏡音レン)||28873|헬로 디스토피아|마후마후
 J-POP|J-POP|KISS OF DEATH(ダーリンインザフランキス OP)|中島美嘉||28875|(달링 인 더 프랑키스 OP)|나카시마 미카
-J-POP|애니 OST|奇跡(映画'今夜、ロマンス劇場で' OST)|Che'Nelle||28876|기적|영화 '오늘 밤, 로맨스 극장에서' OST
 J-POP|애니 OST|言葉のいらない約束(NARUTO-ナルト-疾風伝 ED)|sana||28888|말이 필요 없는 약속|나루토 -질풍전- ED
 J-POP|애니 OST|日曜日の秘密(ずっと前から好きでした。~告白実行委員会~ OST)|HoneyWorks meets CHiCO & sana||28889|일요일의 비밀|예전부터 계속 좋아했어. ~고백실행위원회~ OST
-J-POP|애니 OST|流星(ソードアート・オンラインオルタナティブガンゲイル・オンライン OP)|藍井エイル||28890|유성|아오이 에일 소드 아트 온라인 얼터너티브 건 게일 온라인 OP
-J-POP|보컬로이드·버튜버|アイノカタチ(ドラマ'義母と娘のブルース' OST)|MISIA(Feat.HIDE(GReeeeN))||28895|사랑의 형태|그린
 J-POP|애니 OST|ステップアップLove(血界戦線 ED)|DAOKO X 岡村靖幸||28899|스텝업 Love|DAOKO X 오카무라 야스유키 혈계전선 ED
 J-POP|애니 OST|シャンパンゴールド(ヒプノシスマイク)|木島隆一||28901|샴페인 골드|키지마 류우이치 힙노시스마이크
 J-POP|애니 OST|ロングホープ・フィリア(僕のヒーローアカデミア THE MOVIE~２人の英 OST)|菅田将暉||28904|롱 호프 필리아|스다 마사키
-J-POP|애니 OST|大不正解(映画'銀魂2 掟は破るためにこそある' OST)|back number||28910|대오답|백 넘버
 J-POP|애니 OST|アイデア(ドラマ'半分、青い。' OST)|星野源||28911|아이디어|호시노 겐
 J-POP|애니 OST|ヒカリ証明論(銀魂銀ノ魂篇 ED)|CHiCO with HoneyWorks||28912|빛 증명론|은혼 은혼편 ED
 J-POP|J-POP|風に吹かれても|欅坂46||28913|바람에 흩날려도|케야키자카46
 J-POP|애니 OST|ミッション! 健・康・第・イチ(はたらく細胞 OP)|花澤香菜,前野智昭,小野大輔,井上喜久子||28914|미션! 건·강·제·일|하나자와 카나,마에노 토모아키,오노 다이스케,이노우에 키쿠코 일하는 세포 OP
-J-POP|애니 OST|暁の鎮魂歌(進撃の巨人 3rd ED)|Linked Horizon||28915|새벽의 진혼가|진격의 거인 3기 ED
-J-POP|J-POP|話がしたいよ|BUMP OF CHICKEN||28920|이야기하고 싶어|범프 오브 치킨 Bump of Chicken
-J-POP|애니 OST|君のせい(青春ブタ野郎はバニーガール先輩の夢を見ない OP)|the peggies||28931|너 때문이야|청춘 돼지는 바니걸 선배의 꿈을 꾸지 않는다 OP
 J-POP|보컬로이드·버튜버|廃墟の国のアリス|まふまふ(Feat.初音ミク)||28934|폐허의 나라의 앨리스|마후마후
 J-POP|애니 OST|ファンファーレ(映画'君の膵臓をたべたい' OST)|sumika||28937|팡파레|스미카
 J-POP|보컬로이드·버튜버|走れ|KEI(Feat.GUMI)||28939|달려
-J-POP|J-POP|Illumination|SEKAI NO OWARI||28941|일루미네이션|세카이노 오와리
 J-POP|J-POP|生きていたんだよな|あいみょん||28946|살아 있었던 거구나|아이묭
-J-POP|애니 OST|ドラマチックLOVE(映画'KING OF PRISM by PrettyRhythm' OST)|Various Artists||28949|드라마틱 LOVE|영화 'KING OF PRISM by PrettyRhythm' OST
 J-POP|애니 OST|ティアドロップス(BanG Dream! OST)|Poppin'Party||28951|티어드롭스|BanG Dream! OST
 J-POP|애니 OST|今夜このまま(ドラマ'獣になれない私たち' OST)|あいみょん||28955|오늘 밤 이대로|아이묭
-J-POP|J-POP|POP VIRUS|星野源||28958||호시노 겐
 J-POP|애니 OST|熱色スターマイン(BanG Dream! OST)|Roselia||28960|열색 스타마인|BanG Dream! OST
-J-POP|보컬로이드·버튜버|ロキ|みきとP(Feat.鏡音リン)||28961|로키|미키토P
 J-POP|보컬로이드·버튜버|ジグソーパズル|まふまふ(Feat.鏡音レン)||28963|직소 퍼즐|마후마후
 J-POP|애니 OST|プロローグ(ドラマ'中学聖日記' OST)|Uru||28967|프롤로그|우루
 J-POP|J-POP|幸せ|back number||28968|행복|백 넘버
@@ -3475,507 +2919,191 @@ J-POP|애니 OST|男の勲章(ドラマ'今日から俺は!!' OST)|嶋大輔||28
 J-POP|애니 OST|チグリジア(ヒプノシスマイク)|伊東健人||28982|치그리지아|이토우 켄토 힙노시스마이크
 J-POP|애니 OST|ドラえもんのうた(ドラえもんOST)|山野さと子||28986|도라에몽의 노래|야마노 사토코 도라에몽 OST
 J-POP|J-POP|ヒューマノイド|ずっと真夜中でいいのに。||28992|휴머노이드|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
-J-POP|애니 OST|ラブ・ドラマティック(かぐや様は告らせたい〜天才たちの恋愛頭脳戦〜 OP)|鈴木雅之(Feat.伊原六花)||28995|러브 드라마틱|스즈키 마사유키(Feat.이하라 릿카) 카구야 님은 고백받고 싶어 ~천재들의 연애 두뇌전~ OP
-J-POP|애니 OST|センチメンタルクライシス(かぐや様は告らせたい〜天才たちの恋愛頭脳戦〜 ED)|halca||28996|센티멘털 크라이시스|카구야 님은 고백받고 싶어 ~천재들의 연애 두뇌전~ ED
 J-POP|애니 OST|五等分の気持ち(五等分の花嫁 OP)|中野家の五つ子||28997|오등분의 마음|나카노케노 이츠츠코 5등분의 신부 OP
-J-POP|J-POP|セカンド・ラブ|中森明菜||29853|세컨드 러브|나카모리 아키나
-J-POP|J-POP|愛は暗闇の中で|ZARD||29915|사랑은 어둠 속에서
-J-POP|J-POP|a little waltz|DREAMS COME TRUE||29925||드림스 컴 트루 Dreams Come True
-J-POP|J-POP|WINTER SONG|DREAMS COME TRUE||29930||드림스 컴 트루 Dreams Come True
-J-POP|J-POP|駅|竹内まりや||29968|역|타케우치 마리야
-J-POP|J-POP|世田谷ラブストーリー|back number||52404|세타가야 러브스토리|백 넘버
 J-POP|J-POP|愛とか恋とか|Novelbright||52405|사랑이라든지 애정이라든지|노벨브라이트
-J-POP|J-POP|Sanitizer|Official髭男dism||52406||오피셜 히게단디즘
-J-POP|J-POP|ツキミソウ|Novelbright||52408|달맞이꽃|노벨브라이트
-J-POP|애니 OST|天使と悪魔(TVアニメ 'ONE PIECE' OST)|GRe4N BOYZ||52409|천사와 악마|TV 애니메이션 '원피스' OST
-J-POP|J-POP|しわあわせ|Vaundy||52412|주름 맞추기|바운디
 J-POP|애니 OST|恋だろ(ドラマ 'やんごとなき一族' OST)|wacci||52413|사랑이잖아|와치
-J-POP|애니 OST|走れSAKAMOTO(TVアニメ 'SAKAMOTO DAYS' OST)|Vaundy||52416|달려라 SAKAMOTO|바운디
-J-POP|J-POP|うらみつらみきわみ|Official髭男dism||52420|원통하기 그지없어|오피셜 히게단디즘
 J-POP|애니 OST|よふかしのうた(TVアニメ 'よふかしのうた' OST)|Creepy Nuts||52421|철야의 노래|크리피 넛츠
-J-POP|애니 OST|いきどまり(映画 '平場の月' OST)|星野源||52422|막다른 곳|호시노 겐
-J-POP|J-POP|プレイシック|ヨルシカ||52424|플레이시크|요루시카
 J-POP|애니 OST|恋風邪にのせて('彼とオオカミちゃんには騙されない' OST)|Vaundy||52428|사랑 감기에 실려|바운디
 J-POP|J-POP|狭心症|RADWIMPS||52429|협심증|래드윔프스
-J-POP|J-POP|死神|米津玄師||52430|사신|요네즈 켄시
-J-POP|J-POP|Underdog|Eve||52431||이브
-J-POP|J-POP|ツキマシテハ|Mrs. GREEN APPLE||52432|그러므로|미세스 그린 애플 Mrs. Green Apple
-J-POP|J-POP|ばらばら|星野源||52433|뿔뿔이|호시노 겐
-J-POP|애니 OST|ブラッド サーキュレーター(TVアニメ 'NARUTO-ナルト-疾風伝' OST)|ASIAN KUNG-FU GENERATION||52435|블러드 서큘레이터|아시안 쿵푸 제너레이션
-J-POP|애니 OST|ねっこ(ドラマ '海に眠るダイヤモンド' OST)|King Gnu||52436|뿌리|킹 누
-J-POP|애니 OST|コトノハ - Kotonoha(ドラマ '夫に間違いありません' OST)|tuki.||52438|코토노하|츠키.
-J-POP|애니 OST|メンタルレンタル(TVアニメ '勇者のクズ' OST)|紫今||52439|멘탈 렌탈|무라사키 이마
-J-POP|애니 OST|Make Me Wonder(TVアニメ 'ダーウィン事変' OST)|Official髭男dism||52441|(TV애니 '다윈 사변' OST)|오피셜 히게단디즘
-J-POP|J-POP|最低な君に贈る歌|優里||52442|최악인 너에게 보내는 노래|유우리
-J-POP|J-POP|どうしてもどうしても(NHKウィンタースポーツテーマソング)|back number||52443|어떻게든 어떻게든|백 넘버
-J-POP|J-POP|Darma Grand Prix|RADWIMPS||52445||래드윔프스
-J-POP|애니 OST|新宝島(映画 'バクマン' OST)|サカナクション||52446|신보물섬|사카낙션
-J-POP|J-POP|銀河街の悪夢|SEKAI NO OWARI||52448|은하거리의 악몽|세카이노 오와리
 J-POP|보컬로이드·버튜버|高音厨音域テスト|木村わいP(Feat.初音ミク)||52449|고음충 음역 테스트|키무라 와이피이(Feat.하츠네 미쿠)
-J-POP|J-POP|ハイパー ベンチレイション|RADWIMPS||52451|과호흡|래드윔프스
-J-POP|애니 OST|世界が終わりました(ドラマ '再会 サイレントトゥルース' OST)|優里||52452|세계가 끝났습니다|유우리
-J-POP|J-POP|春を告げる|yama||52453|봄을 고하다|야마
-J-POP|J-POP|あぁ、もう。|Saucy Dog||52457|아아、정말。|사우시 독
-J-POP|애니 OST|灯火(ドラマ '東京ラブストーリー' OST)|Vaundy||52460|등불|바운디
 J-POP|애니 OST|革命道中 -On The Way(TVアニメ 'ダンダダン' 第2期 OST)|アイナ・ジ・エンド||52461|혁명 도중|아이나 디 엔드
-J-POP|애니 OST|茜(劇場版 '僕の心のヤバイやつ' OST)|ヨルシカ||52462|아카네|요루시카
-J-POP|애니 OST|もう何もいらない未来(劇場版総集編 'ガールズバンドクライ' OST)|トゲナシトゲアリ||52463|더 이상 아무것도 필요 없는 미래|토게나시 토게아리
 J-POP|보컬로이드·버튜버|酔いどれ知らず|Kanaria(Feat.GUMI)||52465|취한 줄도 모르고|카나리아
-J-POP|J-POP|青春病|藤井風||52466|청춘병|후지이 카제
 J-POP|보컬로이드·버튜버|モニタリング|DECO*27(Feat.初音ミク)||52468|모니터링|데코니나
-J-POP|J-POP|ミラーチューン|ずっと真夜中でいいのに。||52469|미러 튠|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
-J-POP|애니 OST|壱雫空(アニメ 'BanG Dream! It's MyGO!!!!!' OST)|MyGO!!!!!||52471|한 방울의 하늘|애니메이션 'BanG Dream! It's MyGO!!!!!' OST
 J-POP|J-POP|結|Saucy Dog||52473|맺음|사우시 독
-J-POP|J-POP|Tokyo Rendez-Vous|King Gnu||52474||킹 누
-J-POP|J-POP|異端なスター|Official髭男dism||52475|이단적인 스타|오피셜 히게단디즘
-J-POP|애니 OST|I(TVアニメ '僕のヒーローアカデミア FINAL SEASON' OST)|BUMP OF CHICKEN||52476|(TV애니 '나의 히어로 아카데미아 FINAL SEASON' OST)|범프 오브 치킨 Bump of Chicken
 J-POP|J-POP|泣き地蔵|Vaundy||52477|우는 지장|바운디
 J-POP|애니 OST|オドループ(アニメ '山田くんと7人の魔女' OST)|フレデリック||52479|오도루프|프레데릭
-J-POP|J-POP|プレゼント|SEKAI NO OWARI||52480|프레젠트|세카이노 오와리
-J-POP|J-POP|POP SONG(PlayStation CM)|米津玄師||52481||요네즈 켄시
-J-POP|애니 OST|カーニバル(Netflix '御手洗家、炎上する' OST)|Vaundy||52482|카니발|바운디
-J-POP|J-POP|悲しみはバスに乗って|マカロニえんぴつ||52484|슬픔은 버스를 타고|마카로니 엔피츠
-J-POP|J-POP|偉生人|Vaundy||52486|위생인|바운디
-J-POP|애니 OST|アンチノミー(アニメ 'NieR:Automata Ver1.1a' OST)|amazarashi||52487|안티노미|아마자라시
-J-POP|J-POP|負け犬に アンコールはいらない|ヨルシカ||52488|패배자에게 앵콜은 필요 없어|요루시카
-J-POP|애니 OST|風に乗る(劇場アニメ 'パリに咲くエトワール' OST)|緑黄色社会||52491|바람을 타고|녹황색사회
-J-POP|J-POP|花一匁(YouTubeプレミアム CM)|ずっと真夜中でいいのに。||52492|하나이치몬메|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
 J-POP|애니 OST|そんなbitterな話(ABEMA '花束とオオカミちゃんには騙されない' OST)|Vaundy||52493|그런 bitter한 이야기|바운디
-J-POP|J-POP|ガーデン|藤井風||52494|가든|후지이 카제
-J-POP|J-POP|レディメイド|Ado||52495|레디메이드|아도
-J-POP|J-POP|アネモネ|Novelbright||52496|아네모네|노벨브라이트
 J-POP|J-POP|勘冴えて悔しいわ|ずっと真夜中でいいのに。||52497|감이 좋아서 분해|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
-J-POP|보컬로이드·버튜버|少女A|椎名もた(Feat.鏡音リン)||52498|소녀A|시이나 모타｜포와포와P ぽわぽわP
-J-POP|J-POP|メディアノーチェ|ずっと真夜中でいいのに。||52502|메디아노체|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
-J-POP|J-POP|千鳥|ヨルシカ||52504|물떼새|요루시카
 J-POP|보컬로이드·버튜버|テレパシ|DECO*27(Feat.初音ミク)||52505|텔레파시|데코니나
-J-POP|보컬로이드·버튜버|きゅうくらりん|いよわ(Feat.可不)||52506|두근 어질|이요와
-J-POP|애니 OST|Anarchy(映画 'コンフィデンスマンJP 英雄編' OST)|Official髭男dism||52507|(영화 '컨피던스 맨 JP' OST)|오피셜 히게단디즘
-J-POP|J-POP|呼び声(NHK Vaundy 18祭 テーマソング)|Vaundy||52508|부르는 소리|바운디
-J-POP|애니 OST|Kill the Noise(TVアニメ '勇者刑に処す 懲罰勇者9004隊刑務記録' OST)|SPYAIR||52509|킬 더 노이즈(TV애니 '용사형에 처함 징벌용사 9004부대 형무기록' OST)|스파이에어
-J-POP|J-POP|レプリカント|ヨルシカ||52513|레플리칸트|요루시카
-J-POP|애니 OST|栞(映画 '14歳の栞' OST)|クリープハイプ||52514|책갈피|크리프하이프
 J-POP|보컬로이드·버튜버|ヴァンパイア|DECO*27(Feat.初音ミク)||52515|뱀파이어|데코니나
-J-POP|J-POP|日曜日|back number||52517|일요일|백 넘버
-J-POP|애니 OST|エンゼルシーク(ドラマ 'ヤンドク！' OST)|Ado||52518|엔젤 시크|아도
-J-POP|애니 OST|風のアンセム(TVアニメ 'とんがり帽子のアトリエ' OST)|Eve(Feat.suis from ヨルシカ)||52519|바람의 앤섬 feat. suis from 요루시카|이브
 J-POP|보컬로이드·버튜버|ラビットホール|DECO*27(Feat.初音ミク)||52520|래빗 홀|데코니나
-J-POP|J-POP|開幕宣言|Novelbright||52521|개막선언|노벨브라이트
-J-POP|J-POP|今更だって僕は言うかな|Saucy Dog||52524|이제 와서냐며 나는 말하려나|사우시 독
-J-POP|애니 OST|エルダーフラワー(映画 '人はなぜラブレターを書くのか' OST)|Official髭男dism||52527|엘더플라워|오피셜 히게단디즘
-J-POP|보컬로이드·버튜버|劣等上等|Giga(Feat.鏡音リン,鏡音レン)||52529|열등상등|기가P ギガP
-J-POP|J-POP|サクラキミワタシ - SAKURA KIMI WATASHI(ABEMA 恋愛番組 '今日, 好きになりました. 卒業編2024' 挿入歌)|tuki.||52530|벚꽃 너 나|츠키.
-J-POP|J-POP|夢花火(ゲーム '放置少女' TV CM)|Novelbright||52531|꿈불꽃|노벨브라이트
 J-POP|J-POP|助演男優賞|Creepy Nuts||52533|조연남우상|크리피 넛츠
-J-POP|애니 OST|よもすがら(ドラマ '時計館の殺人' OST)|ずっと真夜中でいいのに。||52535|밤새도록|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
 J-POP|보컬로이드·버튜버|フォニイ|ツミキ(Feat.可不)||52537|포니|츠미키
-J-POP|J-POP|名残り桜|AKB48||52538||에케비포티에이
 J-POP|J-POP|ゴーストアベニュー|Eve||52539|고스트 애비뉴|이브
-J-POP|J-POP|ヒッチコック|ヨルシカ||52541|히치콕|요루시카
-J-POP|J-POP|Sunny drop('コカコーラ ゼロシュガー' CM)|Novelbright||52543|('코카콜라 제로슈가' CM)|노벨브라이트
-J-POP|J-POP|犬かキャットかで 死ぬまで喧嘩しよう!|Official髭男dism||52548|개냐 고양이냐로 죽을 때까지 싸우자!|오피셜 히게단디즘
-J-POP|J-POP|ラストバージン|RADWIMPS||52549|라스트 버진|래드윔프스
-J-POP|J-POP|気まぐれ(メンズビオレ TV CM)|Vaundy||52550|변덕|바운디
 J-POP|애니 OST|リンジュー・ラヴ(ドラマ '100万回 言えばよかった' OST)|マカロニえんぴつ||52551|린쥬 러브|마카로니 엔피츠
-J-POP|J-POP|ショコラカタブラ(ロッテチョコレート60周年記念ＣＭソング)|Ado||52566|쇼콜라 카타브라|아도
 J-POP|J-POP|10年桜|AKB48||52567|10년 벚꽃|에케비포티에이
-J-POP|애니 OST|あした世界が終わるとしても(映画 'あした世界が終わるとしても' OST)|あいみょん||52568|내일 세상이 끝난다 하더라도|아이묭
 J-POP|애니 OST|二度寝(ドラマ '不適切にもほどがある！' OST)|CreepyNuts||52569|다시 잠들어|크리피 넛츠
 J-POP|애니 OST|曖昧ガール(TVアニメ '佐々木とピーちゃん' ED)|大西亜玖璃||52571|애매한 걸|아오니시 아구리 TV 애니메이션 '사사키와 피짱' ED
 J-POP|J-POP|言い訳Maybe|AKB48||52573|변명 Maybe|에케비포티에이
-J-POP|애니 OST|会いに行くのに(ドラマ 'アンメット ある脳外科医の日記' OST)|あいみょん||52574|만나러 갈 텐데|아이묭
-J-POP|애니 OST|谺する(映画 '劇場版 君と世界が終わる日に FINAL' OST)|菅田将暉||52575|메아리쳐|스다 마사키
-J-POP|애니 OST|さよーならまたいつか！ - Sayonara(ドラマ '虎に翼' OST)|米津玄師||52580|안녕 또 언젠가!|요네즈 켄시
-J-POP|J-POP|Shine Out|imase||52581||이마세
 J-POP|J-POP|Sleep Walking Orchestra(アニメ 'ダンジョン飯' OP)|BUMP OF CHICKEN||52582|(애니 '던전밥' OP)|범프 오브 치킨 Bump of Chicken
-J-POP|보컬로이드·버튜버|ニューダーリン|MARETU(Feat.初音ミク)||52583|뉴 달링|마레츠
-J-POP|애니 OST|相思相愛(映画 '名探偵コナン 100万ドルの五稜星' OST)|aiko||52584|상사상애|아이코
 J-POP|J-POP|ルバート|ヨルシカ||52592|루바토|요루시카
 J-POP|J-POP|RIVER|AKB48||52594||에케비포티에이
 J-POP|J-POP|UNDEAD|YOASOBI||52595||요아소비
-J-POP|애니 OST|ハミング(フジテレビ 'めざましどようび' OST)|幾田りら||52596|허밍|이쿠타 리라
 J-POP|애니 OST|LADYBUG(テレビ朝日 'サタデーステーション', 'サンデーステーション' OST)|緑黄色社会||52599|(TV ASAHI 'SATURDAY STATION', 'SUNDAY STATION' OST)|녹황색사회
 J-POP|애니 OST|誰我為(アニメ '僕のヒーローアカデミア' OP)|TK From 凛として時雨||52702|나는 누구를 위해|TK from 린토시테구레 TK from 凛として時雨 애니메이션 '나의 히어로 아카데미아' OP
 J-POP|J-POP|モノトーン(映画 'ふれる。' 主題歌)|YOASOBI||52703|모노톤|요아소비
-J-POP|J-POP|オトノケ - Otonoke(TVアニメ 'ダンダダン' OP)|Creepy Nuts||52704|오토노케|크리피 넛츠
 J-POP|J-POP|舞台に立って|YOASOBI||52705|무대에 서서|요아소비
 J-POP|애니 OST|無敵(アニメ 'WIND BREAKER' ED)|Young Kee||52706|무적|애니메이션 'WIND BREAKER' ED
 J-POP|보컬로이드·버튜버|ぴんく|MARETU(Feat.初音ミク)||52707|핑크|마레츠
-J-POP|J-POP|アポリア(アニメ 'チ。 ―地球の運動について―' ED)|ヨルシカ||52708|아포리아|요루시카
 J-POP|보컬로이드·버튜버|混沌ブギ|jon-YAKITORY(Feat.初音ミク)||52710|혼돈 부기|존 야키토리
 J-POP|J-POP|Sharon(ドラマ 'ドラマ''マウンテンドクター' 主題歌)|Official髭男dism||52711|Sharon(드라마 '마운틴닥터' 주제가)|오피셜 히게단디즘
 J-POP|J-POP|ウタカタララバイ(ウタ from ONE PIECE FILM RED)|Ado||52715|물거품 룰라바이|아도
 J-POP|J-POP|ギラギラ|Ado||52716|번쩍번쩍|아도
-J-POP|J-POP|ホムンクルス('僕のヒーローアカデミア THE MOVIE ユアネクスト' 主題歌)|Vaundy||52720|호문쿨루스|바운디
 J-POP|J-POP|familie(HONDA 'FREED' CM)|Mrs. GREEN APPLE||52721|familie(혼다 '프리드' CM)|미세스 그린 애플 Mrs. Green Apple
-J-POP|J-POP|カーテンコール(アニメ '僕のヒーローアカデミア' 7期 OP)|優里||52724|커튼콜|유우리
 J-POP|J-POP|がらくた(映画 ’ラストマイル’ 主題歌)|米津玄師||52725|잡동사니|요네즈 켄시
 J-POP|J-POP|斜陽(アニメ ’僕の心のヤバイやつ’ OP)|ヨルシカ||52726|사양|요루시카
-J-POP|J-POP|まちがいさがし|米津玄師||52728|틀린그림찾기|요네즈 켄시
-J-POP|J-POP|FEEL SO GOOD|SPYAIR||52730||스파이에어
-J-POP|애니 OST|嘘じゃない(映画 '好きでも嫌いなあまのじゃく' OST)|ずっと真夜中でいいのに。||52731|거짓이 아니야|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
-J-POP|애니 OST|サマータイムシンデレラ(ドラマ '真夏のシンデレラ' OST)|緑黄色社会||52732|서머타임 신데렐라|녹황색사회
 J-POP|애니 OST|ざらめ(ドラマ '降り積もれ孤独な死よ' OST)|あいみょん||52736|설탕|아이묭
 J-POP|J-POP|RED OUT('Spotify' CM)|米津玄師||52737|RED OUT ('Spotify' CM)|요네즈 켄시
-J-POP|J-POP|海のまにまに|YOASOBI||52738|바다가 이끄는 대로|요아소비
 J-POP|보컬로이드·버튜버|ビノミ|MARETU(Feat.初音ミク)||52742|비노미|마레츠
-J-POP|J-POP|海馬成長痛|ずっと真夜中でいいのに。||52743|해마성장통|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
-J-POP|애니 OST|言えない(ABEMA '今日, 好きになりました。' OST)|緑黄色社会||52744|말할 수 없어|녹황색사회
 J-POP|애니 OST|Habit(映画 'ホリックxxxHOLiC' OST)|SEKAI NO OWARI||52745|Habit (영화 '홀릭 xxxHOLiC' OST)|세카이노 오와리
-J-POP|애니 OST|忘れてください(ドラマ 'GO HOME~警視庁身元不明人相談室~' OST)|ヨルシカ||52746|잊어 주세요|요루시카
 J-POP|애니 OST|初心LOVE(ドラマ '消えた初恋' OST)|なにわ男子||52750|풋풋한 LOVE|나니와단시 드라마 '사라진 첫사랑' OST
-J-POP|J-POP|夏のせい('Apple Music' CM)|RADWIMPS||52751|여름 탓|래드윔프스
-J-POP|애니 OST|Episode X(劇場版 'ドクターX FINAL' OST)|Ado||52753|Episode X (극장판 '닥터X FIANL' OST)|아도
-J-POP|J-POP|The hole|King Gnu||52754||킹 누
-J-POP|애니 OST|世界のつづき(映画 'ONE PIECE FILM RED' OST)|Ado||52755|세계의 이어짐|아도
-J-POP|애니 OST|め組のひと('UQ mobile' CM)|RATS&STAR||52758|메구미의 사람|'UQ mobile' CM
 J-POP|J-POP|桜晴|優里||52760|벚꽃 맑음|유우리
-J-POP|애니 OST|沈丁花(ドラマ '二月の勝者 -絶対合格の教室-' OST)|DISH//||52763|서향화|딧슈
-J-POP|J-POP|ゆめうつつ|米津玄師||52764|비몽사몽|요네즈 켄시
-J-POP|애니 OST|プランA (TVアニメ '逃げ上手の若君' OST)|DISH//||52766|플랜 A|딧슈
-J-POP|J-POP|抜け空|Ado||52768|누케가라|아도
-J-POP|애니 OST|Shouted Serenade(TVアニメ '魔法科高校の劣等生' OST)|LiSA||52772|Shouted Serenade (TV애니 '마법과고교의 열등생' OST)|리사 LISA
 J-POP|J-POP|レオ|優里||52773|레오|유우리
 J-POP|애니 OST|風神(ドラマ 'ライオンの隠れ家' OST)|Vaundy||52775|풍신|바운디
-J-POP|J-POP|HELLO WORLD('ソニー デジタル一眼カメラα7C II' CM)|LiSA||52779|HELLO WORLD ('소니 컴팩트 풀프레임 카메라 α7C II' CM)|리사 LISA
-J-POP|J-POP|RISE UP|NiziU||52783
-J-POP|J-POP|うつくしい世界('出光興産' CM)|Aimer||52784|아름다운 세계|에메
-J-POP|애니 OST|QUEEN(アニメ 'シャングリラ・フロンティア' OST)|LiSA||52785|QUEEN (애니 '샹그릴라 프론티어' OST)|리사 LISA
-J-POP|애니 OST|メイド・イン・トキメキ♪(TVアニメ 'あんさんぶるスターズ!!' OST)|Ra*bits||52786|메이드 인 두근거림♪|TV 애니메이션 '앙상블 스타즈!!' OST
-J-POP|애니 OST|恋をして(映画 '366日' OST)|HY||52791|사랑을 하고|에이치와이
-J-POP|애니 OST|百花繚乱(TVアニメ '薬屋のひとりごと' OST)|幾田りら||52794|백화요란|이쿠타 리라
-J-POP|J-POP|死の魔法|SEKAI NO OWARI||52805|죽음의 마법|세카이노 오와리
-J-POP|J-POP|merry-go-round|緑黄色社会||52806||녹황색사회
 J-POP|보컬로이드·버튜버|ホワイトハッピー|MARETU(Feat.初音ミク)||52807|화이트 해피|마레츠
-J-POP|애니 OST|スケッチ(映画 'ドラえもん のび太の絵世界物語' OST)|あいみょん||52810|스케치|아이묭
-J-POP|애니 OST|空の箱(井芹仁菜,河原木桃香)(TVアニメ 'ガールズバンドクライ' OST)|トゲナシトゲアリ||52811|빈 상자 (이세리 니나、카와라기 모모카)|토게나시 토게아리
-J-POP|J-POP|君の夢を聞きながら, 僕は笑えるアイデアを!|あいみょん||52813|너의 꿈을 들으며、나는 웃을 수 있는 아이디어를!|아이묭
-J-POP|J-POP|ReawakeR (feat. Felix of Stray Kids)|LiSA||52816||리사 LISA
-J-POP|애니 OST|花(ドラマ 'いちばんすきな花' OST)|藤井風||52820|꽃|후지이 카제
-J-POP|보컬로이드·버튜버|桜日和とタイムマシン|Ado,初音ミク||52821|벚꽃 날씨와 타임머신 with 하츠네 미쿠|아도
-J-POP|J-POP|DREAMER|幾田りら||52823||이쿠타 리라
-J-POP|J-POP|チェックのワンピース|back number||52824|체크무늬 원피스|백 넘버
 J-POP|애니 OST|メリーゴーランド(映画 'かがみの孤城' OST)|優里||52825|회전목마|유우리
-J-POP|애니 OST|Azalea(Netflixシリーズ 'さよならのつづき' OST)|米津玄師||52828|(Netflix시리즈  '이별, 그 뒤에도' OST)|요네즈 켄시
-J-POP|애니 OST|空白とカタルシス(アニメ 'ガールズバンドクライ' OST)|トゲナシトゲアリ||52830|공백과 카타르시스|토게나시 토게아리
 J-POP|애니 OST|愛♡スクリ~ム!( 'ラブライブ!' OST)|AiScReam||52832|사랑 ♡ 스크리~ㅁ!|'러브라이브!' OST
 J-POP|J-POP|Vinyl|King Gnu||52835||킹 누
-J-POP|J-POP|Overflow|King Gnu||52838||킹 누
-J-POP|애니 OST|EVERBLUE(アニメ 'ブルーピリオド' OST)|Omoinotake||52839|(애니 '블루 피리어드' OST)|오모이노타케
-J-POP|애니 OST|KawaiiってMagic('映画おしりたんてい スター・アンド・ムーン' OST)|FRUITS ZIPPER||52842|귀여워 매직|'영화 엉덩이 탐정 스타 앤 문' OST
-J-POP|보컬로이드·버튜버|アイタイナシーカー('白猫プロジェクト' OST)|DECO*27(Feat.初音ミク)||52845|사랑하고 싶은 시커|데코니나
-J-POP|애니 OST|ロックンロールは鳴り止まないっ('劇場版 神聖かまってちゃん ロックンロールは鳴り止まないっ' OST)|神聖かまってちゃん||52846|로큰롤은 멈추지 않아|신세이 카맛테쨩
-J-POP|J-POP|破裂|King Gnu||52849|파열|킹 누
-J-POP|J-POP|リズム６４(SHISEIDO BEAUTY WELLNESS OFFICIAL SONG)|あいみょん||52850|리듬 64|아이묭
-J-POP|애니 OST|異星人と熱帯夜(映画 'サマーフィルムにのって' OST)|Cody・Lee(李)||52851|외계인과 열대야|Cody Lee 영화 '서머 필름을 타고' OST
-J-POP|J-POP|どうせ死ぬなら|あいみょん||52853|어차피 죽을 거라면|아이묭
-J-POP|애니 OST|キミがいれば (暗殺者ヴァージョン)(映画 '名探偵コナン 瞳の中の暗殺者' OST)|伊織||52854|너가 있다면 (암살자 버전)|이오리 영화 '명탐정 코난 눈동자 속의 암살자' OST
-J-POP|J-POP|ア・プリオリ|Mrs. GREEN APPLE||52856|아・프리오리|미세스 그린 애플 Mrs. Green Apple
-J-POP|J-POP|私|星野源||52857|나|호시노 겐
 J-POP|J-POP|ビリミリオン|優里||52860|빌리밀리언|유우리
-J-POP|J-POP|満ちてゆく|藤井風||52862|차올라 가|후지이 카제
-J-POP|J-POP|Mine or Yours('綾鷹' CM)|宇多田ヒカル||52864|('아야타카' CM)|우타다 히카루
-J-POP|애니 OST|メタルなかよし('VS.超特急' ED)|超特急||52865|메탈 친구|쵸우톳큐우 'VS. 초특급' ED
 J-POP|J-POP|StaRt|Mrs. GREEN APPLE||52866||미세스 그린 애플 Mrs. Green Apple
-J-POP|애니 OST|こっから(ドラマ 'だが、情熱はある' OST)|SixTONES||52867|여기서부터|드라마 '그러나, 정열은 있어' OST
-J-POP|애니 OST|ハレンチ(ABEMA '隣の恋は青く見える3' OST)|ちゃんみな||52868|파렴치|챤미나
-J-POP|애니 OST|シネマ(ドラマ 'アンサンブル' OST)|aiko||52870|시네마|아이코
-J-POP|J-POP|LOVE LINE(Japanese Ver.)|NiziU||52872
-J-POP|J-POP|BE CLASSIC|JO1||52873
-J-POP|J-POP|Shining day|NiziU||52875
 J-POP|애니 OST|インソムニア(映画 'マイホームヒーロー' OST)|Eve||52876|인섬니아|이브
-J-POP|J-POP|JK Bomber|ずっと真夜中でいいのに。||52877||계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
-J-POP|애니 OST|それでは、また明日('ROAD TO NINJA - NARUTO THE MOVIE-' OST)|ASIAN KUNG-FU GENERATION||52885|그럼、내일 봐|아시안 쿵푸 제너레이션
-J-POP|애니 OST|流れ星 ~Shooting Star~(アニメ 'NARUTO-ナルト- 疾風伝' ED)|HOMEMADE家族||52886|유성 ~Shooting Star~|HOMEMADE 카조쿠 애니메이션 '나루토 -질풍전-' ED
-J-POP|보컬로이드·버튜버|おばけのウケねらい|ピノキオピー(Feat.初音ミク)||52888|귀신의 우스갯소리|피노키오피
-J-POP|J-POP|サターン|ずっと真夜中でいいのに。||52889|새턴|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
-J-POP|애니 OST|Happy Birthday(ドラマ 'イヴのすべて' OST)|BoA||52891|(드라마 '이브의 모든 것' OST)|보아 BOA
-J-POP|애니 OST|M87(映画 'シン・ウルトラマン' OST)|米津玄師||52892|M87|요네즈 켄시
-J-POP|J-POP|旅路|藤井風||52894|여행길|후지이 카제
 J-POP|애니 OST|スターラブレイション(ドラマ 'ラスト・シンデレラ' OST)|ケラケラ||52896|스타 러브레이션|케라케라 드라마 '라스트 신데렐라' OST
-J-POP|보컬로이드·버튜버|テトリス|柊マグネタイト(Feat.重音テト)||52897|테토리스|히이라기 마그네타이트
 J-POP|J-POP|火星人(アニメ '小市民シリーズ' OP)|ヨルシカ||52898|화성인|요루시카
-J-POP|J-POP|君の恋人になったら|back number||52900|너의 연인이 된다면|백 넘버
-J-POP|애니 OST|飛べない蝶は夢を見る(アニメ 'ガールズバンドクライ' OST)|トゲナシトゲアリ||52901|날지 못하는 나비는 꿈을 꾼다|토게나시 토게아리
-J-POP|애니 OST|冷たい渦(ドラマ 'ゴシップ#彼女が知りたい本当の○○' OST)|キタニタツヤ||52904|차가운 소용돌이|키타니 타츠야
-J-POP|J-POP|芒に月|椎名林檎||52907|억새에 달|시이나 링고
-J-POP|애니 OST|B級(ABEMA 'GIRL or LADY ~私が最強~' OST)|ちゃんみな||52908|B급|챤미나
 J-POP|J-POP|キャラクター(森永製菓 'inゼリー' CM)|緑黄色社会||52912|캐릭터|녹황색사회
-J-POP|J-POP|Somebody help us(アニメ 'SAKAMOTO DAYS' ED)|Vaundy||52916|(애니 '사카모토 데이즈' ED)|바운디
 J-POP|J-POP|正解|RADWIMPS||52919|정답|래드윔프스
-J-POP|J-POP|Carrying Happiness|Mrs. GREEN APPLE||52920|캐링해피니스|미세스 그린 애플 Mrs. Green Apple
-J-POP|애니 OST|騙シ愛(ドラマ 'キャスター' OST)|tuki.||52922|속이는 사랑|츠키.
-J-POP|애니 OST|えぶりでいホスト(TVアニメ 'えぶりでいホスト' OST)|えぶホスPlayers||52923|에브리데이 호스트|에부호스 푸레이야아즈 TV 애니메이션 '에브리데이 호스트' OST
 J-POP|애니 OST|天国(映画 '#真相をお話しします' OST)|Mrs. GREEN APPLE||52924|천국|미세스 그린 애플 Mrs. Green Apple
-J-POP|애니 OST|恋風(ABEMA '今日, 好きになりました。 ニュージーランド編' OST)|幾田りら||52926|연풍|이쿠타 리라
-J-POP|J-POP|ある未来より愛を込めて(モスバーガー CM)|back number||52927|어느 미래로부터 사랑을 담아|백 넘버
-J-POP|애니 OST|声命(ドラマ 'キャスター' OST)|tuki.||52928|성명|츠키.
 J-POP|애니 OST|TAIDADA(TVアニメ 'ダンダダン' OST)|ずっと真夜中でいいのに。||52929|(TV애니 '단다단' OST)|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
-J-POP|애니 OST|残酷な夜に輝け(劇場版 '鬼滅の刃 無限城編' OST)|LiSA||52931|잔혹한 밤에 빛나라|리사 LISA
-J-POP|J-POP|breakfast|Mrs. GREEN APPLE||52935||미세스 그린 애플 Mrs. Green Apple
-J-POP|J-POP|新世界(ロッテ創業70周年記念スペシャルテーマソング)|BUMP OF CHICKEN||52937|신세계|범프 오브 치킨 Bump of Chicken
-J-POP|애니 OST|淡色の幸せ(ドラマ 'ソロ活女子のススメ 5' OST)|れん||52940|담색의 행복|렌 드라마 '솔로 활동 여자의 권유 5' OST
-J-POP|애니 OST|黄色信号(TVアニメ '暗殺教室' OST)|友成空||52941|황색 신호|토모나리 소라
-J-POP|애니 OST|ブルーアンバー(ドラマ 'あなたを奪ったその日から' OST)|back number||52942|블루 앰버|백 넘버
-J-POP|애니 OST|名前のない日々(ドラマ 'Dr.アシュラ' OST)|imase||52943|이름 없는 나날|이마세
-J-POP|J-POP|PLAYER 1|緑黄色社会||52947||녹황색사회
-J-POP|애니 OST|まぶた(ドラマ '女神の教室～リーガル青春白書~' OST)|Vaundy||52949|눈꺼풀|바운디
 J-POP|J-POP|欲望に満ちた青年団|ONE OK ROCK||52953|욕망에 가득 찬 청년단|원 오크 록
-J-POP|J-POP|つづく('ドコモ未来ミュージアム' CM)|緑黄色社会||52961|이어져|녹황색사회
-J-POP|애니 OST|めぐる季節(映画 '魔女の宅急便' OST)|井上あずみ||52968|돌고 도는 계절|이노우에아즈미 영화 '마녀배달부 키키' OST
-J-POP|애니 OST|明日も('NTTドコモ' CM)|SHISHAMO||52970|내일도|'NTT 도코모' CM
-J-POP|애니 OST|明日の私に幸あれ(TVアニメ 'ギルドの受付嬢ですが, 残業は嫌なのでボスをソロ討伐しようと思います' OST)|ナナヲアカリ||52971|내일의 나에게 행복 있기를|나나오 아카리
-J-POP|애니 OST|らしさ(劇場アニメ 'ひゃくえむ.' OST)|Official髭男dism||52973|나다움|오피셜 히게단디즘
-J-POP|J-POP|GOOD DAY('キリングッドエール' CM)|Mrs. GREEN APPLE||52974|('KIRIN Good Ale' CM)|미세스 그린 애플 Mrs. Green Apple
-J-POP|애니 OST|風と私の物語(映画 '沈黙の艦隊 北極海大海戦' OST)|Ado||52975|바람과 나의 이야기|아도
-J-POP|애니 OST|ローズヒップティー(ドラマ '君がトクベツ' OST)|『ユイカ』||52976|로즈힙 티|『유이카』
-J-POP|애니 OST|1991(映画 '秒速5センチメートル' OST)|米津玄師||52977|이치큐우큐우이치 (영화 '초속 5센티미터' OST)|요네즈 켄시
-J-POP|애니 OST|けっかおーらい(TVアニメ 'ヴィジランテ -僕のヒーローアカデミア ILLEGALS-' OST)|こっちのけんと||52978|결과 올라이트|콧치노 켄토 TV 애니메이션 '비질란테 -나의 히어로 아카데미아 ILLEGALS-' OST
 J-POP|애니 OST|恥ずかしいか青春は(ABEMA '今日, 好きになりました. 夏休み編2024' OST)|緑黄色社会||52980|부끄러운가 청춘은|녹황색사회
-J-POP|J-POP|ビーナスベルト|あいみょん||52983|비너스 벨트|아이묭
-J-POP|J-POP|MAGIC|SEKAI NO OWARI||52984||세카이노 오와리
-J-POP|애니 OST|地獄でなぜ悪い(映画 '地獄でなぜ悪い' OST)|星野源||52985|지옥이 뭐가 나빠|호시노 겐
-J-POP|애니 OST|太陽が昇らない世界(劇場版 '鬼滅の刃': 無限城編 OST)|Aimer||52986|태양이 떠오르지 않는 세계|에메
-J-POP|애니 OST|My Answer(ドラマ '緊急取調室' OST)|緑黄色社会||52987|(드라마 '긴급 취조실' OST)|녹황색사회
-J-POP|애니 OST|MAGIC(アニメ 'キャツアイ' OST)|Ado||52989|(애니 '캣츠 아이' OST)|아도
-J-POP|J-POP|桜の森|星野源||52991|벚꽃 숲|호시노 겐
-J-POP|J-POP|忘れる前に|Vaundy||52993|잊기 전에|바운디
-J-POP|애니 OST|スキスキ星人(ゲーム 'strawberry prince' OST)|すとぷり||52995|좋아 좋아 외계인|스토푸리 게임 '스트로베리 프린스' OST
-J-POP|J-POP|メランコリーキッチン|米津玄師||52997|멜랑콜리 키친|요네즈 켄시
 J-POP|애니 OST|最高到達点(TV アニメ 'ONE PIECE' OST)|SEKAI NO OWARI||54336|최고도달점|세카이노 오와리
-J-POP|애니 OST|おどるポンポコリン(ちびまる子ちゃん OST)|B.B.クィーンズ||6162|춤추는 폼포코린|비비퀸즈 꼬마 마루코 OST
-J-POP|애니 OST|朝がまた來る(ドラマ'救命病棟24時' OST)|DREAMS COME TRUE||6473|아침이 또 찾아와|드림스 컴 트루 Dreams Come True
-J-POP|애니 OST|1/3の純情な感情(るろうに剣心 ED)|SIAM SHADE||6477|3분의 1의 순정한 감정|바람의 검심 ED
-J-POP|애니 OST|ラストキッス(魔術師オーフェン ED)|タンポポ||6502|라스트 키스|탄포포 마술사 오펜 ED
-J-POP|애니 OST|夢の中へ(彼氏彼女の事情 ED)|井上陽水||6537|꿈속으로|이노우에 요오스이 그 남자 그 여자의 사정 ED
 J-POP|애니 OST|夢幻(アニメ ''鬼滅の刃'柱稽古編' OST)|MY FIRST STORY & HYDE||66064|몽환|마이 퍼스트 스토리
-J-POP|애니 OST|永久 -トコシエ-(アニメ ''鬼滅の刃'柱稽古編' OST)|MY FIRST STORY & HYDE||66207|영원 -토코시에-|마이 퍼스트 스토리 귀멸의 칼날 주주연습편 OST
-J-POP|애니 OST|恋におちて~Fall in love~(金曜日の妻たちへIII 恋におちて OST)|小林明子||6676|사랑에 빠져~Fall in love~|코바야시 아키꼬 금요일의 아내들에게 III 사랑에 빠져 OST
-J-POP|보컬로이드·버튜버|つつみ込むように|MISIA||6707|감싸 안듯이
-J-POP|애니 OST|願い事ひとつだけ(名探偵コナン ED)|小松未歩||6757|소원 단 하나|코마츠 미호 명탐정코난 5기 ED
-J-POP|애니 OST|虹(劇場版 るろうに剣心 OP)|L'Arc~en~Ciel||6758|무지개|극장판 바람의검심 OP
 J-POP|J-POP|眩しいDNAだけ|ずっと真夜中でいいのに。||68005|눈부신 DNA뿐|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
 J-POP|J-POP|貴方解剖純愛歌 ~死ね~|あいみょん||68012|당신해부순애가 ～죽어～|아이묭
 J-POP|보컬로이드·버튜버|きみも悪い人でよかった|ピノキオピー(Feat.初音ミク)||68015|너도 나쁜 사람이라 다행이야|피노키오피
 J-POP|보컬로이드·버튜버|おじゃま虫|DECO*27(Feat.初音ミク)||68016|방해쟁이|데코니나
 J-POP|J-POP|ポラリス|Aimer||68020|폴라리스|에메
-J-POP|애니 OST|ルナティックDEStiNy(KING OF PRISM PRIDE the HERO OST)|蒼井翔太||68021|루나틱 DEStiNy|아오이 쇼타 킹 오브 프리즘 프라이드 더 히어로 OST
-J-POP|보컬로이드·버튜버|花降らし|n-buna(Feat.初音ミク)||68026|꽃내림|나부나
-J-POP|보컬로이드·버튜버|東京キャスター|HarryP(Feat.初音ミク)||68032|도쿄 캐스터|(Feat.하츠네미쿠)
 J-POP|애니 OST|千の翼(Re：ハマトラ OP)|livetune adding Takuro Sugawara(from 9mm Parabellum Bullet)||68033|천 개의 날개|리플라이:하마토라 OP
-J-POP|보컬로이드·버튜버|乙女解剖|DECO*27(Feat.初音ミク)||68034|소녀해부|데코니나
-J-POP|애니 OST|春夏秋冬(映画'君の膵臓をたべたい' OST)|sumika||68035|춘하추동|스미카
 J-POP|보컬로이드·버튜버|ライアーダンス|DECO*27(Feat.初音ミク)||68039|라이어 댄스|데코니나
-J-POP|애니 OST|チカっとチカ千花っ(かぐや様は告らせたい〜天才たちの恋愛頭脳戦〜 ED)|小原好美||68042|치카핫 치카치카하|코하라코노미 카구야님은 고백받고 싶어~천재들의 연애두뇌전~ED
 J-POP|J-POP|アディショナルメモリー|じん||68043|어디셔널 메모리|진｜자연의 적P 自然の敵P
 J-POP|애니 OST|静寂のアポストル(ワンパンマン OP)|JAM Project||68050|정적의 아포스톨|원펀맨 OP
-J-POP|보컬로이드·버튜버|命に嫌われている|カンザキイオリ(Feat.初音ミク)||68051|생명에게 미움받고 있어|칸자키 이오리
 J-POP|J-POP|リバーシブル・キャンペーン|DECO*27||68052|리버서블 캠페인|데코니나
 J-POP|J-POP|すきなことだけでいいです|ピノキオピー||68054|좋아하는 것만으로도 괜찮아요|피노키오피
 J-POP|애니 OST|愛にできることはまだあるかい(映画'天気の子' OST)|RADWIMPS||68057|사랑이 할 수 있는 일이 아직 있을까|래드윔프스
-J-POP|애니 OST|366LOVEダイアリー(KING OF PRISM-Shiny Seven Stars- ED)|寺島惇太,斉藤壮馬,八代拓,畠中祐,永塚拓馬,五十嵐雅,内田雄馬||68059|366LOVE 다이어리|테라시마 쥬운타,사이토우 소우마,야시로 타쿠,하타나카 타스쿠,나가츠카 타쿠마,이가라시 마사시,우치다 유우마 킹 오브 프리즘-샤이니 세븐 스타즈- ED
 J-POP|보컬로이드·버튜버|敗北の少年|kemu(Feat.GUMI)||68060|패배의 소년|케무｜호리에 쇼타 堀江晶太
 J-POP|J-POP|April Showers|Aimer||68069||에메
-J-POP|보컬로이드·버튜버|だれかの心臓になれたなら|ユリイ・カノン(Feat.GUMI)||68070|누군가의 심장이 될 수 있다면|유리이 카논
 J-POP|애니 OST|お願いマッスル(ダンベル何キロ持てる? OP)|ファイルーズあい,石川界人||68076|부탁해 머슬|파이루즈아이,이시카와카이토 덤벨 몇 킬로까지 들 수 있어? OST
 J-POP|애니 OST|軌跡(BanG Dream! OST)|Roselia||68077|궤적
-J-POP|J-POP|言って。|ヨルシカ||68078|말해 줘。|요루시카
 J-POP|보컬로이드·버튜버|ピエロ|KEI(Feat.初音ミク)||68080|피에로|(Feat.하츠네미쿠)
 J-POP|J-POP|失想ワアド|じん||68084|실상 워드|진｜자연의 적P 自然の敵P
-J-POP|애니 OST|雲雀(ロード・エルメロイII世の事件簿 -魔眼蒐集列車 Grace note- ED)|ASCA||68088|종다리|로드 엘멜로이 2세의 사건부 -레일 체펠린 그레이스 노트- ED
 J-POP|J-POP|わたがし|back number||68091|솜사탕|백 넘버
 J-POP|J-POP|After Rain|Aimer||68092||에메
-J-POP|보컬로이드·버튜버|ダンスロボットダンス|ナユタン星人(Feat.初音ミク)||68096|댄스 로봇 댄스|나유탄 성인
 J-POP|애니 OST|マッチョアネーム?(ダンベル何キロ持てる？ ED)|石川界人||68097|머쵸 어 네임?|이시카와카이토 덤벨 몇 킬로까지 들 수 있어? ED
 J-POP|애니 OST|空の青さを知る人よ(Her Blue Sky OST)|あいみょん||68101|하늘의 푸름을 아는 사람이여|아이묭
 J-POP|애니 OST|イエスタデイ(映画'HELLO WORLD' OST)|Official髭男dism||68104|예스터데이|오피셜 히게단디즘
 J-POP|애니 OST|リブート(ドラマ'凪のお暇' OST)|miwa||68105|리부트|드라마'나기의 휴식' OST
-J-POP|보컬로이드·버튜버|少女レイ|みきとP(Feat.初音ミク)||68106|소녀 레이|미키토P
 J-POP|J-POP|毒占欲|DECO*27||68108|독점욕|데코니나
-J-POP|애니 OST|真夏の夜の匂いがする(ドラマ'HEAVEN?~ご苦楽レストラン~' OST)|あいみょん||68113|한여름 밤의 냄새가 난다|아이묭
 J-POP|애니 OST|大丈夫(映画'天気の子' OST)|RADWIMPS||68114|괜찮아|래드윔프스
-J-POP|J-POP|Turning Up|嵐||68115||아라시
 J-POP|애니 OST|キズナミュージック♪(BanG Dream! OST)|Poppin'Party||68122|키즈나뮤직♪
-J-POP|J-POP|傘|King Gnu||68124|우산|킹 누
 J-POP|J-POP|ふたりの世界|あいみょん||68133|두 사람의 세계|아이묭
-J-POP|애니 OST|イントゥ・ジ・アンノウン ~心のままに(アナと雪の女王2 OST)|松たか子,オーロラ||68134|인투 디 언노운 ~마음을 다해|마츠 타카코,오로라 겨울왕국2 OST
 J-POP|애니 OST|冬のはなし(ギヴンより OST)|ギヴン||68136|겨울 이야기|기븐 기븐 OST
-J-POP|J-POP|ロマンチシズム|Mrs. GREEN APPLE||68137|로맨티시즘|미세스 그린 애플 Mrs. Green Apple
-J-POP|애니 OST|みせて、あなたを(アナと雪の女王2 OST)|松たか子,吉田羊||68139|보여줘, 너를|마츠 타카코,요시다 요우 겨울왕국2 OST
-J-POP|애니 OST|ずっとかわらないもの(アナと雪の女王2 OST)|神田沙也加,松たか子,武内駿輔,原慎一郎,『アナと雪の女王2』キャスト||68140|계속 변하지 않는 것|칸다 사야카,마츠 타카코,타케우치 슌스케,하라 신이치로우,겨울왕국2 캐스트 겨울왕국2 OST
-J-POP|애니 OST|魔法の川の子守唄(アナと雪の女王2 OST)|吉田羊||68142|마법의 강의 자장가|요시다 요우 겨울왕국2 OST
-J-POP|애니 OST|わたしにできること(アナと雪の女王2 OST)|神田沙也加||68143|내가 할 수 있는 것|칸다 사야카 겨울왕국2 OST
-J-POP|애니 OST|裏切り者のレクイエム(ジョジョの奇妙な冒険 OST)|ハセガワダイスケ||68144|배신자의 레퀴엠|하세가와 다이스케 죠죠의 기묘한 모험 OST
 J-POP|J-POP|コイワズライ|Aimer||68149|상사병|에메
-J-POP|애니 OST|憧憬と屍の道(進撃の巨人 3rd OP)|Linked Horizon||68154|동경과 시체의 길|진격의거인 3기 OP
-J-POP|J-POP|unlasting(ソードアート・オンライン アリシゼーション War of Underworld ED)|LiSA||68155|(소드 아트 온라인 앨리시제이션 War of Underworld ED)|리사 LISA
-J-POP|J-POP|Prayer X|King Gnu||68164||킹 누
 J-POP|애니 OST|約束(BanG Dream! OST)|Roselia||68166|약속
-J-POP|J-POP|スマイル|嵐||68168|스마일|아라시
 J-POP|애니 OST|二重の虹(ダブル レインボウ)(BanG Dream! OST)|Poppin'Party||68172|이중 무지개 (더블 레인보우)
-J-POP|애니 OST|絶体絶命(約束のネバーランド ED)|Cö shu Nie||68178|절체절명|약속의 네버랜드 ED
-J-POP|애니 OST|水槽(星合の空 OP)|中島愛||68179|수조|나카지마 메구미 호시아이의 하늘 OP
-J-POP|J-POP|僕が僕のすべて|嵐||68187|내가 나의 모든 것|아라시
 J-POP|J-POP|Tiny Light(地縛少年花子くん ED)|鬼頭明里||68191|(지박소년 하나코 군 ED)|키토 아카리
-J-POP|애니 OST|夜空(恋する小惑星 ED)|鈴木みのり||68192|밤하늘|스즈키 미노리 사랑하는 소행성 ED
 J-POP|J-POP|Teenager Forever(SONY CM)|King Gnu||68194||킹 누
-J-POP|J-POP|さよならの今日に|あいみょん||68201|안녕을 말하는 오늘에|아이묭
 J-POP|애니 OST|えがおのオーケストラっ！(BanG Dream! OST)|ハロー、ハッピーワールド！||68204|미소의 오케스트라!|헬로 해피월드
-J-POP|J-POP|春愁|Mrs. GREEN APPLE||68207|춘수|미세스 그린 애플 Mrs. Green Apple
 J-POP|J-POP|黒い羊|欅坂46||68209|검은 양|케야키자카46
 J-POP|J-POP|雨とカプチーノ|ヨルシカ||68212|비와 카푸치노|요루시카
-J-POP|애니 OST|春はゆく(映画'Fate/stay night -Heaven's Feel-' OST)|Aimer||68215|봄은 간다|에메
 J-POP|J-POP|Shout Baby(僕のヒーローアカデミア ED)|緑黄色社会||68217|(나의 히어로 아카데미아 ED)|녹황색사회
-J-POP|애니 OST|動く、動く(少女終末旅行 OP)|水瀬いのり,久保ユリカ||68219|움직여, 움직여|미나세 이노리,쿠보 유리카 소녀종말여행 OP
 J-POP|J-POP|蹴っ飛ばした毛布|ずっと真夜中でいいのに。||68220|걷어차버린 담요|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
 J-POP|애니 OST|夏のドーン!(BanG Dream! OST)|Poppin'Party||68223|여름의 새벽!
-J-POP|J-POP|TOKYO|YUI||68226||유이
-J-POP|애니 OST|エイミー(映画'ヴァイオレット・エヴァーガーデン 外伝 -永遠と自動手記人形- ED)|茅原実里||68228|에이미|치하라 미노리 영화'바이올렛 에버가든-영원과 자동 수기 인형-' ED
 J-POP|애니 OST|花に亡霊(映画'泣きたい私は猫をかぶる' OST)|ヨルシカ||68230|꽃에 망령|요루시카
 J-POP|애니 OST|ココロソマリ(ソマリと森の神様 ED)|水瀬いのり||68232|코코로 소말리|미나세 이노리 소말리와 숲의 신 ED
-J-POP|애니 OST|歩いていこう！(恋する小惑星 OP)|東山奈央||68236|걸어가자!|토야마 나오 사랑하는 소행성 OP
 J-POP|J-POP|満月の夜なら|あいみょん||68237|만월의 밤이라면|아이묭
 J-POP|애니 OST|夢を撃ち抜く瞬間に！(BanG Dream! OST)|Poppin'Party||68239|꿈을 꿰뚫는 순간에!
-J-POP|애니 OST|みちしるべ(ヴァイオレット・エヴァーガーデン ED)|茅原実里||68240|이정표|치하라 미노리 바이올렛 에버가든 ED
-J-POP|J-POP|ノーチラス|ヨルシカ||68243|노틸러스|요루시카
-J-POP|애니 OST|きみの名前(盾の勇者の成り上がり ED)|藤川千愛||68246|너의 이름|후지카와 치아이 방패용사 성공담 ED
 J-POP|애니 OST|あなたがいることで(テーマ'テセウスの船' OST)|Uru||68247|당신이 있기에|우루
-J-POP|애니 OST|風に吹かれて(かぐや様は告らせたい〜天才たちの恋愛頭脳戦〜 ED)|福原遥||68255|바람에 날려서|후쿠하라 하루카 카구야 님은 고백받고 싶어 ED
 J-POP|애니 OST|光射す方へ(あひるの空 ED)|宮野真守||68257|빛 비추는 곳으로|미야노 마모루 소라의 날개 ED
 J-POP|애니 OST|ファンサ(告白実行委員会 ~恋愛シリーズ~ OST)|夏川椎菜||68258|팬서|나츠카와 시이나 고백실행위원회~연애 시리즈~ OST
-J-POP|애니 OST|Till the End(ソードアート・オンライン OST)|ReoNa||68260|(소드 아트 온라인 OST)|레오나
-J-POP|애니 OST|イケナイGO AHEAD(アイドルマスターシンデレラガールズスターライトステージ OST)|照井春佳,佐藤亜美菜,花井美春||68267|위험한 GO AHEAD|테루이 하루카,사토우 아미나,하나이 미하루 아이돌 마스터 신데렐라 걸즈 스타 라이트 스테이지 OST
 J-POP|J-POP|お勉強しといてよ|ずっと真夜中でいいのに。||68270|공부해 둬|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
 J-POP|애니 OST|金色へのプレリュード(BanG Dream! OST)|Morfonica||68274|금색을 향한 프렐류드
-J-POP|애니 OST|乙女のルートはひとつじゃない！(乙女ゲームの破滅フラグしかない悪役令嬢に転生 OP)|angela||68278|소녀의 루트는 하나가 아니야!|여성향 게임의 파멸 플래그 밖에 없는악역 영애로 환생해버렸다 OP
 J-POP|애니 OST|祝祭(Movie edit)(映画'天気の子' OST)|RADWIMPS(Feat.三浦透子)||68281|축제 feat.미우라 토코|래드윔프스
 J-POP|J-POP|そっけない|RADWIMPS||68282|매정함|래드윔프스
-J-POP|애니 OST|誰がその鐘を鳴らすのか？(映画'僕たちの嘘と真実 Documentary of 欅坂46' OST)|欅坂46||68283|누가 그 종을 울리는가?|케야키자카46 영화'우리들의 거짓과 진실 Documentary of 케야키자카46' OST
 J-POP|애니 OST|未確認飛行船(デジモンアドベンチャー OP)|谷本貴義||68284|미확인 비행선|타니모토 타카요시 디지몬 어드벤처 OP
 J-POP|애니 OST|大盛り一丁!ガルパ☆ピコ(BanG Dream! OST)|愛美×佐倉綾音×前島亜美×相羽あいな×伊藤美来||68285|곱빼기 한 그릇! 가르파☆피코|아이미,사쿠라 아야네,마에시마 아미,아이바 아이나,이토우 미쿠
-J-POP|J-POP|ANIMA(ソードアート・オンライン OP)|ReoNa||68286|(소드 아트 온라인 OP)|레오나
-J-POP|애니 OST|青嵐のあとで(とある科学の超電磁砲Ｔ ED)|sajou no hana||68287|청람 이후에|어떤 과학의 초전자포T ED
 J-POP|애니 OST|晴れ模様(アルテ ED)|安野希世乃||68291|맑음 모양|야스노 키요노 아르테 ED
 J-POP|애니 OST|天下卜ーイツA to Z☆(BanG Dream! OST)|Pastel*Palettes||68293|천하통일 A to Z☆
 J-POP|애니 OST|HELLO(めざましテレビ OST)|Official髭男dism||68295|(메자마시테레비 OST)|오피셜 히게단디즘
-J-POP|애니 OST|こいかぜ(アイドルマスターシンデレラガールズスターライトステージ OST)|早見沙織||68297|연풍|하야미 사오리
 J-POP|J-POP|SPARK-AGAIN(炎炎ノ消防隊 OP)|Aimer||68299|(불꽃 소방대 OP)|에메
-J-POP|J-POP|forget-me-not(ソードアート・オンライン ED)|ReoNa||68303|(소드 아트 온라인 ED)|레오나
 J-POP|애니 OST|凸凹スピードスター(M@STER VERSION)(アイドルマスターシンデレラガールズスターライトステージ OST)|三宅麻理恵,花守ゆみり||68304|울퉁불퉁 스피드 스타|미야케 마리에,하나모리 유미리 아이돌 마스터 신데렐라 걸즈 스타 라이트 스테이지 OST
 J-POP|애니 OST|なんどでも笑おう(THE IDOLM@STER OST)|THE IDOLM@STER FIVE STARS!!!!!||68305|몇 번이고 웃자
 J-POP|애니 OST|アカシア(ポケットモンスターソード・シールド OST)|BUMP OF CHICKEN||68307|아카시아|범프 오브 치킨 Bump of Chicken
-J-POP|J-POP|嘘月(映画'泣きたい私は猫をかぶる' ED)|ヨルシカ||68309|거짓말쟁이|요루시카
 J-POP|애니 OST|約束の絆(境界の彼方 OST)|妖夢討伐隊||68310|약속의 인연|요우무토우바츠타이 경계의 저편 OST
 J-POP|애니 OST|リテラチュア(魔女の旅々OP)|上田麗奈||68313|리테라처|우에다 레이나 마녀의 여행 OP
 J-POP|보컬로이드·버튜버|聖槍爆裂ボーイ|れるりり,もじゃ(大柴広己)(Feat.鏡音レン)||68314|성창폭렬 보이|레루리리 rerulili
-J-POP|J-POP|カイト(NHK2020ソング)|嵐||68316|카이트|아라시
 J-POP|애니 OST|僕らだけの主題歌(映画'ギヴン' OST)|センチミリメンタル||68317|우리들만의 주제가|센티밀리멘탈
 J-POP|애니 OST|ヤサシイセカイ(神達に拾われた男 OP)|田所あずさ||68318|야사시이 세카이|타도코로 아즈사 신들에게 주워진 남자 OP
-J-POP|애니 OST|告白バンジージャンプ(彼女、お借りします ED)|halca||68320|고백 번지점프|여친, 빌리겠습니다 ED
 J-POP|애니 OST|灰色のサーガ(魔女の旅々ED)|ChouCho||68322|회색의 사가|마녀의 여행 ED
-J-POP|애니 OST|トドカナイカラ(映画'50回目のファーストキス' OST)|平井 堅||68323|전해지지 않으니까|히라이 켄
-J-POP|애니 OST|Miracle Go! プリンセスプリキュア(ＧＯ！プリンセスプリキュア OP)|礒部花凜||68325|Miracle Go! 프린세스 프리큐어|이소베 카린 Go! 프린세스 프리큐어 OP
 J-POP|J-POP|SWEET HURT(ハッピーシュガーライフ ED)|ReoNa||68326|(해피 슈가 라이프 ED)|레오나
 J-POP|애니 OST|真っ赤なLip(名探偵コナン OP)|WANDS||68328|새빨간 Lip|명탐정 코난 OP
 J-POP|J-POP|思想犯|ヨルシカ||68329|사상범|요루시카
-J-POP|애니 OST|愛錠(13(サーティン) OST)|LiSA||68330|사랑의 자물쇠|리사 LISA
 J-POP|애니 OST|雨と体液と匂い(グレイプニル ED)|Mili||68332|비와 체액과 냄새|글레이프니르 ED
 J-POP|J-POP|One Day(ハイキュー!! TO THE TOP ED)|SPYAIR||68336|(하이큐 TO THE TOP ED)|스파이에어
 J-POP|애니 OST|虹(映画'STAND BY ME ドラえもん2' OST)|菅田将暉||68337|무지개|스다 마사키
-J-POP|애니 OST|幸せのありか(映画'俺物語！！' ED)|LOCAL CONNECT||68338|행복이 있는 곳|영화'내 이야기' ED
-J-POP|J-POP|風を食む|ヨルシカ||68339|바람을 먹다|요루시카
-J-POP|애니 OST|快眠！安眠！スヤリスト生活(魔王城でおやすみ OP)|水瀬いのり||68340|쾌면! 안면! 스야리스토 생활|미나세 이노리 마왕성에서 잘 자요 OP
-J-POP|애니 OST|プリマ☆ドンナ?メモリアル(映画'プリパラ＆キラッとプリ☆チャン ～きらきらメモリアルライブ～' OST)|Run Girls, Run!||68341|프리마☆돈나? 메모리얼|영화'프리파라&키랏토 프리챤~반짝반짝 메모리얼 라이브~' OST
 J-POP|J-POP|キミのとなりで(安達としまむら ED)|鬼頭明里||68344|너의 곁에서|키토 아카리
 J-POP|J-POP|三文小説|King Gnu||68346|삼문소설|킹 누
 J-POP|애니 OST|夜が明ける(映画'ギヴン' OST)|ギヴン||68348|밤이 밝아온다|기븐 영화'기븐' OST
 J-POP|애니 OST|LOST IN PARADISE(呪術廻戦 ED)|ALI(Feat.AKLO)||68351|(주술회전 ED)|알리
 J-POP|애니 OST|叫べ(蒼穹のファフナー THE BEYOND OP)|angela||68352|외쳐라|창궁의 파프너 THE BEYOND OP
 J-POP|J-POP|ハルカ|YOASOBI||68354|하루카|요아소비
-J-POP|애니 OST|ダイヤモンドスマイル(キラッとプリ☆チャン OP)|Run Girls, Run!||68355|다이아몬드 스마일|반짝이는 프리채널 OP
 J-POP|애니 OST|眠れる森に行きたいな(ラブライブ！スクールアイドルフェスティバル ALL STAR OST)|鬼頭明里||68356|잠자는 숲속으로 가고 싶어|키토 아카리
-J-POP|J-POP|勘ぐれい|ずっと真夜中でいいのに。||68357|감 그레이|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
 J-POP|J-POP|アンコール|YOASOBI||68359|앵콜|요아소비
 J-POP|애니 OST|silent(ドラマ'この恋あたためますか' OST)|SEKAI NO OWARI||68361|(드라마'이 사랑 데워드릴까요' OST)|세카이노 오와리
-J-POP|애니 OST|ふしぎなふしぎな生きもの(映画'ポケットモンスター：ココ' OST)|岡崎体育(Feat.トータス松本)||68362|신기하고 신기한 생물|오카자키 타이이쿠(Feat.토타스 마츠모토) 영화'포켓몬스터 코코' OST
 J-POP|J-POP|I Wanna Be…(銀魂 OP)|SPYAIR||68363||스파이에어
-J-POP|J-POP|Step and a step|NiziU||68364
 J-POP|J-POP|春泥棒|ヨルシカ||68365|봄도둑|요루시카
-J-POP|J-POP|Universe|Official髭男dism||68366||오피셜 히게단디즘
 J-POP|J-POP|Break(半妖の夜叉姫 ED)|Uru||68368|(반 요괴의 야차공주 ED)|우루
 J-POP|J-POP|dawn(バック・アロウ OP)|LiSA||68369|(백 애로우 OP)|리사 LISA
 J-POP|애니 OST|五等分のカタチ(五等分の花嫁 OP)|中野家の五つ子||68370|오등분의 모양|나카노케노 이츠츠코 오등분의 신부 OP
 J-POP|애니 OST|正しくなれない(映画'約束のネバーランド OST)|ずっと真夜中でいいのに。||68373|올바르게 될 수 없어|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
-J-POP|애니 OST|暗く黒く(映画'さんかく窓の外側は夜' OST)|ずっと真夜中でいいのに。||68376|어둡게 검게|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
-J-POP|J-POP|結証(半妖の夜叉姫 ED)|緑黄色社会||68378|결증|녹황색사회
-J-POP|애니 OST|泡(映画'太陽は動かない' OST)|King Gnu||68379|거품|킹 누
-J-POP|애니 OST|ALMIGHTY～仮面の約束(仮面ライダーセイバー OST)|東京スカパラダイスオーケストラ(Feat.川上洋平)||68380|ALMIGHTY ~가면의 약속|토우쿄우 스카파라다이스 오오케스토라(Feat.카와카미 료우헤이) 가면라이더 세이버 OST
-J-POP|애니 OST|サニードロップ(アイドルマスターシンデレラガールズスターライトステージ OST)|山下七海||68382|써니 드롭|야마시타 나나미 아이돌 마스터 신데렐라 걸즈 스타 라이트 스테이지 OST
 J-POP|J-POP|うやむや(YouTube Ver.)|SixTONES||68384|우야무야
 J-POP|J-POP|優しい彗星(BEASTARS ED)|YOASOBI||68385|상냥한 혜성|요아소비
-J-POP|애니 OST|ケモノミチ(怪物事変 OP)|小野大輔||68393|케모노미치|오노 다이스케 괴물사변 OP
-J-POP|J-POP|孤独の宗教|syudou||68394|고독의 종교|슈도
 J-POP|J-POP|ピーターパン|優里||68399|피터팬|유우리
-J-POP|애니 OST|勿忘(映画'花束みたいな恋をした' OST)|Awesome City Club||68403|물망초|영화'꽃다발 같은 사랑을 했다' OST
-J-POP|J-POP|No.1(僕のヒーローアカデミア OP)|DISH//||68404|(나의 히어로 아카데미아 OP)|딧슈
-J-POP|J-POP|プラスティック・ラヴ|竹内まりや||68405|플라스틱 러브|타케우치 마리야
 J-POP|애니 OST|たぶん(映画'たぶん' OST)|YOASOBI||68406|아마도|요아소비
 J-POP|J-POP|花人局|ヨルシカ||68408|미인계|요루시카
-J-POP|J-POP|盗作|ヨルシカ||68409|도작|요루시카
-J-POP|애니 OST|永遠の不在証明(名探偵コナン紺色の弾丸 OST)|東京事変||68413|영원의 부재증명|도쿄지헨 명탐정 코난 비색의 탄환 OST
-J-POP|애니 OST|夢にエール！パティシエール♪(夢色パティシエール OP)|五條真由美||68414|꿈에 응원! 파티시에르♪|고조 마유미 꿈빛 파티시엘 OP
-J-POP|애니 OST|はしりがき(映画'クレヨンしんちゃん謎メキ！花の天カス学園' OST)|マカロニえんぴつ||68415|달리는 아이|마카로니 엔피츠
 J-POP|애니 OST|不思議(ドラマ'着飾る恋には理由があって' OST)|星野源||68416|불가사의|호시노 겐
-J-POP|J-POP|又三郎|ヨルシカ||68418|마타사부로|요루시카
 J-POP|J-POP|Walking with you|Novelbright||68419||노벨브라이트
 J-POP|J-POP|三原色|YOASOBI||68420|삼원색|요아소비
-J-POP|애니 OST|ユメヲカケル！(ウマ娘プリティーダービー OST)|和氣あず未,高野麻里佳,Machico,大橋彩香,木村千咲,上田瞳,大西沙織||68421|꿈을 향해 달려라!|아키 와즈미,코우노 마리카,Machico,오오하시 아야카,키무라 치사,우에다 히토미,오오니시 사오리 우마무스메 프리티 더비 OST
 J-POP|J-POP|PINK BLOOD(不滅のあなたへ OP)|宇多田ヒカル||68422|(불멸의 그대에게 OP)|우타다 히카루
 J-POP|애니 OST|Pale Blue(ドラマ'リコカツ' OST)|米津玄師||68423|(드라마'리코카츠' OST)|요네즈 켄시
 J-POP|J-POP|愛を知るまでは|あいみょん||68426|사랑을 알기까지는|아이묭
-J-POP|J-POP|あいつら全員同窓会|ずっと真夜中でいいのに。||68427|저 녀석들 전원 동창회|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
 J-POP|J-POP|ないない(シャドーハウス ED)|ReoNa||68432|없어 없어|레오나
-J-POP|애니 OST|私たちはもう舞台の上(映画'少女☆歌劇レヴュースタァライト' OST)|スタァライト九九組||68435|우리는 이미 무대 위|스트라이트 쿠쿠구미 영화'소녀가극 레뷰 스타라이트' OST
-J-POP|애니 OST|愛のシュプリーム！(小林さんちのメイドラゴンS OP)|fhana||68436|사랑의 슈프림!|코바야시네 메이드래곤 S OP
-J-POP|J-POP|MILABO|ずっと真夜中でいいのに。||68437||계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
 J-POP|애니 OST|轍～Wadachi～(映画'銀魂 THE FINAL' OST)|SPYAIR||68438|바큇자국～Wadachi～|스파이에어
 J-POP|J-POP|cold rain(魔道祖師 ED)|Aimer||68439|(마도조사 ED)|에메
-J-POP|애니 OST|夢がここからはじまるよ(ラブライブ！虹ヶ咲学園スクールアイドル同好会 OST)|虹ヶ咲学園スクールアイドル同好会||68441|꿈이 여기서부터 시작돼|니지가사키가쿠엔 스쿠우루 아이도루 도우코우카이 러브 라이브! 니지가사키 학원 스쿨 아이돌 동호회 OST
-J-POP|애니 OST|イシュカン・コミュニケーション(小林さんちのメイドラゴン ED)|ちょろゴンず||68443|이종간 커뮤니케이션|쵸로곤즈 코바야시네 메이드래곤 S ED
-J-POP|애니 OST|閃光(機動戦士ガンダム閃光のハサウェイ OST)|[Alexandros]||68444|섬광|[알렉산드로스]
-J-POP|애니 OST|恋のうた(トニカクカワイイ OST)|Yunomi(Feat.由崎司)||68449|사랑의 노래|(Feat.유자키 츠카사) 어쨌든 귀여워 OST
 J-POP|J-POP|都落ち|ヨルシカ||68450|낙향|요루시카
-J-POP|애니 OST|うるうびと(映画 '余命10年' OST)|RADWIMPS||68451|윤인|래드윔프스
 J-POP|애니 OST|ツキヨミ(ドラマ 'クロサギ' OST)|King & Prince||68452|츠키요미|드라마 '쿠로사기' OST
 J-POP|J-POP|ラッキーカラー('カルピス' の新テーマソング)|あいみょん||68454|럭키 컬러|아이묭
-J-POP|애니 OST|アルジャーノン(ドラマ '夕暮れに、手をつなぐ' OST)|ヨルシカ||68456|앨저넌|요루시카
 J-POP|애니 OST|愛し生きること(映画 '法廷遊戯' OST)|King & Prince||68462|사랑하며 살기|영화 '법정유희' OST
-J-POP|애니 OST|ユリイカ(アニメ '終末トレインどこへいく？' OST )|ロクデナシ||68463|유레카|로쿠데나시
 J-POP|J-POP|MIRROR|Ado||68464||아도
-J-POP|J-POP|Happy Order?|imase||68465||이마세
 J-POP|애니 OST|ファタール(アニメ'【推しの子】第2期' OST)|GEMN||68466|파탈|젬
 J-POP|J-POP|チカ|あいみょん||68467|빙어|아이묭
 J-POP|애니 OST|ルル(ドラマ 'ビリオン×スクール' OST)|Ado||68470|루루|아도
 J-POP|애니 OST|雨燦々(TBS日曜劇場 'オールドルーキー' OST)|King Gnu||68472|비찬란|킹 누
-J-POP|J-POP|テレフォン・ナンバー|大橋純子||68473|텔레폰 넘버|오오하시 쥰코
-J-POP|J-POP|毎日 - Every Day|米津玄師||68478|매일|요네즈 켄시
-J-POP|J-POP|Night Cruising|菊池桃子||68479||키쿠치 모모코
 J-POP|J-POP|レイニーブーツ|稲葉曇||68481|레이니 부츠|이나바 쿠모리
 J-POP|J-POP|ハルノ寂寞|稲葉曇||68482|봄의 적막함|이나바 쿠모리
 J-POP|애니 OST|新しい恋人達に(ドラマ '海のはじまり' OST)|back number||68484|새로운 연인들에게|백 넘버
-J-POP|J-POP|コロンブス('コカコーラ' TV CM)|Mrs. GREEN APPLE||68485|콜럼버스|미세스 그린 애플 Mrs. Green Apple
 J-POP|애니 OST|大胆(アニメ '名探偵コナン vs. 怪盗キッド' OST)|WANDS||68487|대담|애니 '명탐정 코난 VS 괴도 키드' OST
-J-POP|애니 OST|コイスルヒカリ(映画 '恋を知らない僕たちは' OST)|なにわ男子||68489|사랑하는 빛|나니와단시 영화 '사랑을 모르는 우리는' OST
-J-POP|애니 OST|雑踏、僕らの街(TVアニメ 'ガールズバンドクライ' OST)|トゲナシトゲアリ||68490|붐비는、우리들의 거리|토게나시 토게아리
-J-POP|애니 OST|レナセールセレナーデ(アニメ '転生したらスライムだった件 第3期' OST)|ももいろクローバーZ||68492|레나세루 세레나데|모모이로 크로오바아 Z 애니 '전생했더니 슬라임이었던 건에 대하여 3기' OST
 J-POP|J-POP|LADY(コカコーラ 'ジョージア' CM)|米津玄師||68495||요네즈 켄시
 J-POP|애니 OST|次回予告(TVアニメ '戦隊大失格' OST)|キタニタツヤ||68496|다음 회 예고|키타니 타츠야
-J-POP|애니 OST|シカ色デイズ(TVアニメ 'しかのこのこのここしたんたん' OST)|鹿乃子のこ,虎視虎子,虎視餡子,馬車芽めめ||68497|사슴 색 데이즈|시카노코노코,코시토라코,코시안코,바샤메메메 TV애니 '사슴 아이 어슬렁어슬렁 호시탐탐' OST
 J-POP|애니 OST|運命(TVアニメ 'ダンジョン飯' OST)|sumika||68498|운명|스미카
-J-POP|애니 OST|カモナ・テンペスト！(転生したらスライムだった件転スラ日記 ED)|岡咲美保,豊口めぐみ,前野智昭,千本木彩花,M・A・O,小林親弘,泊 明日菜||68502|커몬·템페스트!|오카사키 미호,토요구치 메구미,마에노 토모아키,센본기 사야카,마오,코바야시 치카히로,토마리 아스나 전생했더니 슬라임이었던 건에 대하여 ED
-J-POP|애니 OST|ご唱和ください我の名を！(ウルトラマンＺ OST)|遠藤正明||68504|따라 외쳐라 나의 이름을!|엔도오 마사아키 울트라맨Z OST
-J-POP|애니 OST|足跡(僕のヒーローアカデミア ED)|the peggies||68505|발자국|나의 히어로 아카데미아 ED
-J-POP|애니 OST|Dokkin♢魔法つかいプリキュア! (魔法つかいプリキュア！ OP)|北川理恵||68506|Dokkin♢ 마법사 프리큐어!|키타카와 리에 마법사 프리큐어! OP
 J-POP|애니 OST|心のそばに(映画'竜とそばかすの姫' OST)|Belle||68507|마음 곁에|영화'용과 주근깨 공주' OST
 J-POP|J-POP|ジェニファー|あいみょん||68508|제니퍼|아이묭
 J-POP|애니 OST|花占い(ドラマ'ボクの殺意が恋をした' OST)|Vaundy||68512|꽃점|바운디
@@ -3985,75 +3113,36 @@ J-POP|애니 OST|千夜想歌(魔道祖師 OP)|CIVILIAN||68516|천야상가|마�
 J-POP|애니 OST|めいど・うぃず・どらごんず♥(小林さんちのメイドラゴンS ED)|スーパーちょろゴンず||68517|메이드 위드 드래곤즈♥|스우파아 쵸로곤즈 코바야시네 메이드래곤 S ED
 J-POP|애니 OST|空と虚(ヴァニタスの手記 OP)|ササノマリイ||68518|하늘과 공허|사사노 마리이 바니타스의 수기 OP
 J-POP|J-POP|黄色|back number||68520|노란색|백 넘버
-J-POP|애니 OST|歌よ(映画'竜とそばかすの姫' OST)|Belle||68521|노래여|영화'용과 주근깨 공주' OST
 J-POP|J-POP|なないろ|BUMP OF CHICKEN||68522|나나이로|범프 오브 치킨 Bump of Chicken
 J-POP|애니 OST|ABC体操(うらみちお兄さん OP)|宮野真守,水樹奈々||68524|ABC 체조|미야노 마모루,미즈키 나나 우라미치 오빠 OP
-J-POP|애니 OST|往け(映画'ソードアート・オンライン -プログレッシブ- 星なき夜のアリア' OST)|LiSA||68525|가라|리사 LISA
-J-POP|애니 OST|未来予報ハレルヤ！(ラブライブ! スーパースター!! OST)|Liella!||68526|미래 예보 할렐루야!|러브 라이브! 슈퍼스타!! OST
-J-POP|애니 OST|うまぴょい伝説(2021 Remastered Version)(ウマ娘プリティーダービー OST)|和氣あず未,高野麻里佳,Machico||68530|우마뾰이 전설 (2021 Remastered Version)|와키 아즈미,코우노 마리카,Machico 우마무스메 프리티 더비 OST
 J-POP|J-POP|BOY(王様ランキング OP)|King Gnu||68533|(임금님 랭킹 OP)|킹 누
 J-POP|J-POP|Cube|星野源||68534||호시노 겐
 J-POP|애니 OST|名前を呼ぶよ(映画'東京リベンジャーズ' OST)|SUPER BEAVER||68535|이름을 부를게|슈퍼 비버
 J-POP|애니 OST|白銀(鬼滅の刃 OST)|LiSA||68542|백은|리사 LISA
-J-POP|애니 OST|シンデレラ(古見さんは、コミュ症です。OP)|サイダーガール||68543|신데렐라|사이다아가아루 코미 양은 커뮤증입니다 OP
 J-POP|J-POP|もしも命が描けたら|YOASOBI||68544|만약 생명을 그릴 수 있다면|요아소비
-J-POP|애니 OST|生命線(月姫 OST)|ReoNa||68548|생명선|레오나
-J-POP|애니 OST|春がきたよ(ドラマ'どうせもう逃げられない' OST)|GARNiDELiA||68551|봄이 왔어|드라마'어차피 이제 도망갈 수 없어' OST
-J-POP|J-POP|ハート|あいみょん||68555|하트|아이묭
-J-POP|애니 OST|我武者羅(BORUTO－ボルト－NARUTO NEXT GENERATIONS OP)|CHiCO with HoneyWorks||68558|저돌맹진|보루토 - NARUTO NEXT GENERATIONS OP
-J-POP|애니 OST|自分勝手Dazzling(CHUNITHM OST)|星街すいせい||68564|제멋대로 Dazzling|호시마치 스이세이
-J-POP|애니 OST|命の灯火(ディープインサニティ ザ・ロストチャイルド OP)|鈴木このみ||68565|생명의 등불|스즈키 코노미 딥 인새너티 더 로스트 차일드 OP
-J-POP|애니 OST|ヒカレイノチ(古見さんは、コミュ症です。ED)|Kitri||68569|히카레 이노치|코미 양은 커뮤증입니다 ED
 J-POP|J-POP|朝が来る(鬼滅の刃 ED)|Aimer||68570|아침이 온다|에메
 J-POP|애니 OST|悪魔の子(進撃の巨人 ED)|ヒグチアイ||68571|악마의 아이|히구치아이 진격의 거인 ED
 J-POP|J-POP|Oz.(王様ランキング ED)|yama||68573|(임금님 랭킹 ED)|야마
-J-POP|J-POP|Believer(月姫 -A piece of blue glass moon- ED)|ReoNa||68577|(월희 -A piece of blue glass moon- ED)|레오나
 J-POP|J-POP|ミズキリ|優里||68580|물수제비|유우리
-J-POP|애니 OST|Lost(月姫 -A piece of blue glass moon- OST)|ReoNa||68581|(월희 -A piece of blue glass moon- OST)|레오나
 J-POP|애니 OST|カメレオン(ドラマ'ミステリと言う勿れ' OST)|King Gnu||68585|카멜레온|킹 누
 J-POP|애니 OST|穴空きの空(半妖の夜叉姫弐の章 ED)|adieu||68588|구멍 뚫린 하늘|반요 야샤히메 2기 ED
 J-POP|J-POP|真夜中のドア/Stay With Me|松原みき||68589|한밤중의 도어〜stay with me|마츠바라 미키
-J-POP|J-POP|桜が降る夜は|あいみょん||68590|벚꽃이 내리는 밤은|아이묭
 J-POP|J-POP|Baby I'm a star|NiziU||68592
-J-POP|애니 OST|ニッポン笑顔百景(ジョシラク ED)|桃黒亭一門||68596|일본 미소 백경|모모쿠로 테이이치몬 죠시라쿠 ED
-J-POP|애니 OST|ロードムービー(映画'クレヨンしんちゃん襲来！！宇宙人シリリ OST)|高橋優||68599|로드 무비|타카하시 유우
 J-POP|J-POP|喜劇(SPY X FAMILY ED)|星野源||68601|희극|호시노 겐
-J-POP|애니 OST|君に夢中(最愛 OST)|宇多田ヒカル||68602|너에게 열중|우타다 히카루
-J-POP|J-POP|夏音|優里||68603|여름 소리|유우리
 J-POP|J-POP|ミスター|YOASOBI||68604|미스터|요아소비
-J-POP|애니 OST|初恋が泣いている(ドラマ'恋なんて、本気でやってどうするの？' OST)|あいみょん||68608|첫사랑이 울고 있어|아이묭
 J-POP|J-POP|双葉|あいみょん||68609|떡잎|아이묭
-J-POP|J-POP|サステナブル|AKB48||68612|서스테이너블|에케비포티에이
-J-POP|애니 OST|会いたくて(映画'かぐや様は告らせたい' OST)|Ado||68613|만나고 싶어서|아도
-J-POP|애니 OST|小喋日和(古見さんは、コミュ症です。 ED)|FantasticYouth||68614|수다일화|코미 양은, 커뮤증입니다. ED
-J-POP|J-POP|離れていても|AKB48||68615|떨어져 있어도|에케비포티에이
-J-POP|J-POP|センチメンタルトレイン|AKB48||68618|센티멘털 트레인|에케비포티에이
-J-POP|애니 OST|HADASHi NO STEP(ドラマ'プロミス・シンデレラ' OST)|LiSA||68619|(드라마'프로미스 신데렐라' OST)|리사 LISA
-J-POP|J-POP|陽はまた昇るから(クレヨンしんちゃん もののけニンジャ珍風伝 主題歌)|緑黄色社会||68622|해는 다시 떠오르니까|녹황색사회
 J-POP|J-POP|星が泳ぐ(サマータイムレンダ OP)|マカロニえんぴつ||68623|별이 헤엄쳐|마카로니 엔피츠
 J-POP|J-POP|正義|ずっと真夜中でいいのに。||68625|정의|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
 J-POP|J-POP|春ひさぎ|ヨルシカ||68626|봄팔이|요루시카
 J-POP|J-POP|裸の勇者('王様ランキング' OP)|Vaundy||68633|벌거벗은 용사|바운디
 J-POP|J-POP|スパークル|幾田りら||68634|스파클|이쿠타 리라
 J-POP|J-POP|ニュー・マイ・ノーマル|Mrs. GREEN APPLE||68635|뉴 마이 노멀|미세스 그린 애플 Mrs. Green Apple
-J-POP|J-POP|クロノスタシス(劇場版'名探偵コナン ハロウィンの花嫁' 主題歌)|BUMP OF CHICKEN||68637|크로노스타시스|범프 오브 치킨 Bump of Chicken
-J-POP|애니 OST|未来は風のように(ラブライブ！スーパースター‼ED)|Liella!||68638|미래는 바람처럼|러브 라이브! 슈퍼스타!! ED
-J-POP|보컬로이드·버튜버|フクロウ|KOKIA||68639|부엉이
-J-POP|애니 OST|だって今日まで恋煩い(デジモンゴーストゲーム ED)|BMK||68641|그래도 오늘까지 상사병|디지몬 고스트 게임 ED
-J-POP|애니 OST|ジュリエッタ(ヒロインたるもの!~嫌われヒロインと内緒のお仕事~OP)|LIPxLIP||68643|줄리에타|히로인 된 자!~미움받는 히로인과 비밀스러운 일~OP
-J-POP|J-POP|Promise|Da-iCE||68644
-J-POP|J-POP|それを愛と呼ぶなら|Uru||68646|그걸 사랑이라고 부른다면|우루
 J-POP|J-POP|Tot Musica|Ado||68648||아도
-J-POP|J-POP|With Us|JO1||68649
 J-POP|애니 OST|星を仰ぐ(ドラマ'君と世界が終わる日に' OST)|菅田将暉||68650|별을 바라보다|스다 마사키
 J-POP|J-POP|ALIVE|ClariS||68651
 J-POP|J-POP|ベルベットの詩|back number||68655|벨벳의 시|백 넘버
-J-POP|애니 OST|ロマンス(セクシーコマンドー外伝 すごいよ!!マサルさん OP)|Penicillin||6866|로망스|멋지다마사루 OP
 J-POP|J-POP|夜行|ヨルシカ||68662|야행|요루시카
-J-POP|애니 OST|あんずのうた('THE IDOL M@STER CINDERELLA GIRLS' OST)|五十嵐裕美||68666|살구의 노래|이가라시 히로미 '아이돌마스터 신데렐라 걸즈' OST
-J-POP|J-POP|SuperCali|JO1||68667
 J-POP|J-POP|SOUVENIR(SPY X FAMILY OP)|BUMP OF CHICKEN||68671|(스파이 패밀리 ED)|범프 오브 치킨 Bump of Chicken
-J-POP|애니 OST|ビンクスの酒('ONE PIECE' OST)|Ado||68672|빙크스의 술|아도
 J-POP|애니 OST|かえりみちの色('組長娘と世話係' OST)|渋谷ハル||68673|귀갓길의 색|시부야 하루 '보스 따님과 돌보미' OST
 J-POP|J-POP|リベリオン(映画 'カラダ探し' 挿入歌)|Ado||68674|리벨리온|아도
 J-POP|J-POP|行方知れず(映画 'カラダ探し' 主題歌)|Ado||68678|행방불명|아도
@@ -4061,20 +3150,13 @@ J-POP|J-POP|アイラブユー('舞いあがれ!' 主題歌)|back number||68683|
 J-POP|J-POP|好きだ|YOASOBI||68685|좋아해|요아소비
 J-POP|보컬로이드·버튜버|88☆彡|まらしぃ,堀江晶太(kemu)(Feat.初音ミク,KAITO)||68687|하치쥬우하치|마라시 まらしぃ
 J-POP|J-POP|堕天('よふかしのうた' OP)|Creepy Nuts||68688|타천|크리피 넛츠
-J-POP|J-POP|Ivy Ivy Ivy(ドラマ '結婚するって、本当ですか' 主題歌)|Aimer||68691||에메
-J-POP|J-POP|Alive('アークナイツ 黎明前奏' OP)|ReoNa||68692|('명일방주 여명의 전주곡' OP)|레오나
 J-POP|J-POP|色彩(SPY X FAMILY ED)|yama||68693|색채|야마
 J-POP|애니 OST|未来のヒーローたちへ('組長娘と世話係' OP)|タケヤキ翔||68696|미래의 히어로들에게|타케야키 쇼우 '보스 따님과 돌보미' OP
 J-POP|보컬로이드·버튜버|限りなく灰色へ|すりぃ(Feat.鏡音レン)||68700|끝없이 잿빛으로|스리이
-J-POP|J-POP|左右盲(映画 '今夜、世界からこの恋が消えても' 主題歌)|ヨルシカ||68702|좌우맹|요루시카
-J-POP|애니 OST|ジャーニー(TVアニメ 'うたの☆プリンスさまっ♪ マジLOVEスターリッシュツアーズ ～旅の始まり～' 主題歌)|宮野真守||68703|저니|미야노 마모루 TV애니 '노래의☆왕자님♪ 진심 LOVE 스타리쉬 투어즈 ～여행의 시작～' 주제가
 J-POP|보컬로이드·버튜버|ステラ('プロジェクトセカイカラフルステージ！Feat.初音ミク' 挿入歌)|じん(Feat.初音ミク)||68704|스텔라|진｜자연의 적P 自然の敵P
 J-POP|보컬로이드·버튜버|スイートマジック|Junky(Feat.鏡音リン)||68707|스위트 매직|(Feat.카가미네린)
-J-POP|J-POP|Mountain Top|ELLEGARDEN||68709
 J-POP|J-POP|AM02:00|Aimer||68712||에메
 J-POP|보컬로이드·버튜버|ビバハピ|Mitchie M(Feat.初音ミク)||68716|비바해피|미치 엠
-J-POP|J-POP|CHEERS|Mrs. GREEN APPLE||68718||미세스 그린 애플 Mrs. Green Apple
-J-POP|J-POP|ブレーメン|ヨルシカ||68721|브레멘|요루시카
 J-POP|J-POP|CHAINSAW BLOOD(アニメ 'チェンソーマン'  ED)|Vaundy||68722|(애니 '체인소 맨'  ED)|바운디
 J-POP|보컬로이드·버튜버|青く駆けろ！|marasy(Feat.初音ミク)||68724|푸르게 달려라!|마라시 まらしぃ
 J-POP|J-POP|Deep down('チェンソーマン' ED)|Aimer||68726||에메
@@ -4083,30 +3165,19 @@ J-POP|J-POP|第ゼロ感('THE FIRST SLAM DUNK' ED)|10-FEET||68732|제ZERO감|텐
 J-POP|애니 OST|Soranji(映画 'ラーゲリより愛を込めて' OST)|Mrs. GREEN APPLE||68736|(영화 '라게리에서 사랑을 담아' OST)|미세스 그린 애플 Mrs. Green Apple
 J-POP|애니 OST|カナデトモスソラ('プロジェクトセカイ カラフルステージ！ feat. 初音ミク' OST)|25時,ナイトコードで。||68745|카나데토 모스 소라|니쥬우고지 나이토 코오도데 '프로젝트 세카이 컬러풀 스테이지! feat.하츠네 미쿠' OST
 J-POP|애니 OST|星座になれたら('ぼっち・ざ・ろっく！' OST)|結束バンド||68748|별자리가 될 수 있다면|결속 밴드
-J-POP|J-POP|3636|あいみょん||68749|산로쿠산로쿠|아이묭
 J-POP|애니 OST|あのバンド('ぼっち・ざ・ろっく！' OST)|結束バンド||68751|그 밴드|결속 밴드
 J-POP|J-POP|テレパス('大雪海のカイナ' OP)|ヨルシカ||68752|텔레패스|요루시카
 J-POP|J-POP|a.m.3:21 - From THE FIRST TAKE|yama||68756||야마
-J-POP|J-POP|rebind|TRUE||68758
 J-POP|J-POP|麻痺('2.43 清陰高校男子バレー部' OP)|yama||68760|마비|야마
 J-POP|애니 OST|忘れてやらない('ぼっち・ざ・ろっく！' OST)|結束バンド||68763|잊어 주지 않을 거야|결속 밴드
-J-POP|J-POP|ホワイトノイズ('東京リベンジャーズ 聖夜決戦編' OP)|Official髭男dism||68766|화이트 노이즈|오피셜 히게단디즘
-J-POP|애니 OST|カナタハルカ(映画 'すずめの戸締まり' OST)|RADWIMPS||68768|저 멀리|래드윔프스
-J-POP|애니 OST|すずめの涙(映画 'すずめの戸締まり' OST)|RADWIMPS||68769|참새의 눈물|래드윔프스
 J-POP|J-POP|NIGHT DANCER (TeddyLoid Remix)|imase||68771||이마세
-J-POP|애니 OST|AIAIAI(バーチャルさんはみている OP)|Kizuna AI(Feat.中田ヤスタカ)||68772|아이아이아이|(Feat.나카타 야스타카) 버추얼 씨는 보고 있다 OP
-J-POP|애니 OST|東京サニーパーティー(ヒロインたるもの！～嫌われヒロインと内緒のお仕事～ ED)|HoneyWorks(Feat.涼海ひより,服部樹里,中村千鶴)||68773|도쿄 써니 파티|(Feat.스즈미 히요리,핫토리 쥬리,나카무라 치즈루) 히로인 된 자! ~미움받는 히로인과 비밀스러운 일 ED
-J-POP|J-POP|DREAM SOLISTER|TRUE||68775
-J-POP|애니 OST|ヒトミナカ(ツルネ －つながりの一射－ ED)|丁||68782|히토미나카|테이 츠루네-이어짐의 한 발- ED
 J-POP|J-POP|窓の中から|BUMP OF CHICKEN||68784|창문 속에서|범프 오브 치킨 Bump of Chicken
 J-POP|애니 OST|愛の花(らんまん OST)|あいみょん||68785|사랑의 꽃|아이묭
 J-POP|애니 OST|クウフク(starring VALSHE)(名探偵コナン ED)|今夜,あの街から||68786|쿠우후쿠 (starring VALSHE)|콘야 아노 마치카라 명탐정 코난 ED
-J-POP|애니 OST|わちゅごなどぅー(にじよん あにめーしょん ED)|虹ヶ咲学園スクールアイドル同好会||68788|와츄고나두|니지가사키 가쿠엔 스쿠우루 아이도루 도우코우카이 니지욘 애니메이션 ED
 J-POP|애니 OST|絆ノ奇跡(アニメ ''鬼滅の刃' 刀鍛冶の里編' OP)|MAN WITH A MISSION & milet||68792|인연의 기적|'귀멸의 칼날: 도공마을 편' OST
 J-POP|J-POP|セブンティーン|YOASOBI||68793|세븐틴|요아소비
 J-POP|애니 OST|星のクズ α(アニメ 'TRIGUN STAMPEDE' ED)|Salyu,haruka nakamura||68795|별의 부스러기 α|애니 '트라이건 스탬피드' ED
 J-POP|J-POP|ぼくらの(アニメ'僕のヒーローアカデミア 第6期' OP 2)|Eve||68800|우리들의|이브
-J-POP|애니 OST|ワルキューレがとまらない(アニメ 'マクロスΔ' OST)|ワルキューレ||68802|발키리는 멈추지 않아|왈큐레 애니 '마크로스 델타' OST
 J-POP|J-POP|残機(アニメ 'チェンソーマン' ED)|ずっと真夜中でいいのに。||68806|잔기|계속 한밤중이면 좋을 텐데。｜즛토마요 ZUTOMAYO
 J-POP|애니 OST|ヒミツ恋ゴコロ(アニメ '彼女、お借りします' OP)|CHiCO with HoneyWorks||68813|히밋 코이고코로|애니 '여친, 빌리겠습니다' OP
 J-POP|J-POP|slash(アニメ '機動戦士ガンダム 水星の魔女 Season2' OP)|yama||68817|(애니 '기동전자 건담 수성의 마녀 시즌2' OP)|야마
@@ -4114,174 +3185,66 @@ J-POP|애니 OST|コイコガレ(アニメ '鬼滅の刃 刀鍛冶の里編' ED)
 J-POP|애니 OST|覚醒(映画 'プロメア' OST)|Superfly||68819|각성|슈퍼플라이
 J-POP|J-POP|アドベンチャー|YOASOBI||68820|어드벤처|요아소비
 J-POP|J-POP|紙一重|Uru||68821|종이 한 장|우루
-J-POP|애니 OST|青い春と西の空( アニメ 'ぼっち・ざ・ろっく' OST)|結束バンド||68822|푸른 봄과 서쪽 하늘|결속 밴드
 J-POP|애니 OST|月を見ていた(ゲーム 'FINAL FANTASY XVI' OST)|米津玄師||68824|달을 보고 있었어|요네즈 켄시
-J-POP|애니 OST|サインはＢ -アイ Solo Ver.-(アニメ '推しの子' OST)|Ｂ小町アイ||68825|싸인은 B -아이 Solo Ver.-|비코마치 아이 애니 '최애의 아이' OST
 J-POP|J-POP|Chessboard|Official髭男dism||68828||오피셜 히게단디즘
 J-POP|J-POP|スターライトパレード|SEKAI NO OWARI||68829|스타라이트 퍼레이드|세카이노 오와리
-J-POP|애니 OST|心という名の不可解(ドラマ 'ドクターホワイト' OST)|Ado||68831|마음이라는 이름의 불가해|아도
-J-POP|애니 OST|Gold 〜また逢う日まで〜(映画 'キングダム 運命の炎' OST)|宇多田ヒカル||68832|Gold ～다시 만날 날까지～|우타다 히카루
-J-POP|애니 OST|REALiZE(映画 'スパイダーマン：アクロス・ザ・スパイダーバース' OST)|LiSA||68834|(영화 '스파이더맨 : 어크로스 더 유니버스' OST)|리사 LISA
-J-POP|애니 OST|地球儀 - Spinning Globe(映画 '君たちはどう生きるか' OST)|米津玄師||68840|지구본|요네즈 켄시
-J-POP|애니 OST|フィナーレ。(映画 '夏へのトンネル、さよならの出口' OST)|eill||68845|피날레。|에일
-J-POP|애니 OST|アルコルとポラリス(アニメ '事情を知らない転校生がグイグイくる。' OP)|近藤玲奈||68846|알콜과 폴라리스|콘도우 레이나 애니 '사정을 모르는 전학생이 거침없이 다가온다' OP
 J-POP|애니 OST|無伴奏(アニメ '魔法使いの嫁 SEASON2' ED)|edda||68849|무반주|애니 '마법사의 신부 SEASON2' ED
 J-POP|J-POP|Stand By You|Official髭男dism||68850||오피셜 히게단디즘
 J-POP|J-POP|アタシは問題作|Ado||68851|나는 문제작|아도
-J-POP|애니 OST|めがもるふぉ～ぜ♡(アニメ '東京ミュウミュウ にゅ～♡' OP 2)|Smewthie||68857|메가몰포제|애니  '도쿄 뮤우뮤우 뉴~' OP 2
 J-POP|애니 OST|猫猫日和(アニメ '夜は猫といっしょ' OST)|伊東歌詞太郎||68858|고양이고양이일화|이토우 카시타로우 애니 '밤은 고양이와 함께' OST
-J-POP|보컬로이드·버튜버|陽のあたる場所|MISIA||6886|햇빛 드는 곳
 J-POP|J-POP|クラクラ(アニメ 'SPY×FAMILY Season 2' OP)|Ado||68864|어질어질|아도
-J-POP|애니 OST|幻日ミステリウム(アニメ '幻日のヨハネ -SUNSHINE in the MIRROR-' OP)|Aqours||68865|환일 미스테리움|애니 '환일의 요하네 -선샤인 인 더 미러-' OP
 J-POP|J-POP|いばら|Ado||68866|가시나무|아도
-J-POP|애니 OST|アレキシサイミアスペア(映画 'Psycho-PASS サイコパス PROVIDENCE' OST)|凛として時雨||68869|알렉시사이미아 페어|린토시테시구레 극장판 '사이코패스 프로비던스' OST
 J-POP|애니 OST|happy ending('ラブ トランジット' OST)|eill||68870|('러브 트랜짓' OST)|에일
 J-POP|애니 OST|心得(ドラマ '風間公親－教場0－' OST)|Uru||68871|마음가짐|우루
 J-POP|J-POP|永遠のあくる日|Ado||68873|영원의 이튿날|아도
-J-POP|애니 OST|キミノタメボクノタメ(アニメ '幻日のヨハネ -SUNSHINE in the MIRROR-' ED)|Aqours||68877|키미노타메 보쿠노타메|애니 '환일의 요하네 -선샤인 인 더 미러- ' ED
-J-POP|애니 OST|アイオライト(アニメ 'デッドマウント・デスプレイ' ED )|水瀬いのり||68878|아이올라이트|미나세 이노리 애니 '데드 마운트・데스 플레이' ED
-J-POP|애니 OST|うれしくて(映画 'プリキュアオールスターズ F' OST)|いきものがかり||68880|기뻐서|이키모노가카리 극장판 '프리큐어 올스타즈 F' OST
 J-POP|J-POP|ANTENNA|Mrs. GREEN APPLE||68885||미세스 그린 애플 Mrs. Green Apple
-J-POP|애니 OST|最後の巨人(アニメ '進撃の巨人 The Final Season 完結編' OP)|Linked Horizon||68888|최후의 거인|애니 '진격의 거인 The Final Season 완결편' OP
 J-POP|애니 OST|燈(アニメ '呪術廻戦 第2期' ED)|崎山蒼志||68891|등불|사키야마 소우시 애니 '주술회전 2기' ED
-J-POP|애니 OST|#夢は短し恋せよ乙女(アニメ '夢見る男子は現実主義者' ED)|夏川愛華(CV.涼本あきほ)||68894|#꿈은 짧으니 사랑하라 소녀여|나츠카와 아이카(CV.스즈모토 아키호) 애니 '꿈꾸는 남자는 현실주의자' ED
-J-POP|J-POP|die die die|あいみょん||68896||아이묭
-J-POP|애니 OST|向日葵(ドラマ '18/40 ～ふたりなら夢も恋も～' OST)|Ado||68900|해바라기|아도
 J-POP|애니 OST|硝子窓(映画 'ミステリと言う勿れ' OST)|King Gnu||68903|유리창|킹 누
-J-POP|J-POP|ドライフラワー|Ado||68904|드라이플라워|아도
 J-POP|애니 OST|DIGNITY(映画 '沈黙の艦隊' OST)|Ado||68905|(영화 '침묵의 함대' OST)|아도
 J-POP|J-POP|日常(日本テレビ 'news zero' テーマソング)|Official髭男dism||68906|일상|오피셜 히게단디즘
-J-POP|J-POP|光の跡(映画 '劇場版 SPY×FAMILY CODE: White' ED)|星野源||68908|빛의 흔적|호시노 겐
 J-POP|애니 OST|めちゃめちゃカリスマ(超人的シェアハウスストーリー 'カリスマ' OST)|七人のカリスマ||68909|엄청 카리스마|시치닌노 카리스마 초인적 쉐어 하우스 스토리 ' 카리스마' 프로젝트 OST
-J-POP|애니 OST|タイムパラドックス(映画 'ドラえもん のび太の地球交響楽' OST)|Vaundy||68912|타임 패러독스|바운디
 J-POP|J-POP|アンラブレス|Mrs. GREEN APPLE||68918|언러블리스|미세스 그린 애플 Mrs. Green Apple
 J-POP|J-POP|HEART BEAT('NHK18祭' テーマソング)|YOASOBI||68920||요아소비
 J-POP|J-POP|冬と春|back number||68924|겨울과 봄|백 넘버
-J-POP|J-POP|R.I.P.(アニメ 'アークナイツ 冬隠帰路' ED)|ReoNa||68925|(애니 '명일방주 서리 속의 죽음' ED)|레오나
 J-POP|애니 OST|眠らされたリネージュ(アニメ '魔法使いの嫁 SEASON2' OP)|JUNNA||68927|잠재워진 리니지|애니 '마법사의 신부 SEASON 2' OP
-J-POP|J-POP|ノット・オーケー|あいみょん||68928|NOT OK|아이묭
 J-POP|애니 OST|あのね(映画 '窓ぎわのトットちゃん' OST)|あいみょん||68929|있잖아|아이묭
-J-POP|애니 OST|ハッピーエンドプリンセス(アニメ 'ティアムーン帝国物語～断頭台から始まる, 姫の転生逆転ストーリー～' OP)|上坂すみれ||68931|해피엔드 프린세스|우에사카 스미레 애니 '티어문 제국 이야기-단두대에서 시작하는 황녀님의 전생 역전 스토리-' OP
-J-POP|J-POP|Adventure|YOASOBI||68932||요아소비
 J-POP|애니 OST|グッドラック(アニメ 'オーバーテイク！' OST)|畠中祐||68934|굿럭|하타나카 타스쿠 애니 '오버테이크!' OST
-J-POP|애니 OST|ラブ・ユー・テンダー!(アニメ '経験済みなキミと, 経験ゼロなオレが, お付き合いする話。' OP)|内田真礼||68937|러브·유·텐더!|우치다 마아야 애니 '경험 많은 너와 경험 없는 내가 사귀게 된 이야기.' OP
-J-POP|애니 OST|何色でもない花(ドラマ '君が心をくれたから' OST)|宇多田ヒカル||68939|아무런 색도 아닌 꽃|우타다 히카루
 J-POP|J-POP|花になって(アニメ '薬屋のひとりごと' OP)|緑黄色社会||68940|꽃이 되어|녹황색사회
 J-POP|애니 OST|Gift(映画 '北極百貨店のコンシェルジュさん' OST)|Myuk||68943|(영화 '북극백화점의 컨시어지' OST)|뮤크
-J-POP|애니 OST|不可思議のカルテ(アニメ '青春ブタ野郎はゆめみる少女の夢を見ないより' ED)|fox capture plan(Feat.Chihiro Sings)||68944|불가사의의 카르테|애니 '청춘 돼지는 바니걸 선배의 꿈을 꾸지 않는다' ED
 J-POP|애니 OST|幾億光年(ドラマ 'Eye Love You' OST)|Omoinotake||68951|수억 광년|오모이노타케
-J-POP|J-POP|どうしても君が好きだ|AKB48||68952|어떻게든 네가 좋아|에케비포티에이
 J-POP|애니 OST|晴る(アニメ '葬送のフリーレン' OST)|ヨルシカ||68953|맑은 날|요루시카
 J-POP|J-POP|Party!!(アニメ 'ダンジョン飯 ～Delicious in Dungeon～' ED)|緑黄色社会||68954|(애니 '던전밥' ED)|녹황색사회
-J-POP|애니 OST|スーパーウルトラ I LOVE YOU(映画 'ギヴン 柊mix' OST)|センチミリメンタル||68964|슈퍼 울트라 I LOVE YOU|센티밀리멘탈
-J-POP|애니 OST|不可思議のカルテ(アニメ '青春ブタ野郎シリーズ' OST)|瀬戸麻沙美,東山奈央,種﨑敦美,内田真礼,久保ユリカ,水瀬いのり||68965|불가사의의 카르테|세토 아사미, 토우야마 나오, 타네자키 아츠미, 우치다 마아야, 쿠보 유리카, 미나세 이노리 애니 '청춘 돼지 시리즈' OST
-J-POP|애니 OST|雪解('カリスマ' OST)|湊大瀬||68968|눈 녹음|미나토 오오세 '카리스마' OST
 J-POP|애니 OST|錠剤(アニメ 'チェンソーマン' OST)|TOOBOE||68970|알약|토오보에
 J-POP|애니 OST|アンビバレント(アニメ '薬屋のひとりごと' OST)|Uru||68971|앰비벌런트|우루
 J-POP|애니 OST|みんながカリスマ(プロジェクト 'カリスマ' OST)|七人のカリスマ||68972|모두가 카리스마|七人のカリスマ,시치닌노 카리스마 프로젝트 '카리스마' OST
 J-POP|J-POP|沫雪|yama||68974|가랑눈|야마
-J-POP|애니 OST|Midnight Girl(ドラマ 'チェイサーゲームW パワハラ上司は私の元カノ' OST)|imase||68977|미드나이트 걸|이마세
 J-POP|애니 OST|おつカリスマ！忘年会(プロジェクト 'カリスマ' OST)|七人のカリスマ||68978|수고 카리스마! 송년회|시치닌노 카리스마 프로젝트 '카리스마' OST
-J-POP|애니 OST|果てのない旅(アニメ '最弱テイマーはゴミ拾いの旅を始めました。' OST)|鈴木愛奈||68979|끝없는 여행|스즈키 아이나 애니 '최약 테이머는 폐지 줍는 여행을 시작했습니다' OST
 J-POP|애니 OST|カリスマっていいな(プロジェクト 'カリスマ' OST)|七人のカリスマ||68980|카리스마는 좋다|시치닌노 카리스마 프로젝트 '카리스마' OST
-J-POP|애니 OST|人間として(ドラマ 'Destiny' OST)|椎名林檎||68981|인간으로서|시이나 링고
-J-POP|J-POP|恋衣('キリン 午後の紅茶' CM)|imase||68982|코이고로모|이마세
 J-POP|애니 OST|蜜柑(プロジェクト 'VS AMBIVALENZ' OST)|XlamV||68983|밀감|프로젝트 'VS AMBIVALENZ' OST
-J-POP|애니 OST|パジャマパーティーズのうた(アニメ 'ちいかわ' OST)|パジャマパーティーズ みどり(CV.諸星すみれ),ぴんく(CV.長縄まりあ),しろ(CV.篠原侑),むらさき(CV.内山茉莉)||68986|파자마 파티즈의 노래|파쟈마 파아티이즈 미도리(CV.모로호시 스미레),핀쿠(CV.나가나와 마리아),시로(CV.사사하라 유우),무라사키(CV.우치야마 마리) 애니메이션 '치이카와' OST
-J-POP|애니 OST|ひとりごつ(アニメ 'ちいかわ' OST)|ハチワレ(CV:田中 誠人)||68989|혼잣말|하치와레(CV:타나카 마사토) 애니메이션 '치이카와' OST
 J-POP|J-POP|Biri-Biri|YOASOBI||68993||요아소비
-J-POP|애니 OST|去り際のロマンティクス(映画 '機動戦士ガンダムSEED FREEDOM' ED)|see-saw||68995|떠나는 순간의 로맨틱스|영화 '기동전사 건담 SEED FREEDOM' ED
 J-POP|J-POP|GOAT|Number_i||68996
-J-POP|J-POP|Make It Out Alive|ONE OK ROCK||79834||원 오크 록
-J-POP|J-POP|Dystopia|ONE OK ROCK||79839||원 오크 록
-J-POP|J-POP|ALONE|B'z||29942
 J-POP|J-POP|and I love you|Mr.Children||26032
-J-POP|J-POP|Anemone|L'Arc-en-Ciel||29922
 J-POP|J-POP|Any|Mr.Children||25743
-J-POP|J-POP|As if in a dream|L'Arc-en-Ciel||29920
 J-POP|J-POP|BLESS|L'Arc-en-Ciel||27022
-J-POP|J-POP|bravery|L'Arc-en-Ciel||25189
-J-POP|J-POP|Bye Bye|L'Arc-en-Ciel||27279
-J-POP|J-POP|DAYBREAK FRONTLINE|Orangestar||90144||오렌지스타
-J-POP|J-POP|EASY COME，EASY GO!|B'z||29926
-J-POP|J-POP|Eden|Kalafina||27656
-J-POP|J-POP|Esperanza|西野カナ||28560||니시노 카나
-J-POP|J-POP|fate|L'Arc-en-Ciel||25308
-J-POP|J-POP|finale|L'Arc-en-Ciel||25251
-J-POP|J-POP|FIRE GROUND|Official髭男dism||90146||오피셜 히게단디즘
-J-POP|J-POP|FLASH|Perfume||28726
-J-POP|J-POP|forbidden lover|L'Arc-en-Ciel||25352
-J-POP|J-POP|Get Back To 人生|Official髭男dism||52664|Get Back To 인생|오피셜 히게단디즘
 J-POP|J-POP|GIFT|Mr.Children||26795
-J-POP|J-POP|Good-bye My Loneliness|ZARD||29946
 J-POP|J-POP|“good-morning Hide”|L'Arc-en-Ciel||25340
-J-POP|J-POP|Henceforth|Orangestar||52679||오렌지스타
 J-POP|J-POP|HERO|Mr.Children||25451
-J-POP|J-POP|Hero|安室奈美恵||28748||아무로 나미에
 J-POP|J-POP|Hurry Xmas|L'Arc-en-Ciel||26682
-J-POP|J-POP|I feel fine，yeah|ZARD||29916
-J-POP|J-POP|I'll be|Mr.Children||25155
-J-POP|J-POP|Imitation Rain|SixTONES||68242
-J-POP|J-POP|I'm so happy|L'Arc-en-Ciel||25521
-J-POP|J-POP|In the Air|L'Arc-en-Ciel||29928
-J-POP|J-POP|I Wish|L'Arc-en-Ciel||25388
 J-POP|J-POP|Killing Me|L'Arc-en-Ciel||25924
 J-POP|J-POP|Lies and Truth|L'Arc-en-Ciel||25091
 J-POP|J-POP|Lonesome|ELLEGARDEN||68028
-J-POP|J-POP|milky way|L'Arc-en-Ciel||25416
 J-POP|J-POP|MY HEART DRAWS A DREAM|L'Arc-en-Ciel||26649
-J-POP|J-POP|NEO UNIVERSE|L'Arc-en-Ciel||25171
 J-POP|J-POP|New World|L'Arc-en-Ciel||25971
 J-POP|J-POP|NEXUS 4|L'Arc-en-Ciel||26798
-J-POP|J-POP|NO.1|UVERworld||28619
 J-POP|J-POP|NOT FOUND|Mr.Children||25769
-J-POP|J-POP|Over|Mr.Children||29932
-J-POP|J-POP|Salamander|ELLEGARDEN||27539
-J-POP|J-POP|Sell my Soul|L'Arc-en-Ciel||25654
 J-POP|J-POP|SEVENTH HEAVEN|L'Arc-en-Ciel||26535
-J-POP|J-POP|Shout at the Devil|L'Arc-en-Ciel||25101
 J-POP|J-POP|Sign|Mr.Children||25795
-J-POP|J-POP|SOS|tuki.||52670||츠키.
 J-POP|J-POP|STAY AWAY|L'Arc-en-Ciel||25118
 J-POP|J-POP|Story|AI||26041
-J-POP|J-POP|Take a picture|NiziU||68397
-J-POP|J-POP|Vivid Colors|L'Arc-en-Ciel||25212
-J-POP|J-POP|Wind of Gold|L'Arc-en-Ciel||29995
 J-POP|J-POP|XXX|L'Arc-en-Ciel||27236
-J-POP|J-POP|youthful days|Mr.Children||25116
-J-POP|J-POP|あぶく|ヨルシカ||52666|거품|요루시카
-J-POP|J-POP|たかがアイラブユー|Official髭男dism||52696|그냥 아이러브유|오피셜 히게단디즘
-J-POP|J-POP|ねぇねぇねぇ。|ピノキオピー||52687|있잖아 있잖아 있잖아。|피노키오피
-J-POP|J-POP|ふりそでーしょん|きゃりーぱみゅぱみゅ||28582
-J-POP|J-POP|アンノウン・マザーグース|wowaka||52683|언노운 마더 구스|오와카
-J-POP|J-POP|オリオン|YOASOBI||52669||요아소비
-J-POP|J-POP|カノープス|Novelbright||52676|카노푸스|노벨브라이트
-J-POP|J-POP|ガリレオは恋をする|優里||52559|갈릴레오는 사랑을 한다|유우리
-J-POP|J-POP|サイレントマジョリティー|欅坂46||27920||케야키자카46
-J-POP|J-POP|シンクロニシティ|乃木坂46||68161||노기자카46
-J-POP|J-POP|スターダスト|Official髭男dism||52556|스타더스트|오피셜 히게단디즘
-J-POP|J-POP|テレキャスタービーボーイ|すりぃ||52671|텔레캐스터 비보이|스리이
-J-POP|J-POP|ビバリウム|Ado||52554|비바리움|아도
-J-POP|J-POP|ビンテージ|Official髭男dism||52682|빈티지|오피셜 히게단디즘
-J-POP|J-POP|マシュマロ|DECO*27||52564|마시멜로|데코니나
-J-POP|J-POP|不協和音|欅坂46||28746||케야키자카46
-J-POP|J-POP|世界の秘密|Vaundy||52681|세계의 비밀|바운디
-J-POP|J-POP|二人セゾン|欅坂46||28702||케야키자카46
-J-POP|J-POP|今では…今なら…今も…|B'z||29994
-J-POP|J-POP|今走り出せば|いきものがかり||28554||이키모노가카리
 J-POP|J-POP|声をきかせて|BIGBANG||27036|||C
-J-POP|J-POP|春よ、来い|松任谷由実||29879||마츠토야 유미
-J-POP|J-POP|気まぐれロマンティック|いきものがかり||68152||이키모노가카리
 J-POP|J-POP|無限未来|Perfume||68062
 J-POP|J-POP|神っぽいな|ピノキオピー||52678|신 같네|피노키오피
-J-POP|J-POP|透明|Novelbright||52558|투명|노벨브라이트
-J-POP|J-POP|透明エレジー|n-buna||52698|투명 엘레지|나부나
-J-POP|J-POP|重力シンパシー|AKB48||29839||에케비포티에이
-J-POP|J-POP|魔法少女とチョコレゐト|ピノキオピー||52674|마법소녀와 초콜릿|피노키오피
-J-POP|J-POP|ひゅるりらぱっぱ - HYURURIRAPAPPA|tuki.||52699
-J-POP|J-POP|烏 - Raven(2026 NHKサッカーテーマソング)|米津玄師||52689||요네즈켄시
-J-POP|J-POP|常熱(結婚情報サービス 'ゼクシィ' CM)|Vaundy||52684
-J-POP|J-POP|アポトーシス(Apple Music CM)|Official髭男dism||52675||오피셜히게단디즘
 J-POP|J-POP|Beautiful Hangover|Big Bang||27089|||U
 J-POP|J-POP|Tell Me Goodbye|Big Bang||27069|||C
 J-POP|J-POP|Bringing You Love|Big Bang||26971|||C
@@ -4289,55 +3252,21 @@ J-POP|J-POP|Emotion|Big Bang||26951|||U
 J-POP|J-POP|ガラガラGO!!|Big Bang||26949|||U
 J-POP|J-POP|My Heaven|Big Bang||26934|||C
 J-POP|J-POP|Number 1|Big Bang||26828|||U
-J-POP|J-POP|Baby Don't Cry|安室奈美惠||26320||아무로 나미에
-J-POP|J-POP|Put 'Em Up|安室奈美惠||25571||아무로 나미에
-J-POP|보컬로이드·버튜버|Our Tales|스텔라이브||43527|Our Tales
-J-POP|보컬로이드·버튜버|별을 쫓던 빛에게|스텔라이브||52350|별을 쫓던 빛에게
 J-POP|보컬로이드·버튜버|ADDICT!ON|아이리 칸나||83718|ADDICT!ON
-J-POP|보컬로이드·버튜버|최종화|아이리 칸나||44108|최종화(最終花 / The Last Flower)
-J-POP|보컬로이드·버튜버|ii|허니츄러스||84096|아이아이
-J-POP|보컬로이드·버튜버|출근하지 뭐|허니츄러스||85518|출근하지 뭐
-J-POP|보컬로이드·버튜버|사랑받을 준비완료!♡|HONEYZ||43357|사랑받을 준비완료!♡
-J-POP|보컬로이드·버튜버|HoneyHeart♡|HONEYZ||87584|HoneyHeart♡
-J-POP|보컬로이드·버튜버|月夜|이오몽||44905|월야
-J-POP|보컬로이드·버튜버|鷦談|이오몽||44899|초담
-J-POP|보컬로이드·버튜버|오타쿠 확인법|머어엉 (feat. 이오몽, 썰레임)||87871|오타쿠 확인법
-J-POP|보컬로이드·버튜버|DJ조선|CLTH(이태훈)(Feat.이오몽,판다랑)||52655|DJ조선|이오몽 판다랑
-J-POP|보컬로이드·버튜버|영물이다|이오몽||51419|영물이다
-J-POP|보컬로이드·버튜버|Kakera|CLTH(이태훈)||50393|Kakera
-J-POP|보컬로이드·버튜버|초도키메키☆메이드라이프|이오몽, 미녕이데려오깨, 부쿠키||51511|초도키메키☆메이드라이프
-J-POP|보컬로이드·버튜버|여기, 행복의 사이|이오몽(Feat.빙그레우스더마시스짐)||51518|여기, 행복의 사이
-J-POP|보컬로이드·버튜버|최종화 (Acoustic Ver.)|아이리 칸나||44429|최종화 (Acoustic Ver.)
-J-POP|보컬로이드·버튜버|Frozen Eclipse (Korean Ver.)|아이리 칸나||77931|Frozen Eclipse (Korean Ver.)
-J-POP|보컬로이드·버튜버|내꺼 하는 법|아야츠노 유니||84251|내꺼 하는 법
-J-POP|보컬로이드·버튜버|Festa!|아카네 리제||44430|Festa!
 J-POP|보컬로이드·버튜버|도깨비꽃|TAK(Feat.텐코시부키)||87685|도깨비꽃|텐코 시부키
-J-POP|보컬로이드·버튜버|목숨|Miiro(미로)(Feat.아카네 리제)||87849|목숨|아카네 리제
-J-POP|보컬로이드·버튜버|여로|아라하시 타비||44431|여로
 J-POP|보컬로이드·버튜버|Hit On Shot|아이리 칸나, 아카네 리제||77929|Hit On Shot
-J-POP|보컬로이드·버튜버|Dear My Fairy|시라유키 히나, 네네코 마시로||44461|Dear My Fairy
-J-POP|보컬로이드·버튜버|유성우|스텔라이브||52339|유성우
 J-POP|보컬로이드·버튜버|Milky Way|스텔라이브||86060|Milky Way
-J-POP|보컬로이드·버튜버|Starry Way|스텔라이브||86334|Starry Way
-J-POP|보컬로이드·버튜버|삐질게|아야츠노 유니||51617|삐질게
-J-POP|보컬로이드·버튜버|CHEWING LUV|아야츠노 유니||51731|CHEWING LUV
 J-POP|보컬로이드·버튜버|고속도로 로망스|숲튽훈,주르르||84224|고속도로 로망스
 J-POP|보컬로이드·버튜버|ShowDown|밴틀니 (feat. 아이네)||83583|ShowDown
 J-POP|보컬로이드·버튜버|TRUE LOVER|이세계오빠들 (feat. 행주)||82639|TRUE LOVER
 J-POP|보컬로이드·버튜버|How To Love|OYT (feat. 징버거)||82573|How To Love
 J-POP|보컬로이드·버튜버|피날레|레이디버그 (feat. 릴파)||82851|피날레
-J-POP|보컬로이드·버튜버|STARLIGHT|하와유 (feat. 주르르)||82693|STARLIGHT
 J-POP|보컬로이드·버튜버|그냥 살아!|김피탕앤짬뽕 (feat. 비챤)||82540|그냥 살아!
 J-POP|보컬로이드·버튜버|맘가는대로|세새한캘리퍼스 (feat. 고세구)||82582|맘가는대로
-J-POP|보컬로이드·버튜버|Not for long|고멤 가요제 단체곡||84235|Not for long
 J-POP|보컬로이드·버튜버|잠깐나올래|RUSUK||83362|잠깐나올래
-J-POP|보컬로이드·버튜버|REST|짬통스||85946|REST
-J-POP|보컬로이드·버튜버|ATTENTION|뢴트게늄, 해루석, 히키킹||86465|ATTENTION
 J-POP|보컬로이드·버튜버|겨울봄|이세계아이돌||81342|겨울봄
-J-POP|보컬로이드·버튜버|But You Want More|이세계아이돌||81590|But You Want More
 J-POP|보컬로이드·버튜버|LOCKDOWN|이세계아이돌||83924|LOCKDOWN
 J-POP|보컬로이드·버튜버|Another World|이세계아이돌||84250|Another World
-J-POP|보컬로이드·버튜버|이세돌 싸이퍼|이세계아이돌||84559|이세돌 싸이퍼
 J-POP|보컬로이드·버튜버|OVER|이세계아이돌||84790|OVER
 J-POP|보컬로이드·버튜버|Superhero|이세계아이돌||84794|Superhero
 J-POP|보컬로이드·버튜버|SYZYGY|이세계아이돌||47778|SYZYGY
@@ -4347,104 +3276,20 @@ J-POP|보컬로이드·버튜버|ELEVATE|이세계아이돌||87733|ELEVATE
 J-POP|보컬로이드·버튜버|Nameless|이세계아이돌||51002|Nameless
 J-POP|보컬로이드·버튜버|White|이세계아이돌||51386|White
 J-POP|보컬로이드·버튜버|프리터 댄스|프리터(Feat.여르미)||43811|프리터 댄스
-J-POP|보컬로이드·버튜버|Something New|비밀소녀 (feat. 헌서)||87562|Something New
 J-POP|보컬로이드·버튜버|CIDER BANG!|빅토리,쵸로키(RYKY)||87554|CIDER BANG!
-J-POP|보컬로이드·버튜버|먼 길을 돌아|해루석 (feat. 사쿠라 of 박취더락)||44974|먼 길을 돌아
-J-POP|보컬로이드·버튜버|청춘펀치|권민, 김치만두번영택사스가 (feat. TULA)||87592|청춘펀치
-J-POP|보컬로이드·버튜버|赤月|융터르 (feat. 이오몽)||70367|적월
-J-POP|보컬로이드·버튜버|마음악보|스텔라이브||70321|마음악보
-J-POP|보컬로이드·버튜버|EVER|Hebi.||49045|늘
-J-POP|보컬로이드·버튜버|Onward|Hebi.||87519|지금부터
-J-POP|보컬로이드·버튜버|Sketch|Hebi.||87528|Sketch
 J-POP|보컬로이드·버튜버|Be I|Hebi.||50804|Be I
-J-POP|보컬로이드·버튜버|OVERCLOCK|Hebi.||50877|오버클럭
 J-POP|보컬로이드·버튜버|하강기류|Hebi.||50891|하강기류
-J-POP|보컬로이드·버튜버|Wake Slow|Hebi.||50998|Wake Slow
-J-POP|보컬로이드·버튜버|She|Hebi.||51863|She
 J-POP|보컬로이드·버튜버|Become|Hebi.||51581|Become
 J-POP|보컬로이드·버튜버|낙인|Hebi.||50245|낙인
-J-POP|보컬로이드·버튜버|꽃의 바램|리그오브레전드(Feat. Hebi.)||88128|꽃의 바램|리그 오브 레전드
-J-POP|보컬로이드·버튜버|Crossing Stars|Hebi.||51649|Crossing Stars
-J-POP|보컬로이드·버튜버|STAR TRAIL|스텔라이브||70786|STAR TRAIL
-J-POP|보컬로이드·버튜버|Berry Verry Strawberry|텐코 시부키||70682|Berry Verry Strawberry
-J-POP|보컬로이드·버튜버|Maid My Way|아오쿠모 린||70674|Maid My Way
 J-POP|보컬로이드·버튜버|Hush Trap|하나코 나나||70683|Hush Trap
-J-POP|보컬로이드·버튜버|악당주의보|유즈하 리코||70676|악당주의보
-J-POP|보컬로이드·버튜버|TOKYO|Fleeky Bang(Feat.BIG Naughty, 고세구 )||85746|TOKYO|고세구 이세계아이돌 피처링
 J-POP|애니 OST|Fly Me To The Moon|Claire Littley||20176|FLY ME TO THE MOON|애니메이션 신세기 에반게리온
 J-POP|애니 OST|Komm, Susser Tod|Arianne||22874|오라, 달콤한 죽음이여|애니메이션 신세기 에반게리온
-J-POP|보컬로이드·버튜버|-ERROR|niki(Feat.Lily)||90165|에러|Lily
-J-POP|J-POP|愛麗絲|米津玄師||90164|앨리스
-J-POP|J-POP|へでもねーよ|藤井風||90163|헤데모 네요
-J-POP|보컬로이드·버튜버|歌姫失格|ピノキオピー(Feat.初音ミク)||90156|가희실격|하츠네 미쿠
-J-POP|애니 OST|風のゆくえ|Ado||90157|바람의 행방|애니메이션
-J-POP|보컬로이드·버튜버|快晴|Orangestar(Feat.IA)||90155|쾌청|IA
-J-POP|J-POP|光|RADWIMPS||90150|빛
-J-POP|J-POP|オールドファッション|back number||90149|올드 패션|드라마 OST
-J-POP|애니 OST|飛ぶ時|Vaundy||90147|날아오를 때|애니메이션
-J-POP|보컬로이드·버튜버|봄꿈|네네코 마시로||71052|봄꿈
-J-POP|보컬로이드·버튜버|유쾌한 우주인의 인류멸망|초롱아귀(Feat.UNI,SeeU)||71075|유쾌한 우주인의 인류멸망|유니 시유
-J-POP|보컬로이드·버튜버|언어의 노래|상록수(Feat.SeeU)||70801|언어의 노래|시유
-J-POP|J-POP|アイ・アイ・ア|Ado||90169|아이 아이 아
-J-POP|보컬로이드·버튜버|LEMON MELON COOKIE|TAK(Feat.初音ミク)||90175|레몬 멜론 쿠키|하츠네 미쿠
-J-POP|J-POP|融解sink|Vaundy||90176|융해 sink
-J-POP|보컬로이드·버튜버|夜明け前に飛び乗って|MIMI(Feat.初音ミク)||90177|새벽이 오기 전에 뛰어올라|하츠네 미쿠
-J-POP|애니 OST|零-zero-|tuki.||90179|제로|애니메이션
-J-POP|보컬로이드·버튜버|熱異常|いよわ(Feat.足立レイ)||90181|열이상|아다치 레이
-J-POP|J-POP|ずっとラブソング|Vaundy||90182|계속 러브송
-J-POP|J-POP|Bedroom Talk|Official髭男dism||90184|Bedroom Talk
-J-POP|보컬로이드·버튜버|ラグトレイン|稲葉曇(Feat.歌愛ユキ)||90185|러그 트레인|카아이 유키
-J-POP|애니 OST|Future Place|Poppin'Party||90186|Future Place|애니메이션 게임 OST
-J-POP|애니 OST|なんもねえ|忘れらんねえよ||90191|아무것도 없어|애니메이션
-J-POP|J-POP|イデアが溢れて 眠れない|Vaundy||90194|이데아가 넘쳐서 잠들 수 없어|드라마 OST
-J-POP|보컬로이드·버튜버|転生林檎|ピノキオピー(Feat.初音ミク)||90195|전생사과|하츠네 미쿠
-J-POP|J-POP|パラボラ|Official髭男dism||90198|파라볼라
-J-POP|J-POP|オールナイトレディオ|Ado||90199|올 나이트 라디오|드라마 OST
-J-POP|보컬로이드·버튜버|愛されなくても 君がいる|ピノキオピー(Feat.初音ミク)||90201|사랑받지 못해도 네가 있어|하츠네 미쿠
-J-POP|J-POP|Brand New|Mrs. GREEN APPLE||90203|Brand New|영화 OST
-J-POP|보컬로이드·버튜버|化けの花|なきそ(Feat.初音ミク)||90205|둔갑의 꽃|하츠네 미쿠
-J-POP|J-POP|Tokimeki|Vaundy||90207|두근거림
-J-POP|J-POP|好き|星野源||90209|좋아|드라마 OST
-J-POP|J-POP|夜鷹 - Yodaka|米津玄師||90210|쏙독새|영화 OST
-J-POP|J-POP|Loneliness|Mrs. GREEN APPLE||90214|Loneliness
-J-POP|애니 OST|くつずれ|ハチワレ(CV:田中誠人)||90215|쿠츠즈레|애니메이션
-J-POP|보컬로이드·버튜버|ムーンライト|星街すいせい||90217|문라이트
-J-POP|보컬로이드·버튜버|みむかゥわナイストライ|ぬぬぬぬぬぬぬぬぬぬ...(Feat.初音ミク)||90245|미무카와 나이스 트라이|하츠네 미쿠
-J-POP|애니 OST|再会|Vaundy||90246|재회|애니메이션
-J-POP|애니 OST|うさぎラップ (リズム感のある者たちver.)|うさぎ(CV:小澤亜李),モモンガ(CV:井口裕香) 他2名||90264|우사기 랩 (리듬감 있는 자들 ver.)|애니메이션 치이카와
-J-POP|보컬로이드·버튜버|ノンブレス・オブリージュ|ピノキオピー(Feat.初音ミク)||90229|논브레스 오블리주|하츠네 미쿠
-J-POP|J-POP|soramimi|Vaundy||90221|소라미미
-J-POP|J-POP|C.h.a.o.s.m.y.t.h.|ONE OK ROCK||90219|카오스미스
-J-POP|보컬로이드·버튜버|愛して愛して愛して|きくお(Feat.初音ミク)||90218|사랑해줘 사랑해줘 사랑해줘|하츠네 미쿠
-J-POP|보컬로이드·버튜버|연애세포(恋愛細胞)|이세계아이돌||71534|연애세포
-J-POP|보컬로이드·버튜버|テオ|Omoi(Feat.初音ミク)||90255|테오|하츠네 미쿠
-J-POP|J-POP|スーパースターになったら|back number||90244|슈퍼스타가 된다면
-J-POP|J-POP|帰ろう|藤井風||90243|돌아가자
-J-POP|애니 OST|雲を抜け風下へ私だけ|ヨルシカ||90240|구름을 뚫고 바람 아래로 나만|애니메이션
-J-POP|J-POP|共犯|Mrs. GREEN APPLE||90232|공범
-J-POP|애니 OST|一二三|Penthouse||90230|하나 둘 셋|애니메이션
-J-POP|보컬로이드·버튜버|우렁각시|50mang(쏘망)(Feat.시유&유니)||71604|우렁각시|시유 유니
-J-POP|보컬로이드·버튜버|저격수 인형|WyvernP(와이번P)||71639|저격수 인형|유니
-J-POP|보컬로이드·버튜버|비상선언|이오몽||71244|비상선언
-J-POP|보컬로이드·버튜버|부엉이 ~부엉이가 알려줬소 그대가 당도하였다는 걸~|이오몽||70353|부엉이 ~부엉이가 알려줬소 그대가 당도하였다는 걸~
-J-POP|보컬로이드·버튜버|고양이가 세상을 구한다!|고세구||71191|고양이가 세상을 구한다!
-J-POP|보컬로이드·버튜버|Your Turn|고세구||71181|Your Turn
-J-POP|보컬로이드·버튜버|오늘도 너를 좋아해♥|하나나||71429|오늘도 너를 좋아해♥
-J-POP|보컬로이드·버튜버|눈꽃|강지(Prod. Miiro (미로))||51244|눈꽃|Miiro 미로
-J-POP|J-POP|咲き誇れ|YOASOBI||90261|활짝 피어라|드라마 OST 블라섬
-J-POP|보컬로이드·버튜버|Lowkey|PLAVE,RIIZE||71714|Lowkey|PLAVE 플레이브 RIIZE 라이즈
-J-POP|보컬로이드·버튜버|FIRESTARTER|K/DA 외 3명(Feat.Sophie Powers,MIYEON,SOYEON)||74199|FIRESTARTER|리그 오브 레전드 Sophie Powers 미연 소연
 J-POP|보컬로이드·버튜버|여섯 번째 여름|PLAVE||84484|여섯 번째 여름
 J-POP|보컬로이드·버튜버|Merry PLLIstmas|PLAVE||85515|Merry PLLIstmas
 J-POP|보컬로이드·버튜버|달랐을까|PLAVE||43616|달랐을까|드라마 OST 나의 해리에게
 J-POP|보컬로이드·버튜버|꽃송이들의 퍼레이드|PLAVE||52159|꽃송이들의 퍼레이드
-J-POP|보컬로이드·버튜버|Heart Stage|캐치! 티니핑, PLAVE||71147|Heart Stage|애니메이션 쥬얼스타캐치! 티니핑 캐치! 티니핑
-J-POP|보컬로이드·버튜버|그런 것 같아|PLAVE||52127|그런 것 같아
-J-POP|보컬로이드·버튜버|푸른 하늘에 단비|PLAVE||71337|푸른 하늘에 단비
-J-POP|보컬로이드·버튜버|이 밤을 빌려 말해요|PLAVE||51429|이 밤을 빌려 말해요|오늘 밤, 세계에서 이 사랑이 사라진다 해도
 J-POP|보컬로이드·버튜버|Born Savage|PLAVE||52103|Born Savage
 J-POP|보컬로이드·버튜버|Dash|PLAVE||44615|Dash
-J-POP|보컬로이드·버튜버|우리 영화|PLAVE||86108|우리 영화
 J-POP|보컬로이드·버튜버|Chroma Drift|PLAVE||44617|Chroma Drift
 J-POP|보컬로이드·버튜버|Lunar Hearts|PLAVE||52108|Lunar Hearts
 J-POP|보컬로이드·버튜버|봉숭아|PLAVE||51069|봉숭아
@@ -4457,7 +3302,6 @@ J-POP|보컬로이드·버튜버|RIZZ|PLAVE||44618|RIZZ
 J-POP|보컬로이드·버튜버|Watch Me Woo!|PLAVE||86101|Watch Me Woo!
 J-POP|보컬로이드·버튜버|I Just Love Ya|PLAVE||84515|I Just Love Ya
 J-POP|보컬로이드·버튜버|From|PLAVE||86107|From
-J-POP|보컬로이드·버튜버|12:32(A to T)|PLAVE||44637|12:32(A to T)
 J-POP|보컬로이드·버튜버|Dear. PLLI|PLAVE||84488|Dear. PLLI
 J-POP|보컬로이드·버튜버|멈추지 않아|PLAVE||43938|멈추지 않아|드라마 OST 열혈사제2
 팝송|신나는 팝|Bad Blood|Taylor Swift|||||U
