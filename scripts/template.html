@@ -4,6 +4,8 @@
 <meta name="apple-mobile-web-app-title" content="코노 갸차">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -109,6 +111,29 @@ h1{font-size:28px;font-weight:800;letter-spacing:-.03em;line-height:1.1;margin:0
 .auto{display:flex;align-items:center;justify-content:center;gap:8px;font-size:13px;color:var(--mute);cursor:pointer;min-height:32px}
 .auto input{width:16px;height:16px;accent-color:var(--ink);margin:0}
 .addbtn{background:none;border:0;padding:0;color:var(--ink);font-weight:700;text-decoration:underline;cursor:pointer}
+.acts2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+.btn.ghost{height:44px;font-size:14px;color:var(--mute);border-style:dashed}
+.btn.ghost[aria-pressed=true]{color:var(--bg);border-style:solid}
+.scroller.tabs{flex-wrap:nowrap;overflow:visible;margin-inline:0;padding:3px;gap:2px;background:var(--surf);border-radius:12px;margin-bottom:8px}
+.tabs .chip{flex:1;height:34px;padding:0 4px;background:transparent;font-size:14px;border-radius:9px;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.tabs .chip[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.tabs .chip small{margin-left:3px;font-size:12px}
+.tab[hidden]{display:none}
+.tab>.hint{margin:0 0 10px;font-size:14px;color:var(--mute);line-height:1.5}
+.item .n{width:22px;flex:none;text-align:center;color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
+.setctl{display:flex;gap:8px;margin-bottom:4px}
+.setctl select{height:44px;border:0;border-radius:10px;background:var(--surf);padding:0 12px;font-size:15px;color:var(--ink);-webkit-appearance:none;appearance:none}
+.setctl button,.ghostbtn{height:44px;border:0;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:700;cursor:pointer;width:100%;display:flex;align-items:center;justify-content:center;font-size:15px}
+.setctl button{flex:1;width:auto}
+.ghostbtn{background:var(--bg);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.ghostbtn:active,.setctl button:active{transform:scale(.98)}
+.filebtn{position:relative;margin-top:8px;cursor:pointer}
+.vh{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.bk{display:grid;gap:8px;margin-top:8px}
+.bk textarea{width:100%;border:0;border-radius:10px;background:var(--surf);padding:10px 12px;font:14px/1.4 ui-monospace,Menlo,monospace;color:var(--ink);resize:vertical;min-height:72px;outline:none}
+.bk textarea:focus{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.two.bk{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sec{font-size:13px;font-weight:600;color:var(--mute);margin:24px 0 10px}
 </style>
 
 <div class="wrap">
@@ -136,11 +161,21 @@ h1{font-size:28px;font-weight:800;letter-spacing:-.03em;line-height:1.1;margin:0
         <a class="btn" id="mr" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>MR 듣기</a>
         <button class="btn" id="fav" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.3-4.4-9.1-8.8C1.6 8 3.7 4.8 7 4.8c2 0 3.5 1 5 2.9 1.5-1.9 3-2.9 5-2.9 3.3 0 5.4 3.2 4.1 6.4C19.3 15.6 12 20 12 20z"/></svg><span id="favtxt">애창곡</span></button>
       </div>
+      <div class="acts2">
+        <button class="btn ghost" id="sungbtn" type="button" aria-pressed="false"><span id="sungtxt">불렀어요</span></button>
+        <button class="btn ghost" id="nopebtn" type="button" aria-pressed="false"><span id="nopetxt">노래방에 없어요</span></button>
+      </div>
       <label class="auto"><input type="checkbox" id="auto">뽑을 때 하이라이트 자동 재생</label>
       <div class="bar"><button class="shuffle" id="go" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>다른 곡 뽑기</button></div>
     </section>
-    <section class="lib" aria-label="내 애창곡">
-      <div class="label">내 애창곡</div>
+    <section class="lib" aria-label="내 기록">
+      <div class="scroller tabs" id="tabs" role="tablist">
+        <button type="button" class="chip" id="tb-favs" data-tab="favs" aria-pressed="true">애창곡<small id="n-favs"></small></button>
+        <button type="button" class="chip" id="tb-sung" data-tab="sung" aria-pressed="false">부른 곡<small id="n-sung"></small></button>
+        <button type="button" class="chip" id="tb-set" data-tab="set" aria-pressed="false">셋리스트</button>
+        <button type="button" class="chip" id="tb-manage" data-tab="manage" aria-pressed="false">관리</button>
+      </div>
+      <div class="tab" id="tab-favs">
       <ul class="list" id="favs"></ul>
       <details class="add" id="addbox">
         <summary>곡 직접 추가</summary>
@@ -156,6 +191,37 @@ h1{font-size:28px;font-weight:800;letter-spacing:-.03em;line-height:1.1;margin:0
       </details>
       <div id="minewrap" hidden><div class="label">직접 추가한 곡</div><ul class="list" id="minelist"></ul></div>
       <p class="foot">"신나는 노래", "잔잔·감성"은 장르를 섞어서 분위기로 골라 줘요. 일본 노래와 분위기를 확실히 모르는 곡은 기분 추천에서 빠지고 장르에서만 나와요. 애창곡과 직접 추가한 곡은 이 기기에만 남아요. 미리듣기는 Apple Music의 공개 미리듣기 음원을 쓰기 때문에 음원이 없는 곡도 있어요.</p>
+      </div>
+      <div class="tab" id="tab-sung" hidden>
+        <p class="hint">'불렀어요'를 누른 곡은 7일 동안 랜덤으로 나오지 않아요. 7일이 지나면 다시 나올 수 있어요.</p>
+        <ul class="list" id="sunglist"></ul>
+      </div>
+      <div class="tab" id="tab-set" hidden>
+        <p class="hint">지금 고른 장르 안에서 만들어요. 신나는 곡 사이사이에 잔잔한 곡을 넣고, 마지막은 신나는 곡으로 끝나요.</p>
+        <div class="setctl">
+          <select id="setn" aria-label="곡 수"><option value="5">5곡</option><option value="8" selected>8곡</option><option value="10">10곡</option><option value="12">12곡</option></select>
+          <button type="button" id="setgo">셋리스트 만들기</button>
+        </div>
+        <p class="foot" id="setscope"></p>
+        <p class="foot" id="setinfo"></p>
+        <ul class="list" id="setlist"></ul>
+      </div>
+      <div class="tab" id="tab-manage" hidden>
+        <div class="sec">노래방에 없는 곡 <span id="n-nope"></span></div>
+        <ul class="list" id="nopelist"></ul>
+        <div class="sec">백업</div>
+        <p class="hint">기록은 이 기기에만 저장돼요. 아이폰을 바꾸거나 사파리 기록을 지우기 전에 백업해 두세요.</p>
+        <div class="bk">
+          <div class="two bk">
+            <button type="button" class="ghostbtn" id="bsave">파일로 저장</button>
+            <button type="button" class="ghostbtn" id="bcopy">글자로 복사</button>
+          </div>
+          <label class="ghostbtn filebtn">파일에서 가져오기<input type="file" id="bfile" class="vh" accept=".json,application/json"></label>
+          <textarea id="bpaste" rows="3" placeholder="복사해 둔 백업 글자를 여기에 붙여넣고 아래 버튼을 누르세요" aria-label="백업 글자"></textarea>
+          <button type="button" class="ghostbtn" id="bimport">붙여넣은 백업 가져오기</button>
+        </div>
+        <p class="amsg" id="bmsg" aria-live="polite"></p>
+      </div>
     </section>
   </div>
 </div>
@@ -171,9 +237,11 @@ let BASE=[];
 let SONGS=BASE;
 const parse=txt=>txt.trim().split("\n").map(l=>{const p=l.split("|");return mk(p[0],p[1],p[2],p[3],false,p[4]==="N","",p[6],p[7],p[8])});
 const KEY="nrb-v1";
-let store={nums:{},favs:[],custom:[]};
+let store={nums:{},favs:[],custom:[],sung:{},nope:[]};
 try{const v=JSON.parse(localStorage.getItem(KEY)||"null");if(v&&v.nums&&Array.isArray(v.favs))store=Object.assign(store,v)}catch(e){}
 if(!Array.isArray(store.custom))store.custom=[];
+if(!store.sung||typeof store.sung!=="object")store.sung={};
+if(!Array.isArray(store.nope))store.nope=[];
 store.custom.forEach(x=>{if(x.c==="R&B"&&x.s==="R&B")x.s="국내 R&B"});
 const VALID=new Map(CATS);
 function rebuild(){store.custom.forEach(x=>{if(x.c==="팝송"&&x.s==="팝 힙합"){x.c="힙합";x.s="해외 힙합"}});const mine=store.custom.filter(x=>VALID.has(x.c)&&VALID.get(x.c).includes(x.s)&&x.t&&x.a).map(x=>mk(x.c,x.s,String(x.t),String(x.a),true,false,"","","",x.m||""));const ks=new Set(mine.map(m=>m.k));SONGS=BASE.filter(b=>!ks.has(b.k)).concat(mine);$("count").textContent=SONGS.length.toLocaleString()+"곡"}
@@ -190,7 +258,17 @@ const SP={
  [NEW]:{f:s=>s.n,subs:()=>CATS.map(c=>c[0]).filter(c=>SONGS.some(s=>s.n&&s.c===c)),key:s=>s.c,label:"장르 고르기"}
 };
 let cat="신나는 노래",subs=new Set(),cur=null,queue=[];
-const pool=()=>SP[cat]?SONGS.filter(s=>SP[cat].f(s)&&(subs.size===0||subs.has(SP[cat].key(s)))):SONGS.filter(s=>s.c===cat&&(subs.size===0||subs.has(s.s)));
+/* 뽑기에서 빼는 곡: '노래방에 없어요'는 되돌리기 전까지, '불렀어요'는 7일 동안 */
+const SUNG_MS=7*864e5;
+const sungLeft=k=>store.sung[k]?Math.max(0,SUNG_MS-(Date.now()-store.sung[k])):0;
+const excl=s=>store.nope.includes(s.k)||sungLeft(s.k)>0;
+const pool=()=>{const base=SP[cat]?SONGS.filter(SP[cat].f):SONGS.filter(s=>s.c===cat);
+  return base.filter(s=>!excl(s)&&(subs.size===0||subs.has(SP[cat]?SP[cat].key(s):s.s)))};
+/* 셋리스트는 두 분위기를 섞어야 하므로, 분위기 모드(신나는·잔잔)에서는 두 분위기 모두에서 고른다 */
+const isMood=c=>c==="신나는 노래"||c==="잔잔·감성";
+const setBase=()=>isMood(cat)?SONGS.filter(s=>!excl(s)&&(subs.size===0||subs.has(s.c))):pool();
+const scopeText=()=>(isMood(cat)?"전체 분위기":cat)+(subs.size?" · "+[...subs].join(", "):"");
+const moodTag=s=>s.m==="U"?"신나는":s.m==="C"?"잔잔·감성":"";
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function renderChips(){
   $("moods").innerHTML=Object.keys(SP).map(k=>`<button type="button" class="chip mood" data-c="${esc(k)}" aria-pressed="${cat===k}">${esc(k)}<small>${SONGS.filter(SP[k].f).length}</small></button>`).join("");
@@ -198,10 +276,12 @@ function renderChips(){
   const sl=SP[cat]?SP[cat].subs():CATS.find(x=>x[0]===cat)[1];
   $("sublabel").textContent=SP[cat]?SP[cat].label:"세부 장르";
   $("subwrap").hidden=sl.length<2;
+  renderSetScope();
   $("subs").innerHTML=`<button type="button" class="chip sub" data-s="" aria-pressed="${subs.size===0}">전체</button>`+sl.map(s=>`<button type="button" class="chip sub" data-s="${esc(s)}" aria-pressed="${subs.has(s)}">${esc(s)}</button>`).join("");
 }
 function pick(auto){
-  const p=pool();if(!p.length)return;
+  const p=pool();
+  if(!p.length){$("tag").textContent="";$("mood").textContent="";$("ko").hidden=true;$("title").textContent="뽑을 곡이 없어요";$("artist").textContent="'부른 곡'이나 '관리'에서 빼면 다시 나와요";updateActs();return}
   if(!queue.length)queue=shuffle(p.filter(s=>!cur||p.length===1||s.id!==cur.id));
   show(queue.pop());
   if(auto&&store.auto!==false)preview();else prefetch();
@@ -217,6 +297,7 @@ function show(s){
   $("mr").href=yt(s.t+" "+s.a+" 노래방 MR");
   const f=store.favs.includes(s.k);
   $("fav").setAttribute("aria-pressed",f);$("favtxt").textContent=f?"담은 곡":"애창곡";
+  updateActs();
   if(typeof prefetch==="function")prefetch();
 }
 function row(s,withDel){return `<li class="item"><button type="button" class="open" data-k="${esc(s.k)}"><span class="t">${esc(s.t)}${s.mine?'<span class="mine">내 곡</span>':""}</span><span class="a">${esc(s.ko?s.ko+" · "+s.a:s.a)}</span></button>${withDel?`<button type="button" class="del" data-del="${esc(s.k)}">빼기</button>`:""}</li>`}
@@ -229,6 +310,64 @@ function renderMine(){
   $("minewrap").hidden=!list.length;
   $("minelist").innerHTML=list.map(s=>`<li class="item"><button type="button" class="open" data-k="${esc(s.k)}"><span class="t">${esc(s.t)}</span><span class="a">${esc(s.a)} · ${esc(s.c===s.s?s.c:s.c+" · "+s.s)}</span></button><button type="button" class="del" data-rm="${esc(s.k)}">삭제</button></li>`).join("");
 }
+/* 부른 곡: 날짜와 언제 다시 나오는지를 보여 준다 */
+function renderSung(){
+  const list=Object.keys(store.sung).map(k=>({k,t:store.sung[k],s:SONGS.find(x=>x.k===k)})).filter(x=>x.s).sort((a,b)=>b.t-a.t);
+  $("n-sung").textContent=list.length||"";
+  $("sunglist").innerHTML=list.length?list.map(x=>{
+    const days=Math.floor((Date.now()-x.t)/864e5),left=Math.ceil(sungLeft(x.k)/864e5);
+    const when=days<=0?"오늘 부름":days+"일 전 부름",st=left>0?left+"일 동안 안 나와요":"다시 나올 수 있어요";
+    return `<li class="item"><button type="button" class="open" data-k="${esc(x.k)}"><span class="t">${esc(x.s.t)}</span><span class="a">${esc(x.s.a)} · ${when} · ${st}</span></button><button type="button" class="del" data-unsung="${esc(x.k)}">빼기</button></li>`}).join(""):`<li class="empty">'불렀어요'를 누른 곡이 여기에 모여요. 7일 동안은 랜덤으로 다시 나오지 않아요.</li>`;
+}
+/* 노래방에 없는 곡: 되돌리기 전까지 뽑기에서 빠진다 */
+function renderNope(){
+  const list=store.nope.map(k=>SONGS.find(s=>s.k===k)).filter(Boolean);
+  $("n-nope").textContent=list.length?"("+list.length+")":"";
+  $("nopelist").innerHTML=list.length?list.map(s=>`<li class="item"><button type="button" class="open" data-k="${esc(s.k)}"><span class="t">${esc(s.t)}</span><span class="a">${esc(s.a)}</span></button><button type="button" class="del" data-restore="${esc(s.k)}">되돌리기</button></li>`).join(""):`<li class="empty">'노래방에 없어요'를 누른 곡이 여기 모여요.</li>`;
+}
+/* 셋리스트 */
+let setKeys=[],setWant=8;
+function renderSetScope(){$("setscope").textContent="범위: "+scopeText()}
+function renderSet(){
+  const list=setKeys.map(k=>SONGS.find(s=>s.k===k)).filter(Boolean);
+  $("setlist").innerHTML=list.length?list.map((s,i)=>`<li class="item"><span class="n">${i+1}</span><button type="button" class="open" data-k="${esc(s.k)}"><span class="t">${esc(s.t)}</span><span class="a">${esc(s.ko?s.ko+" · "+s.a:s.a)}${moodTag(s)?" · "+moodTag(s):""}</span></button></li>`).join(""):`<li class="empty">아직 셋리스트가 없어요. 곡 수를 고르고 만들기를 눌러 보세요.</li>`;
+  $("setinfo").textContent=list.length?list.length+"곡"+(list.length<setWant?" · 곡이 부족해서 "+list.length+"곡만 만들었어요":""):"";
+}
+function buildSet(){
+  const base=setBase(),U=shuffle(base.filter(s=>s.m==="U")),C=shuffle(base.filter(s=>s.m==="C")),E=shuffle(base.filter(s=>!s.m));
+  const n=+$("setn").value,out=[];
+  setWant=n;
+  for(let i=0;i<n;i++){
+    /* 1, 4, 7번째 자리는 잔잔한 곡(숨 고르기), 마지막 자리는 항상 신나는 곡 */
+    const wantC=i%3===1&&i!==n-1;
+    const s=wantC?(C.pop()||U.pop()||E.pop()):(U.pop()||E.pop()||C.pop());
+    if(!s)break;out.push(s.k)}
+  setKeys=out;renderSet();
+}
+/* 버튼 상태: 부른 곡 · 노래방에 없는 곡 */
+function updateActs(){
+  const sg=!!(cur&&store.sung[cur.k]),np=!!(cur&&store.nope.includes(cur.k));
+  $("sungbtn").setAttribute("aria-pressed",sg);$("sungtxt").textContent=sg?"부른 곡 ✓":"불렀어요";
+  $("nopebtn").setAttribute("aria-pressed",np);$("nopetxt").textContent=np?"없는 곡 ✓":"노래방에 없어요";
+}
+function renderLib(){
+  renderFavs();renderMine();renderSung();renderNope();renderSet();
+  $("n-favs").textContent=store.favs.length||"";
+  updateActs();
+}
+function tab(name){["favs","sung","set","manage"].forEach(t=>{$("tab-"+t).hidden=t!==name;$("tb-"+t).setAttribute("aria-pressed",t===name)})}
+/* 백업: 기록 전체를 JSON으로 내보내고, 같은 형식을 다시 읽어 합친다 */
+function backupObj(){return {app:"kono-gacha",v:1,at:new Date().toISOString(),favs:store.favs,custom:store.custom,sung:store.sung,nope:store.nope}}
+function importBackup(txt){
+  let d;try{d=JSON.parse(txt)}catch(e){return "백업 글자를 읽지 못했어요. 빠진 부분이 없는지 확인해 주세요."}
+  if(!d||d.app!=="kono-gacha"||!Array.isArray(d.favs))return "코노 갸차 백업이 아니에요.";
+  store.favs=[...new Set([...store.favs,...d.favs.map(String)])];
+  const have=new Set(store.custom.map(x=>(x.t+"|"+x.a).toLowerCase()));let added=0;
+  (Array.isArray(d.custom)?d.custom:[]).forEach(x=>{if(!x||!x.t||!x.a)return;const k=(x.t+"|"+x.a).toLowerCase();if(have.has(k))return;have.add(k);store.custom.push(x);added++});
+  if(d.sung&&typeof d.sung==="object")Object.keys(d.sung).forEach(k=>{const t=Number(d.sung[k]);if(t>0)store.sung[k]=Math.max(store.sung[k]||0,t)});
+  if(Array.isArray(d.nope))store.nope=[...new Set([...store.nope,...d.nope.map(String)])];
+  persist();rebuild();queue=[];renderChips();renderLib();
+  return "가져왔어요. 애창곡 "+store.favs.length+"곡, 직접 추가 곡 "+added+"곡 새로 들어왔어요."}
 function fillAddSubs(){const sl=VALID.get($("ac").value);$("as").innerHTML=sl.map(x=>`<option>${esc(x)}</option>`).join("")}
 $("ac").innerHTML=CATS.map(([c])=>`<option>${esc(c)}</option>`).join("");fillAddSubs();
 $("ac").addEventListener("change",fillAddSubs);
@@ -255,13 +394,38 @@ const pickCat=e=>{const b=e.target.closest("[data-c]");if(!b)return;unlock();cat
 $("cats").addEventListener("click",pickCat);$("moods").addEventListener("click",pickCat);
 $("subs").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)return;unlock();const s=b.dataset.s;if(!s)subs.clear();else subs.has(s)?subs.delete(s):subs.add(s);queue=[];renderChips();pick(true)});
 $("go").addEventListener("click",()=>{unlock();pick(true)});
-$("fav").addEventListener("click",()=>{if(!cur)return;const i=store.favs.indexOf(cur.k);i<0?store.favs.unshift(cur.k):store.favs.splice(i,1);persist();show(cur);renderFavs()});
+$("fav").addEventListener("click",()=>{if(!cur)return;const i=store.favs.indexOf(cur.k);i<0?store.favs.unshift(cur.k):store.favs.splice(i,1);persist();show(cur);renderLib()});
 $("q").addEventListener("input",search);
 $("results").addEventListener("click",e=>{const o=e.target.closest(".open");if(o){$("q").value="";search();openKey(o.dataset.k)}
   if(e.target.closest("#addfromsearch")){const v=$("q").value.trim();$("q").value="";search();$("addbox").open=true;$("at").value=v;$("addbox").scrollIntoView({behavior:"smooth",block:"center"});$("aa").focus()}});
 $("favs").addEventListener("click",e=>{const o=e.target.closest(".open"),d=e.target.closest("[data-del]");
   if(o)openKey(o.dataset.k);
-  if(d){store.favs=store.favs.filter(k=>k!==d.dataset.del);persist();renderFavs();if(cur)show(cur)}});
+  if(d){store.favs=store.favs.filter(k=>k!==d.dataset.del);persist();renderLib();if(cur)show(cur)}});
+$("sungbtn").addEventListener("click",()=>{if(!cur)return;unlock();
+  if(store.sung[cur.k]){delete store.sung[cur.k];persist();renderLib();return}
+  store.sung[cur.k]=Date.now();persist();queue=[];renderLib();pick(true)});
+$("nopebtn").addEventListener("click",()=>{if(!cur)return;unlock();
+  const i=store.nope.indexOf(cur.k);
+  if(i>=0){store.nope.splice(i,1);persist();renderLib();return}
+  store.nope.push(cur.k);persist();queue=[];renderLib();pick(true)});
+$("tabs").addEventListener("click",e=>{const b=e.target.closest("[data-tab]");if(b)tab(b.dataset.tab)});
+$("sunglist").addEventListener("click",e=>{const o=e.target.closest(".open"),u=e.target.closest("[data-unsung]");
+  if(o)openKey(o.dataset.k);
+  if(u){delete store.sung[u.dataset.unsung];persist();queue=[];renderLib()}});
+$("nopelist").addEventListener("click",e=>{const o=e.target.closest(".open"),r=e.target.closest("[data-restore]");
+  if(o)openKey(o.dataset.k);
+  if(r){store.nope=store.nope.filter(k=>k!==r.dataset.restore);persist();queue=[];renderLib()}});
+$("setgo").addEventListener("click",buildSet);
+$("setlist").addEventListener("click",e=>{const o=e.target.closest(".open");if(o)openKey(o.dataset.k)});
+$("bsave").addEventListener("click",()=>{const blob=new Blob([JSON.stringify(backupObj(),null,2)],{type:"application/json"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="kono-gacha-backup-"+new Date().toISOString().slice(0,10)+".json";
+  document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+  $("bmsg").textContent="백업 파일을 만들었어요. 저장할 곳을 골라 주세요."});
+$("bcopy").addEventListener("click",async()=>{const txt=JSON.stringify(backupObj());
+  try{await navigator.clipboard.writeText(txt);$("bmsg").textContent="복사했어요. 메모 앱 등에 붙여넣어 두세요."}
+  catch(e){$("bpaste").value=txt;$("bmsg").textContent="복사가 막혀서 아래 칸에 넣어 두었어요. 직접 복사해 주세요."}});
+$("bfile").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;$("bmsg").textContent=importBackup(await f.text());e.target.value=""});
+$("bimport").addEventListener("click",()=>{const t=$("bpaste").value.trim();$("bmsg").textContent=t?importBackup(t):"먼저 백업 글자를 붙여넣어 주세요."});
 /* 하이라이트 10초 미리듣기: iTunes 검색 API의 30초 미리듣기 음원에서 앞 10초를 재생 */
 const PV_SEC=10,pv=new Audio();pv.preload="auto";
 let pvTok=0,pvRaf=0,pvStopAt=0,unlocked=false,unlockP=null,pvBlocked=false;const PVP={};
@@ -341,7 +505,9 @@ $("auto").checked=store.auto!==false;
 $("auto").addEventListener("change",e=>{store.auto=e.target.checked;persist()});
 $("title").textContent="곡 목록을 불러오는 중…";
 fetch("songs.txt").then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(txt=>{
-  BASE=parse(txt);rebuild();renderChips();renderFavs();renderMine();pick();
+  BASE=parse(txt);rebuild();renderChips();renderLib();pick();
 }).catch(()=>{$("title").textContent="곡 목록을 불러오지 못했어요. 새로고침해 주세요."});
+/* 홈 화면 앱(PWA)용 오프라인 캐시. claude.ai 안에서는 등록하지 않는다 */
+if("serviceWorker" in navigator&&!ON_CLAUDE)navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
 </script>
