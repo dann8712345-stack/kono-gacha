@@ -424,10 +424,17 @@ $("nopelist").addEventListener("click",e=>{const o=e.target.closest(".open"),r=e
   if(r){store.nope=store.nope.filter(k=>k!==r.dataset.restore);persist();queue=[];renderLib()}});
 $("setgo").addEventListener("click",buildSet);
 $("setlist").addEventListener("click",e=>{const o=e.target.closest(".open");if(o)openKey(o.dataset.k)});
-$("bsave").addEventListener("click",()=>{const blob=new Blob([JSON.stringify(backupObj(),null,2)],{type:"application/json"});
-  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="kono-gacha-backup-"+new Date().toISOString().slice(0,10)+".json";
+/* claude.ai 아티팩트에서는 downloads 기능으로 저장하고, GitHub 사이트에서는 일반 다운로드 링크로 저장한다 */
+async function saveBackup(){
+  const name="kono-gacha-backup-"+new Date().toISOString().slice(0,10)+".json",txt=JSON.stringify(backupObj(),null,2);
+  let dl=null;try{dl=window.claude?await window.claude.use("downloads"):null}catch(e){}
+  if(dl){try{await dl.save({filename:name,data:txt});return "백업 파일을 저장했어요."}
+    catch(e){return e&&e.code==="declined"?"저장을 취소했어요.":"저장하지 못했어요. 글자로 복사해 두세요."}}
+  const blob=new Blob([txt],{type:"application/json"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;
   document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
-  $("bmsg").textContent="백업 파일을 만들었어요. 저장할 곳을 골라 주세요."});
+  return "백업 파일을 만들었어요. 저장할 곳을 골라 주세요."}
+$("bsave").addEventListener("click",async()=>{$("bmsg").textContent=await saveBackup()});
 $("bcopy").addEventListener("click",async()=>{const txt=JSON.stringify(backupObj());
   try{await navigator.clipboard.writeText(txt);$("bmsg").textContent="복사했어요. 메모 앱 등에 붙여넣어 두세요."}
   catch(e){$("bpaste").value=txt;$("bmsg").textContent="복사가 막혀서 아래 칸에 넣어 두었어요. 직접 복사해 주세요."}});
