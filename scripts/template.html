@@ -208,6 +208,7 @@ h1{font-size:28px;font-weight:800;letter-spacing:-.03em;line-height:1.1;margin:0
       </div>
       <div class="tab" id="tab-manage" hidden>
         <div class="sec">노래방에 없는 곡 <span id="n-nope"></span></div>
+        <button type="button" class="ghostbtn" id="nopeall" hidden>전부 되돌리기</button>
         <ul class="list" id="nopelist"></ul>
         <div class="sec">백업</div>
         <p class="hint">기록은 이 기기에만 저장돼요. 아이폰을 바꾸거나 사파리 기록을 지우기 전에 백업해 두세요.</p>
@@ -320,17 +321,21 @@ function renderSung(){
     return `<li class="item"><button type="button" class="open" data-k="${esc(x.k)}"><span class="t">${esc(x.s.t)}</span><span class="a">${esc(x.s.a)} · ${when} · ${st}</span></button><button type="button" class="del" data-unsung="${esc(x.k)}">빼기</button></li>`}).join(""):`<li class="empty">'불렀어요'를 누른 곡이 여기에 모여요. 7일 동안은 랜덤으로 다시 나오지 않아요.</li>`;
 }
 /* 노래방에 없는 곡: 되돌리기 전까지 뽑기에서 빠진다 */
+let nopeArm=false,nopeTimer=0;
 function renderNope(){
   const list=store.nope.map(k=>SONGS.find(s=>s.k===k)).filter(Boolean);
   $("n-nope").textContent=list.length?"("+list.length+")":"";
+  $("nopeall").hidden=!store.nope.length;
+  if(!store.nope.length)nopeArm=false;
+  $("nopeall").textContent=nopeArm?"한 번 더 누르면 전부 되돌려요":"전부 되돌리기";
   $("nopelist").innerHTML=list.length?list.map(s=>`<li class="item"><button type="button" class="open" data-k="${esc(s.k)}"><span class="t">${esc(s.t)}</span><span class="a">${esc(s.a)}</span></button><button type="button" class="del" data-restore="${esc(s.k)}">되돌리기</button></li>`).join(""):`<li class="empty">'노래방에 없어요'를 누른 곡이 여기 모여요.</li>`;
 }
 /* 셋리스트 */
-let setKeys=[],setWant=8;
+let setKeys=[],setWant=8,setDone=false;
 function renderSetScope(){$("setscope").textContent="범위: "+scopeText()}
 function renderSet(){
   const list=setKeys.map(k=>SONGS.find(s=>s.k===k)).filter(Boolean);
-  $("setlist").innerHTML=list.length?list.map((s,i)=>`<li class="item"><span class="n">${i+1}</span><button type="button" class="open" data-k="${esc(s.k)}"><span class="t">${esc(s.t)}</span><span class="a">${esc(s.ko?s.ko+" · "+s.a:s.a)}${moodTag(s)?" · "+moodTag(s):""}</span></button></li>`).join(""):`<li class="empty">아직 셋리스트가 없어요. 곡 수를 고르고 만들기를 눌러 보세요.</li>`;
+  $("setlist").innerHTML=list.length?list.map((s,i)=>`<li class="item"><span class="n">${i+1}</span><button type="button" class="open" data-k="${esc(s.k)}"><span class="t">${esc(s.t)}</span><span class="a">${esc(s.ko?s.ko+" · "+s.a:s.a)}${moodTag(s)?" · "+moodTag(s):""}</span></button></li>`).join(""):`<li class="empty">${setDone?"지금 범위에서 뽑을 곡이 없어요. '관리'에서 없는 곡을 되돌리거나 범위를 바꿔 주세요.":"아직 셋리스트가 없어요. 곡 수를 고르고 만들기를 눌러 보세요."}</li>`;
   $("setinfo").textContent=list.length?list.length+"곡"+(list.length<setWant?" · 곡이 부족해서 "+list.length+"곡만 만들었어요":""):"";
 }
 function buildSet(){
@@ -342,7 +347,7 @@ function buildSet(){
     const wantC=i%3===1&&i!==n-1;
     const s=wantC?(C.pop()||U.pop()||E.pop()):(U.pop()||E.pop()||C.pop());
     if(!s)break;out.push(s.k)}
-  setKeys=out;renderSet();
+  setKeys=out;setDone=true;renderSet();
 }
 /* 버튼 상태: 부른 곡 · 노래방에 없는 곡 */
 function updateActs(){
@@ -415,6 +420,10 @@ $("sunglist").addEventListener("click",e=>{const o=e.target.closest(".open"),u=e
 $("nopelist").addEventListener("click",e=>{const o=e.target.closest(".open"),r=e.target.closest("[data-restore]");
   if(o)openKey(o.dataset.k);
   if(r){store.nope=store.nope.filter(k=>k!==r.dataset.restore);persist();queue=[];renderLib()}});
+/* 전부 되돌리기: 실수 방지를 위해 3초 안에 한 번 더 눌러야 실행된다 */
+$("nopeall").addEventListener("click",()=>{
+  if(!nopeArm){nopeArm=true;clearTimeout(nopeTimer);nopeTimer=setTimeout(()=>{nopeArm=false;renderNope()},3000);renderNope();return}
+  clearTimeout(nopeTimer);nopeArm=false;store.nope=[];persist();queue=[];renderLib()});
 $("setgo").addEventListener("click",buildSet);
 $("setlist").addEventListener("click",e=>{const o=e.target.closest(".open");if(o)openKey(o.dataset.k)});
 /* claude.ai 아티팩트에서는 downloads 기능으로 저장하고, GitHub 사이트에서는 일반 다운로드 링크로 저장한다 */
