@@ -6846,3 +6846,5 @@ K-POP|솔로|Before Sunrise|웬디|N||||U
 K-POP|걸그룹|IWALY (사랑으로 남길)|izna|N||||U
 R&B|국내 R&B|삐그덕 (feat. 아이유)|크러쉬|N||||C
 발라드|여자 발라드|널|이소라|N||||C
+K-POP|보이그룹|Angel Bite|TXT|N||||U
+K-POP|걸그룹|Plastic Smile|WING|N||||U
